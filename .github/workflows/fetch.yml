@@ -3,13 +3,13 @@ on:
   workflow_dispatch:
     inputs:
       url:
-        description: "URL to fetch"
+        description: "Base URL"
         required: true
         default: "https://lainagency.com/"
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 45
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -19,18 +19,18 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Fetch site (HTML + assets)
+      - name: Static crawl (HTML + referenced assets)
         run: |
           mkdir -p out
-          python .fetchjob/scripts/fetch_site.py "${{ inputs.url }}" out
+          python .fetchjob/scripts/fetch_site.py "${{ inputs.url }}" out || echo "static crawl had errors (continuing)"
 
       - name: Install Playwright
         run: |
           pip install playwright
           python -m playwright install --with-deps chromium
 
-      - name: Screenshots + design tokens
-        run: python .fetchjob/scripts/screenshot.py "${{ inputs.url }}" out/screenshots
+      - name: Forensic capture (DOM, network, screenshots, tokens, assets)
+        run: python .fetchjob/scripts/forensics.py out/forensics
 
       - name: Upload artifact
         uses: actions/upload-artifact@v4
