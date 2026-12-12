@@ -40,7 +40,6 @@ export default function ResourcesIndex() {
 
   const pages = Math.max(1, Math.ceil(matched.length / PER_PAGE));
   const current = Math.min(page, pages);
-  const shown = matched.slice((current - 1) * PER_PAGE, current * PER_PAGE);
 
   const setF = (f: string) => {
     setFilter(filter === f ? null : f);
@@ -113,46 +112,53 @@ export default function ResourcesIndex() {
       </div>
 
       <div className="bl_grid">
-        {shown.map((a) => (
-          <article className="bl_card" key={a.href}>
-            <a
-              className="bl_media"
-              href={a.href.startsWith("/") ? a.href : "#"}
-              tabIndex={-1}
-              aria-hidden="true"
+        {matched.map((a, i) => {
+          const onPage = i >= (current - 1) * PER_PAGE && i < current * PER_PAGE;
+          return (
+            <article
+              className="bl_card"
+              key={a.href}
+              hidden={!onPage}
             >
-              {a.img && (
-                // eslint-disable-next-line @next/next/no-img-element
-                <img
-                  className="bl_img"
-                  src={a.img}
-                  alt=""
-                  width={1600}
-                  height={1200}
-                  loading="lazy"
-                />
-              )}
-            </a>
-            <span className="concept_frame bl_frame" aria-hidden />
-            <div className="bl_meta">
-              <p className="mono bl_info">
-                <span className="tag">{a.meta[0]}</span>
-                {a.meta[1] && <span>{a.meta[1]}</span>}
-                {a.meta[2] && <span>{a.meta[2]}</span>}
-              </p>
-              <h2 className="bl_name">
-                <a
-                  className="bl_link"
-                  href={a.href.startsWith("/") ? a.href : "#"}
-                >
-                  {a.name}
-                </a>
-              </h2>
-              <p className="mono-caps bl_excerpt">{a.excerpt}</p>
-            </div>
-          </article>
-        ))}
-        {shown.length === 0 && (
+              <a
+                className="bl_media"
+                href={a.href.startsWith("/") ? a.href : "#"}
+                tabIndex={-1}
+                aria-hidden="true"
+              >
+                {a.img && (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img
+                    className="bl_img"
+                    src={a.img}
+                    alt=""
+                    width={1600}
+                    height={1200}
+                    loading="lazy"
+                  />
+                )}
+              </a>
+              <span className="concept_frame bl_frame" aria-hidden />
+              <div className="bl_meta">
+                <p className="mono bl_info">
+                  <span className="tag">{a.meta[0]}</span>
+                  {a.meta[1] && <span>{a.meta[1]}</span>}
+                  {a.meta[2] && <span>{a.meta[2]}</span>}
+                </p>
+                <h2 className="bl_name">
+                  <a
+                    className="bl_link"
+                    href={a.href.startsWith("/") ? a.href : "#"}
+                  >
+                    {a.name}
+                  </a>
+                </h2>
+                <p className="mono-caps bl_excerpt">{a.excerpt}</p>
+              </div>
+            </article>
+          );
+        })}
+        {matched.length === 0 && (
           <p className="mono bl_empty" style={{ gridColumn: "1 / -1" }}>
             No articles match — try another topic or search.
           </p>

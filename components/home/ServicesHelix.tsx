@@ -20,13 +20,13 @@ const SERVICES: Service[] = [
     title: "Branding",
     desc: "Identities with a point of view — logos, brand systems and guidelines that scale from favicon to billboard.",
     tags: ["Logo", "Visual identity", "Brand guidelines", "Design system", "Typography", "Colour"],
-    imgs: ["/images/27275535_Monolith.webp", "/images/26421725_NeuroNest.webp"],
+    imgs: ["/images/27275535_Monolith-p-1080.webp", "/images/26421725_NeuroNest-p-1080.webp"],
   },
   {
     title: "App design",
     desc: "Product design for desktop and mobile — flows, prototypes and production-ready UI that feels native on every screen.",
     tags: ["Mobile app", "Desktop app", "Web app", "Dashboard", "SaaS", "Prototyping"],
-    imgs: ["/images/27005176_Aerium.webp", "/images/26427853_Omni.webp"],
+    imgs: ["/images/27005176_Aerium-p-1080.webp", "/images/26427853_Omni-p-1080.webp"],
   },
   {
     title: "Social media",
@@ -38,7 +38,7 @@ const SERVICES: Service[] = [
     title: "Graphic design",
     desc: "Posters, brochures, everything in between — clear, crafted design for every everyday need.",
     tags: ["Print", "Packaging", "Mockups", "Presentations", "Pitch decks"],
-    imgs: ["/images/25690037_Archivr.webp", "/images/27569879_UN.webp"],
+    imgs: ["/images/25690037_Archivr-p-1080.webp", "/images/27569879_UN.webp"],
   },
 ];
 

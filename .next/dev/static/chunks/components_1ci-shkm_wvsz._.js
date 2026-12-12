@@ -1819,8 +1819,8 @@ const SERVICES = [
             "Colour"
         ],
         imgs: [
-            "/images/27275535_Monolith.webp",
-            "/images/26421725_NeuroNest.webp"
+            "/images/27275535_Monolith-p-1080.webp",
+            "/images/26421725_NeuroNest-p-1080.webp"
         ]
     },
     {
@@ -1835,8 +1835,8 @@ const SERVICES = [
             "Prototyping"
         ],
         imgs: [
-            "/images/27005176_Aerium.webp",
-            "/images/26427853_Omni.webp"
+            "/images/27005176_Aerium-p-1080.webp",
+            "/images/26427853_Omni-p-1080.webp"
         ]
     },
     {
@@ -1865,7 +1865,7 @@ const SERVICES = [
             "Pitch decks"
         ],
         imgs: [
-            "/images/25690037_Archivr.webp",
+            "/images/25690037_Archivr-p-1080.webp",
             "/images/27569879_UN.webp"
         ]
     }

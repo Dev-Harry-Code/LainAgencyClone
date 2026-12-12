@@ -219,8 +219,11 @@ function ResourcesIndex() {
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: "bl_grid",
                 children: [
-                    shown.map((a)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("article", {
+                    matched.map((a, i)=>{
+                        const onPage = i >= (current - 1) * PER_PAGE && i < current * PER_PAGE;
+                        return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("article", {
                             className: "bl_card",
+                            hidden: !onPage,
                             children: [
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                                     className: "bl_media",
@@ -237,21 +240,21 @@ function ResourcesIndex() {
                                         loading: "lazy"
                                     }, void 0, false, {
                                         fileName: "[project]/components/pages/ResourcesIndex.tsx",
-                                        lineNumber: 126,
-                                        columnNumber: 17
+                                        lineNumber: 132,
+                                        columnNumber: 19
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/components/pages/ResourcesIndex.tsx",
-                                    lineNumber: 118,
-                                    columnNumber: 13
+                                    lineNumber: 124,
+                                    columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                     className: "concept_frame bl_frame",
                                     "aria-hidden": true
                                 }, void 0, false, {
                                     fileName: "[project]/components/pages/ResourcesIndex.tsx",
-                                    lineNumber: 136,
-                                    columnNumber: 13
+                                    lineNumber: 142,
+                                    columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                     className: "bl_meta",
@@ -264,28 +267,28 @@ function ResourcesIndex() {
                                                     children: a.meta[0]
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/pages/ResourcesIndex.tsx",
-                                                    lineNumber: 139,
-                                                    columnNumber: 17
+                                                    lineNumber: 145,
+                                                    columnNumber: 19
                                                 }, this),
                                                 a.meta[1] && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                     children: a.meta[1]
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/pages/ResourcesIndex.tsx",
-                                                    lineNumber: 140,
-                                                    columnNumber: 31
+                                                    lineNumber: 146,
+                                                    columnNumber: 33
                                                 }, this),
                                                 a.meta[2] && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                     children: a.meta[2]
                                                 }, void 0, false, {
                                                     fileName: "[project]/components/pages/ResourcesIndex.tsx",
-                                                    lineNumber: 141,
-                                                    columnNumber: 31
+                                                    lineNumber: 147,
+                                                    columnNumber: 33
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/components/pages/ResourcesIndex.tsx",
-                                            lineNumber: 138,
-                                            columnNumber: 15
+                                            lineNumber: 144,
+                                            columnNumber: 17
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
                                             className: "bl_name",
@@ -295,35 +298,36 @@ function ResourcesIndex() {
                                                 children: a.name
                                             }, void 0, false, {
                                                 fileName: "[project]/components/pages/ResourcesIndex.tsx",
-                                                lineNumber: 144,
-                                                columnNumber: 17
+                                                lineNumber: 150,
+                                                columnNumber: 19
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/components/pages/ResourcesIndex.tsx",
-                                            lineNumber: 143,
-                                            columnNumber: 15
+                                            lineNumber: 149,
+                                            columnNumber: 17
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                             className: "mono-caps bl_excerpt",
                                             children: a.excerpt
                                         }, void 0, false, {
                                             fileName: "[project]/components/pages/ResourcesIndex.tsx",
-                                            lineNumber: 151,
-                                            columnNumber: 15
+                                            lineNumber: 157,
+                                            columnNumber: 17
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/components/pages/ResourcesIndex.tsx",
-                                    lineNumber: 137,
-                                    columnNumber: 13
+                                    lineNumber: 143,
+                                    columnNumber: 15
                                 }, this)
                             ]
                         }, a.href, true, {
                             fileName: "[project]/components/pages/ResourcesIndex.tsx",
-                            lineNumber: 117,
-                            columnNumber: 11
-                        }, this)),
-                    shown.length === 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                            lineNumber: 119,
+                            columnNumber: 13
+                        }, this);
+                    }),
+                    matched.length === 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                         className: "mono bl_empty",
                         style: {
                             gridColumn: "1 / -1"
@@ -331,7 +335,7 @@ function ResourcesIndex() {
                         children: "No articles match — try another topic or search."
                     }, void 0, false, {
                         fileName: "[project]/components/pages/ResourcesIndex.tsx",
-                        lineNumber: 156,
+                        lineNumber: 163,
                         columnNumber: 11
                     }, this)
                 ]
@@ -351,7 +355,7 @@ function ResourcesIndex() {
                         children: "Prev"
                     }, void 0, false, {
                         fileName: "[project]/components/pages/ResourcesIndex.tsx",
-                        lineNumber: 163,
+                        lineNumber: 170,
                         columnNumber: 9
                     }, this),
                     Array.from({
@@ -363,7 +367,7 @@ function ResourcesIndex() {
                             children: i + 1
                         }, i, false, {
                             fileName: "[project]/components/pages/ResourcesIndex.tsx",
-                            lineNumber: 172,
+                            lineNumber: 179,
                             columnNumber: 11
                         }, this)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -374,13 +378,13 @@ function ResourcesIndex() {
                         children: "Next"
                     }, void 0, false, {
                         fileName: "[project]/components/pages/ResourcesIndex.tsx",
-                        lineNumber: 181,
+                        lineNumber: 188,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/components/pages/ResourcesIndex.tsx",
-                lineNumber: 162,
+                lineNumber: 169,
                 columnNumber: 7
             }, this)
         ]
