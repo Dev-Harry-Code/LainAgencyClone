@@ -235,6 +235,25 @@ with sync_playwright() as p:
         except Exception as e:
             print(f"  sheets failed: {e}", flush=True)
 
+        # force lazy assets to load (every page) so the network log captures them
+        try:
+            page.evaluate("""() => {
+                document.querySelectorAll('img[loading="lazy"]').forEach(i => { i.loading = 'eager'; });
+                document.querySelectorAll('video[preload="none"]').forEach(v => { v.preload = 'auto'; try { v.load(); } catch (e) {} });
+                document.querySelectorAll('source[loading="lazy"]').forEach(s => { s.loading = 'eager'; });
+            }""")
+            lh = page.evaluate("Math.max(document.body.scrollHeight || 0, document.documentElement.scrollHeight || 0)")
+            ly = 0
+            while ly < lh and ly < 60000:
+                page.evaluate("y => window.scrollTo(0, y)", ly)
+                page.wait_for_timeout(200)
+                ly += 600
+            page.evaluate("window.scrollTo(0, 0)")
+            page.wait_for_timeout(2500)
+            print(f"  lazy scroll done h={lh}", flush=True)
+        except Exception as e:
+            print(f"  lazy scroll failed: {e}", flush=True)
+
         # screenshots
         try:
             page.screenshot(path=str(out / "shots" / f"{name}-full-1440.jpg"),
