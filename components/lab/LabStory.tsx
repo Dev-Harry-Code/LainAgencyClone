@@ -158,7 +158,7 @@ function MarkScene({ progress, on }: { progress: number; on: boolean }) {
                 ? `M ${g.x1} ${g.y1} L ${g.x2} ${g.y2}`
                 : g.t === "circle"
                   ? undefined
-                  : (g.d as string);
+                  : ((g as { d?: string }).d as string);
             if (g.t === "circle") {
               return (
                 <circle

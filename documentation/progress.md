@@ -1,40 +1,53 @@
-# Progress tracker — LAIN reconstruction
+# Progress tracker — LAIN clone
 
-Statuses: NOT STARTED · IN PROGRESS · COMPLETED · BLOCKED
+Updated: 2026-12-12 (build phase)
 
-## Milestones (per master prompt)
+## Stack (confirmed)
 
-| M | Milestone | Status | Notes |
+Next.js 16 (App Router) + TypeScript + plain CSS (original class names, no Tailwind) + Lenis-ready structure. Custom animation layer in `components/anim/`. Dev server: `npm run dev` (port 3000).
+
+## Milestones
+
+| # | Milestone | Status | Notes |
 |---|---|---|---|
-| M1 | Complete website inspection | IN PROGRESS | 8/8 core pages captured (DOM + shots + tokens). Project pages (31) + articles (~56) pending pass 2. |
-| M2 | Asset inventory and verification | IN PROGRESS | Manifest written (`asset_manifest.json`); 139/139 downloaded OK. Verification audit (dimensions/formats) pending per Instruction 2. |
-| M3 | Design system documentation | IN PROGRESS | Tokens measured (`design-tokens.json`), summarized in `website_audit.md` §3. Dedicated `design_system.md` pending. |
-| M4 | Homepage reconstruction | NOT STARTED | Awaiting user go-ahead (Instruction 3). |
-| M5 | About + Works reconstruction | NOT STARTED | |
-| M6 | Lab reconstruction | NOT STARTED | Needs Phase Four interaction capture first. |
-| M7 | Remaining pages | NOT STARTED | contact, faq, privacy, resources (+31 project pages, ~56 articles — scope confirm with user). |
-| M8 | Animations and interactions | NOT STARTED | Inventory done (`website_audit.md` §6). |
-| M9 | Responsive optimization | NOT STARTED | Mobile full-page refs captured for all 8 pages. |
-| M10 | Final visual QA | NOT STARTED | Compare harness: reference shots in `fetched/forensics/shots/`. |
+| M1 | Repository + fetch pipeline | DONE | PRs #1–#4 to main; `.fetchjob/` + `fetch.yml` (revert at project end) |
+| M2 | Phase One inspection & audit | DONE | `website_audit.md`, `asset_manifest.json` |
+| M3 | Design system documentation | DONE | `design_system.md` (this folder) |
+| M4 | Homepage reconstruction | DONE (v1) | All 9 sections on dev; visual QA pending (M10) |
+| M5 | About + Works reconstruction | DONE (v1) | About: 660vh hero, studio, services index, wall tm. Works: 31 cards, filters, search, 360° ring |
+| M6 | Lab reconstruction | DONE (v1) | cp11 story engine:22 beats, wireframe scenes, mark-construction chapter (light flip, board, pins) |
+| M7 | Remaining pages | DONE (v1) | contact, resources (50 articles), faq (11), privacy (8 clauses) + CTA/footer shells |
+| M8 | Animations and interactions | PARTIAL | FillText/line reveals, counters, sticky chapters, horizontal track, hover states done. WebGL/GL scenes approximated (documented in `interaction_audit.md`) |
+| M9 | Responsive optimization | PARTIAL | Base + media-query fallbacks written; mobile visual QA pending (ref shots: `fetched/forensics/shots/*-390.jpg`) |
+| M10 | Final visual QA | NOT STARTED | Compare against `fetched/forensics/shots/home-scroll-*.jpg` etc. |
+| — | Asset completeness re-capture | DONE | Run `48924512715` succeeded; tarball extracted; +235 files synced to `public/`; **0 missing asset refs across all 8 pages** (verified by HEAD-check audit) |
+| — | Stretch:31 project pages | NOT STARTED | After core delivery |
+| — | Stretch: ~56 articles | NOT STARTED | After core delivery |
 
 ## Page status
 
-| Page | Inspection | Assets | Dev | Animation | Responsive | Testing |
-|---|---|---|---|---|---|---|
-| Home | COMPLETED | COMPLETED | NOT STARTED | NOT STARTED | NOT STARTED | NOT STARTED |
-| About | COMPLETED | COMPLETED | NOT STARTED | NOT STARTED | NOT STARTED | NOT STARTED |
-| Works | COMPLETED | COMPLETED | NOT STARTED | NOT STARTED | NOT STARTED | NOT STARTED |
-| Lab | COMPLETED (structure) | COMPLETED | NOT STARTED | BLOCKED (interaction capture needed) | NOT STARTED | NOT STARTED |
-| Resources | COMPLETED (listing) | COMPLETED | NOT STARTED | NOT STARTED | NOT STARTED | NOT STARTED |
-| Contact | COMPLETED | COMPLETED | NOT STARTED | NOT STARTED | NOT STARTED | NOT STARTED |
-| FAQ | COMPLETED | COMPLETED | NOT STARTED | NOT STARTED | NOT STARTED | NOT STARTED |
-| Privacy | COMPLETED | COMPLETED | NOT STARTED | NOT STARTED | NOT STARTED | NOT STARTED |
-| Project pages (31) | NOT STARTED | NOT STARTED | NOT STARTED | NOT STARTED | NOT STARTED | NOT STARTED |
-| Articles (~56) | NOT STARTED | NOT STARTED | NOT STARTED | NOT STARTED | NOT STARTED | NOT STARTED |
+| Page | Dev route | Render | Notes |
+|---|---|---|---|
+| Home | `/` | ✅ 200 | hero/about/reach/helix/process/works/tm+cta/footer |
+| About | `/about` | ✅ 200 | |
+| Works | `/works` | ✅ 200 | all31 `*-p-800` present |
+| Lab | `/lab` | ✅ 200 | montreval-case images synced |
+| Contact | `/contact` | ✅ 200 | form is client-side demo (no backend — documented) |
+| Resources | `/resources` | ✅ 200 |50 cards all in DOM (paged via `hidden`), filters/search/pager; all blog-art present |
+| FAQ | `/faq` | ✅ 200 |11 items |
+| Privacy | `/privacy-policy` | ✅ 200 |8 clauses incl. full Cookies section |
+
+## Pending fixes / known gaps
+
+1. ~~Asset re-capture~~ DONE — run `48924512715`,0 missing refs (audit script re-run).
+2. Visual discrepancy audit (Instruction 4): automated asset + text parity DONE; pixel-level comparison vs reference shots pending (M10).
+3. Menu `is-current` dot: wired via `usePathname` (done); visual check pending.
+4. Footer curtain/mini-page flyover simplified to static preview panel (documented).
+5. Hero WebGL texture grid, helix GL, globe = canvas/CSS approximations (documented).
+6. `image-search/` + `.fetchjob/` cleanup + workflow revert at project end.
 
 ## Infrastructure notes
 
-- Reference material lives in `fetched/` (git-ignored, ~72 MB) + remote safety copy branch `capture-data` (delete at project end).
-- Capture pipeline: `.github/workflows/fetch.yml` + `.fetchjob/scripts/` (merged to main via PRs #1, #2 — revert both at project end to leave main clean).
-- Re-capture: `gh workflow run fetch.yml` (updates `capture-data`), then pull tarball via `codeload.github.com`.
-- Stack decision (proposed, pending user confirmation): Next.js (App Router) + TypeScript + Tailwind + Lenis; custom animation layer mirroring original module structure (intro/about/helix/prc/work/tm/curtain). No GSAP dependency unless needed.
+- Reference material: `fetched/` (git-ignored) + remote `capture-data` branch.
+- Re-capture: `gh workflow run fetch.yml` → `curl codeload.github.com/.../capture-data` → extract over `fetched/`.
+- `node_modules/` untracked as of `7acef26` (repo history still carries it — filter at project end if size matters).
