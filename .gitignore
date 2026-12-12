@@ -5,3 +5,5 @@ out/
 
 # deps
 node_modules/
+
+.next/

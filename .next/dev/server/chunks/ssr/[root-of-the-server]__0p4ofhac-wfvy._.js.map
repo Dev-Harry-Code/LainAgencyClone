@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///home/user/LainAgencyClone/app/page.tsx"],"sourcesContent":["export default function HomePage() {\n  return (\n    <main>\n      <div style={{ height: \"100vh\" }} />\n    </main>\n  );\n}\n"],"names":["HomePage","style","height"],"mappings":";;;;;;AAAe,SAASA;IACtB,qBACE,8OAAC;kBACC,cAAA,8OAAC;YAAIC,OAAO;gBAAEC,QAAQ;YAAQ;;;;;;;;;;;AAGpC"}}]
-}
