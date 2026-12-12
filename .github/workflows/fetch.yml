@@ -6,6 +6,8 @@ on:
         description: "Base URL"
         required: true
         default: "https://lainagency.com/"
+permissions:
+  contents: write
 jobs:
   fetch:
     runs-on: ubuntu-latest
@@ -32,10 +34,35 @@ jobs:
       - name: Forensic capture (DOM, network, screenshots, tokens, assets)
         run: python .fetchjob/scripts/forensics.py out/forensics
 
+      - name: Summary
+        run: |
+          {
+            echo "## Capture summary"
+            echo "- files: $(find out -type f | wc -l)"
+            echo "- size: $(du -sh out | cut -f1)"
+            echo "- html pages: $(ls out/forensics/html 2>/dev/null | wc -l)"
+            echo "- screenshots: $(ls out/forensics/shots 2>/dev/null | wc -l)"
+            echo "- assets: $(find out/forensics/assets -type f 2>/dev/null | wc -l)"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Push capture to capture-data branch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          find out -type f -size +90M -print -delete
+          cd out
+          git init -q -b capture-data
+          git config user.email "capture@local"
+          git config user.name "capture"
+          git add -A
+          git commit -q -m "forensic capture ${GITHUB_RUN_ID}"
+          git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" capture-data
+          echo "pushed capture-data"
+
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
           name: site
           path: out
-          retention-days: 7
+          retention-days: 3
           if-no-files-found: error
