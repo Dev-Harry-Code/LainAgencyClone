@@ -1,0 +1,41 @@
+name: fetch
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "URL to fetch"
+        required: true
+        default: "https://lainagency.com/"
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch site (HTML + assets)
+        run: |
+          mkdir -p out
+          python .fetchjob/scripts/fetch_site.py "${{ inputs.url }}" out
+
+      - name: Install Playwright
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+
+      - name: Screenshots + design tokens
+        run: python .fetchjob/scripts/screenshot.py "${{ inputs.url }}" out/screenshots
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: out
+          retention-days: 7
+          if-no-files-found: error
