@@ -61,6 +61,9 @@ def safe_path(url: str) -> Path:
 
 
 network_all = {}
+
+
+dom_urls = {}
 tokens_out = {}
 libs_out = {}
 fonts_out = {}
@@ -254,6 +257,22 @@ with sync_playwright() as p:
         except Exception as e:
             print(f"  lazy scroll failed: {e}", flush=True)
 
+        # collect same-origin asset urls referenced in DOM (data-src/data-lazy/src)
+        try:
+            dom_urls[name] = page.evaluate("""() => {
+                const out = new Set();
+                document.querySelectorAll('img,video,source').forEach(el => {
+                    ['src','data-src','data-lazy','data-original','poster'].forEach(a => {
+                        const v = el.getAttribute(a);
+                        if (v && (v.startsWith('/') || v.startsWith(location.origin))) out.add(v);
+                    });
+                });
+                return Array.from(out);
+            }""")
+            print(f"  dom urls {len(dom_urls[name])}", flush=True)
+        except Exception as e:
+            print(f"  dom urls failed: {e}", flush=True)
+
         # screenshots
         try:
             page.screenshot(path=str(out / "shots" / f"{name}-full-1440.jpg"),
@@ -329,6 +348,13 @@ with sync_playwright() as p:
                               ".svg", ".png", ".jpg", ".jpeg", ".webp", ".gif", ".avif",
                               ".mp4", ".webm")) or "/api/shot" in u or "/images/" in u:
                 todo.append(u)
+
+    for name, urls in dom_urls.items():
+        for u in urls:
+            full = u if u.startswith("http") else BASE + u
+            if full.startswith(BASE) and full not in seen:
+                seen.add(full)
+                todo.append(full)
 
     print(f"downloading {len(todo)} same-origin assets", flush=True)
     # download from the homepage context (same origin)
