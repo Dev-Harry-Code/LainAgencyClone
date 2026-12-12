@@ -1,5 +1,6 @@
 "use client";
 
+import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { useMenu } from "./Providers";
 
@@ -41,6 +42,7 @@ function StudioTime() {
 
 export default function OverlayMenu() {
   const { open, close } = useMenu();
+  const pathname = usePathname();
 
   return (
     <nav
@@ -61,10 +63,10 @@ export default function OverlayMenu() {
           {LINKS.map((l) => (
             <li className="menu_item" key={l.n}>
               <a
-                className="menu_a"
+                className={`menu_a${l.href === pathname ? " is-current" : ""}`}
                 href={l.href}
                 onClick={close}
-                aria-current={l.href === "/" ? undefined : undefined}
+                aria-current={l.href === pathname ? "page" : undefined}
               >
                 <span className="mono menu_n">{l.n}</span>
                 <span className="menu_t">
