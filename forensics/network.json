@@ -1,0 +1,3088 @@
+{
+ "home": {
+  "responses": [
+   {
+    "url": "https://lainagency.com/",
+    "status": 200,
+    "type": "document",
+    "ctype": "text/html"
+   },
+   {
+    "url": "https://lainagency.com/cdn-cgi/trace",
+    "status": 200,
+    "type": "fetch",
+    "ctype": "text/plain"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-BWX6KZU4.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-3EFTXLPV.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-VA2I5VL6.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-WFEGR7U4.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/fonts/Aspekta-350.woff2",
+    "status": 200,
+    "type": "font",
+    "ctype": "font/woff2"
+   },
+   {
+    "url": "https://lainagency.com/fonts/Aspekta-500.woff2",
+    "status": 200,
+    "type": "font",
+    "ctype": "font/woff2"
+   },
+   {
+    "url": "https://lainagency.com/images/lain-logo.svg",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/svg+xml"
+   },
+   {
+    "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript;charset=UTF-8"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-V7EJ3KAA.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/fonts/Aspekta-400.woff2",
+    "status": 200,
+    "type": "font",
+    "ctype": "font/woff2"
+   },
+   {
+    "url": "https://lainagency.com/js/lain.min.js?v=a5225ede",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/fonts/geist-mono-or3nQ6H-1_WfwkMZI_qYFrcdmg.woff2",
+    "status": 200,
+    "type": "font",
+    "ctype": "font/woff2"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-HRCNZTVW.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/images/dribbble-select.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/25866499_Cowboy-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/24653921_Besnard-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/26806967_NIO-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27778157_Rattl-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/26686838_Clario-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/25673178_Xpend-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27643326_Lima-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/26669622_Ironclad-Titans-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/26361193_OUTVERGE-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27569879_UN-p-1080.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/26624315_Serenica-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27589118_MS-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/26614859_Airvo-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27531286_SC-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/26375242_Ghia-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27119196_NH-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27324500_Collison-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/26574194_08sircus-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/25944903_bevone-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/works/arcmail-p-1080.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/26025972_Matsuda-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27708474_Morgana-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/26080391_memobottle-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/26427853_Omni-p-1080.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27673404_Loire-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/26421725_NeuroNest-p-1080.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/24974265_DC-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/25812496_HL-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27702409_MODO-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27497856_Nexwell-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27462147_Syntra-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/25690037_Archivr-p-1080.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/26115160_BlockBills-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/24217202_Jil-Sander-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27005176_Aerium-p-1080.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/24134849_Givenchy-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/26549146_Convo-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/26240656_Auralee-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27216931_Vale-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/26197556_DI-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/26236050_Auralee-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/works/creagen-hayes-p-1080.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/25570147_FH-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27455678_Avenor-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27162796_PMA-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/works/outverge-p-1080.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/26692170_NeuroNest-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27396405_Montreval-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/25930290_Lapalma-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27478173_Syntra-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27275535_Monolith-p-1080.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27017549_Aerium-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27159288_PMA-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27058874_VC-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lain-dribbble.lainwebdigital.workers.dev/",
+    "status": 200,
+    "type": "fetch",
+    "ctype": "application/json"
+   },
+   {
+    "url": "https://lainagency.com/media/lain-logo-m.glb",
+    "status": 200,
+    "type": "fetch",
+    "ctype": "model/gltf-binary"
+   },
+   {
+    "url": "https://lainagency.com/media/27782711_Verion.mp4",
+    "status": 200,
+    "type": "media",
+    "ctype": "video/mp4"
+   },
+   {
+    "url": "https://lainagency.com/media/27594360_Cira.mp4",
+    "status": 200,
+    "type": "media",
+    "ctype": "video/mp4"
+   },
+   {
+    "url": "https://lainagency.com/media/26288457_NeuroNest.mp4",
+    "status": 200,
+    "type": "media",
+    "ctype": "video/mp4"
+   },
+   {
+    "url": "https://lainagency.com/media/lain-about.mp4",
+    "status": 200,
+    "type": "media",
+    "ctype": "video/mp4"
+   },
+   {
+    "url": "https://lainagency.com/media/27621487_NS.mp4",
+    "status": 200,
+    "type": "media",
+    "ctype": "video/mp4"
+   },
+   {
+    "url": "https://lainagency.com/media/25639187_Archivr.mp4",
+    "status": 200,
+    "type": "media",
+    "ctype": "video/mp4"
+   },
+   {
+    "url": "https://lainagency.com/media/lain-reel.mp4",
+    "status": 200,
+    "type": "media",
+    "ctype": "video/mp4"
+   },
+   {
+    "url": "https://lainagency.com/api/shot?src=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F49893600%2Ffile%2Fstill-77b65dceaccb3ba39dee45c3a9c9d7b0.png&w=160",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/api/shot?src=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F49892952%2Ffile%2Fstill-c2923e64b8f7fb19543b1dd6fcc1ba8d.png&w=160",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/api/shot?src=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F49904910%2Ffile%2Fstill-979da72c290d1573799350ed1eef81e9.png&w=160",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/cdn-cgi/rum?",
+    "status": 204,
+    "type": "xhr",
+    "ctype": "text/plain"
+   },
+   {
+    "url": "https://lainagency.com/media/27610251_MAVELLE.mp4",
+    "status": 200,
+    "type": "media",
+    "ctype": "video/mp4"
+   },
+   {
+    "url": "https://connect.facebook.net/en_US/fbevents.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "application/x-javascript; charset=utf-8"
+   },
+   {
+    "url": "https://www.googletagmanager.com/gtag/js?id=G-QKVGV9LD2Z",
+    "status": 200,
+    "type": "script",
+    "ctype": "application/javascript; charset=UTF-8"
+   },
+   {
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-QKVGV9LD2Z&gtm=45je6c91v9266345596za200zd9266345596xf1&_p=1797045678507&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&cid=1830235850.1797045687&frm=0&ngs=1&pscdl=noapi&rcb=11&sr=1440x900&uaa=x86&uab=64&uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938468~120213116~120385423~124706729~124706737~124896444&dt=LAIN%20%7C%20Website%2C%20UI%2FUX%20%26%20Branding%20Agency&dl=https%3A%2F%2Flainagency.com%2F&dp=%2F&sid=1797045687&sct=1&seg=0&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.anonymize_ip=true&tfd=8811",
+    "status": 204,
+    "type": "fetch",
+    "ctype": "text/plain"
+   },
+   {
+    "url": "https://lainagency.com/api/shot?src=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F49893600%2Ffile%2Fstill-77b65dceaccb3ba39dee45c3a9c9d7b0.png&w=160",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27462147_Syntra-p-500.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27017549_Aerium-p-500.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27119196_NH-p-500.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27412132_Rus-p-500.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/26806967_NIO-p-500.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/26624315_Serenica-p-500.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/ph-08-strip.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27673404_Loire-p-500.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27213762_Floware-p-500.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27373288_Montreval-p-500.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/26336713_OUTVERGE-p-500.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27288946_JH-p-500.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/api/shot?src=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F49892952%2Ffile%2Fstill-c2923e64b8f7fb19543b1dd6fcc1ba8d.png&w=160",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/media/lain-about.mp4",
+    "status": 206,
+    "type": "media",
+    "ctype": "video/mp4"
+   },
+   {
+    "url": "https://lainagency.com/media/27610251_MAVELLE.mp4",
+    "status": 200,
+    "type": "media",
+    "ctype": "video/mp4"
+   },
+   {
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-QKVGV9LD2Z&gtm=45je6c91v9266345596za200zd9266345596xf1&_p=1797045678507&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&_eu=AAAAAAQ&cid=1830235850.1797045687&frm=0&ngs=1&pscdl=noapi&rcb=11&sr=1440x900&uaa=x86&uab=64&uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=2&tag_exp=115938465~115938468~120213116~120385423~124706729~124706737~124896444&sid=1797045687&sct=1&seg=1&dl=https%3A%2F%2Flainagency.com%2F&dt=LAIN%20%7C%20Website%2C%20UI%2FUX%20%26%20Branding%20Agency&en=scroll&_ee=1&ep.anonymize_ip=true&epn.percent_scrolled=25&_et=32665&tfd=46608",
+    "status": 204,
+    "type": "fetch",
+    "ctype": "text/plain"
+   },
+   {
+    "url": "https://lainagency.com/media/27594360_Cira.mp4",
+    "status": 206,
+    "type": "media",
+    "ctype": "video/mp4"
+   },
+   {
+    "url": "https://lainagency.com/media/27621487_NS.mp4",
+    "status": 206,
+    "type": "media",
+    "ctype": "video/mp4"
+   },
+   {
+    "url": "https://lainagency.com/media/26288457_NeuroNest.mp4",
+    "status": 206,
+    "type": "media",
+    "ctype": "video/mp4"
+   },
+   {
+    "url": "https://lainagency.com/media/27782711_Verion.mp4",
+    "status": 206,
+    "type": "media",
+    "ctype": "video/mp4"
+   },
+   {
+    "url": "https://lainagency.com/media/26288457_NeuroNest.mp4",
+    "status": 206,
+    "type": "media",
+    "ctype": "video/mp4"
+   },
+   {
+    "url": "https://lainagency.com/media/27602125_Elios.mp4",
+    "status": 200,
+    "type": "media",
+    "ctype": "video/mp4"
+   },
+   {
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-QKVGV9LD2Z&gtm=45je6c91v9266345596za200zd9266345596xf1&_p=1797045678507&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&_eu=AAAAAAQ&cid=1830235850.1797045687&frm=0&ngs=1&pscdl=noapi&rcb=11&sr=1440x900&uaa=x86&uab=64&uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&tag_exp=115938465~115938468~120213116~120385423~124706729~124706737~124896444&sid=1797045687&sct=1&seg=1&dl=https%3A%2F%2Flainagency.com%2F&dt=LAIN%20%7C%20Website%2C%20UI%2FUX%20%26%20Branding%20Agency&_s=3&tfd=52294",
+    "status": 204,
+    "type": "fetch",
+    "ctype": "text/plain"
+   },
+   {
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-QKVGV9LD2Z&gtm=45je6c91v9266345596za200zd9266345596xf1&_p=1797045678507&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&cid=1830235850.1797045687&frm=0&ngs=1&pscdl=noapi&rcb=11&sr=1440x900&uaa=x86&uab=64&uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=4&tag_exp=115938465~115938468~120213116~120385423~124706729~124706737~124896444&sid=1797045687&sct=1&seg=1&dl=https%3A%2F%2Flainagency.com%2F&dt=LAIN%20%7C%20Website%2C%20UI%2FUX%20%26%20Branding%20Agency&en=scroll&ep.anonymize_ip=true&epn.percent_scrolled=90&_et=1789&tfd=57507",
+    "status": 204,
+    "type": "fetch",
+    "ctype": "text/plain"
+   },
+   {
+    "url": "https://lainagency.com/api/shot?src=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F49904910%2Ffile%2Fstill-979da72c290d1573799350ed1eef81e9.png&w=160",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/26624315_Serenica-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27462147_Syntra-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27119196_NH-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27017549_Aerium-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/26806967_NIO-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27673404_Loire-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/api/shot?src=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F49893600%2Ffile%2Fstill-77b65dceaccb3ba39dee45c3a9c9d7b0.png&w=160",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/media/lain-about.mp4",
+    "status": 206,
+    "type": "media",
+    "ctype": "video/mp4"
+   },
+   {
+    "url": "https://lainagency.com/media/27602125_Elios.mp4",
+    "status": 206,
+    "type": "media",
+    "ctype": "video/mp4"
+   },
+   {
+    "url": "https://lainagency.com/media/26288457_NeuroNest.mp4",
+    "status": 206,
+    "type": "media",
+    "ctype": "video/mp4"
+   },
+   {
+    "url": "https://lainagency.com/media/27782711_Verion.mp4",
+    "status": 206,
+    "type": "media",
+    "ctype": "video/mp4"
+   },
+   {
+    "url": "https://lainagency.com/media/27621487_NS.mp4",
+    "status": 206,
+    "type": "media",
+    "ctype": "video/mp4"
+   },
+   {
+    "url": "https://lainagency.com/media/27594360_Cira.mp4",
+    "status": 206,
+    "type": "media",
+    "ctype": "video/mp4"
+   },
+   {
+    "url": "https://lainagency.com/",
+    "status": 200,
+    "type": "xhr",
+    "ctype": "text/html"
+   },
+   {
+    "url": "https://lainagency.com/api/shot?src=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F49893600%2Ffile%2Fstill-77b65dceaccb3ba39dee45c3a9c9d7b0.png&w=160",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   }
+  ]
+ },
+ "about": {
+  "responses": [
+   {
+    "url": "https://lainagency.com/about",
+    "status": 200,
+    "type": "document",
+    "ctype": "text/html"
+   },
+   {
+    "url": "https://lainagency.com/js/lain.min.js?v=a5225ede",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-3EFTXLPV.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-BWX6KZU4.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-HRCNZTVW.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-V7EJ3KAA.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-VA2I5VL6.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-WFEGR7U4.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/fonts/Aspekta-350.woff2",
+    "status": 200,
+    "type": "font",
+    "ctype": "font/woff2"
+   },
+   {
+    "url": "https://lainagency.com/fonts/Aspekta-500.woff2",
+    "status": 200,
+    "type": "font",
+    "ctype": "font/woff2"
+   },
+   {
+    "url": "https://lainagency.com/images/lain-logo.svg",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/svg+xml"
+   },
+   {
+    "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript;charset=UTF-8"
+   },
+   {
+    "url": "https://lainagency.com/images/27569879_UN-p-1080.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/ph-08-strip.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/fonts/Aspekta-400.woff2",
+    "status": 200,
+    "type": "font",
+    "ctype": "font/woff2"
+   },
+   {
+    "url": "https://lainagency.com/fonts/geist-mono-or3nQ6H-1_WfwkMZI_qYFrcdmg.woff2",
+    "status": 200,
+    "type": "font",
+    "ctype": "font/woff2"
+   },
+   {
+    "url": "https://lainagency.com/cdn-cgi/trace",
+    "status": 200,
+    "type": "fetch",
+    "ctype": "text/plain"
+   },
+   {
+    "url": "https://lainagency.com/images/27275535_Monolith-p-1080.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/25690037_Archivr-p-1080.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/25384719_Ray-Ban.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/26588190_Zentra-p-1080.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27766428_CH-p-1080.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/25384719_Ray-Ban-p-1080.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27213762_Floware-p-1080.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27373288_Montreval-p-1080.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/cdn-cgi/rum?",
+    "status": 204,
+    "type": "xhr",
+    "ctype": "text/plain"
+   },
+   {
+    "url": "https://lainagency.com/media/27602125_Elios.mp4",
+    "status": 206,
+    "type": "media",
+    "ctype": "video/mp4"
+   },
+   {
+    "url": "https://www.googletagmanager.com/gtag/js?id=G-QKVGV9LD2Z",
+    "status": 200,
+    "type": "script",
+    "ctype": "application/javascript; charset=UTF-8"
+   },
+   {
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-QKVGV9LD2Z&gtm=45je6c91v9266345596za200zd9266345596xf1&_p=1797045871269&gcs=G100&gcd=13q3q3q3q5l1&npa=1&dma_cps=-&dma=0&cid=1800789580.1797045879&frm=0&ngs=1&pscdl=denied&rcb=0&sr=1440x900&uaa=x86&uab=64&uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938465~115938469~120213116~120385423~124706729~124706737&dt=About%20LAIN%20%7C%20Design%20%26%20Technology%20Studio&dl=https%3A%2F%2Flainagency.com%2Fabout&dp=%2Fabout&sid=1797045878&sct=1&seg=0&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.anonymize_ip=true&tfd=8735",
+    "status": 204,
+    "type": "fetch",
+    "ctype": "text/plain"
+   },
+   {
+    "url": "https://lainagency.com/media/27776031_Ordin.mp4",
+    "status": 200,
+    "type": "media",
+    "ctype": "video/mp4"
+   },
+   {
+    "url": "https://lainagency.com/images/27373288_Montreval-p-500.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27699525_Morgana-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27766428_CH-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27766428_CH-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/media/27602125_Elios.mp4",
+    "status": 206,
+    "type": "media",
+    "ctype": "video/mp4"
+   },
+   {
+    "url": "https://lainagency.com/media/27776031_Ordin.mp4",
+    "status": 206,
+    "type": "media",
+    "ctype": "video/mp4"
+   },
+   {
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-QKVGV9LD2Z&gtm=45je6c91v9266345596za200zd9266345596xf1&_p=1797045871269&gcs=G100&gcd=13q3q3q3q5l1&npa=1&dma_cps=-&dma=0&cid=1800789580.1797045879&frm=0&ngs=1&pscdl=denied&rcb=0&sr=1440x900&uaa=x86&uab=64&uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&tag_exp=115938465~115938469~120213116~120385423~124706729~124706737&sid=1797045878&sct=1&seg=1&dl=https%3A%2F%2Flainagency.com%2Fabout&dt=About%20LAIN%20%7C%20Design%20%26%20Technology%20Studio&_s=2&tfd=33411",
+    "status": 204,
+    "type": "fetch",
+    "ctype": "text/plain"
+   },
+   {
+    "url": "https://lainagency.com/media/lain-logo-m.glb",
+    "status": 200,
+    "type": "fetch",
+    "ctype": "model/gltf-binary"
+   },
+   {
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-QKVGV9LD2Z&gtm=45je6c91v9266345596za200zd9266345596xf1&_p=1797045871269&gcs=G100&gcd=13q3q3q3q5l1&npa=1&dma_cps=-&dma=0&cid=1800789580.1797045879&frm=0&ngs=1&pscdl=denied&rcb=0&sr=1440x900&uaa=x86&uab=64&uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=3&tag_exp=115938465~115938469~120213116~120385423~124706729~124706737&sid=1797045878&sct=1&seg=1&dl=https%3A%2F%2Flainagency.com%2Fabout&dt=About%20LAIN%20%7C%20Design%20%26%20Technology%20Studio&en=scroll&_ee=1&ep.anonymize_ip=true&epn.percent_scrolled=75&_et=1713&tfd=35645",
+    "status": 204,
+    "type": "fetch",
+    "ctype": "text/plain"
+   },
+   {
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-QKVGV9LD2Z&gtm=45je6c91v9266345596za200zd9266345596xf1&_p=1797045871269&gcs=G100&gcd=13q3q3q3q5l1&npa=1&dma_cps=-&dma=0&_eu=AEA&ae=a&cid=1800789580.1797045879&frm=0&ngs=1&pscdl=denied&rcb=0&sr=1440x900&uaa=x86&uab=64&uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=4&tag_exp=115938465~115938469~120213116~120385423~124706729~124706737&sid=1797045878&sct=1&seg=1&dl=https%3A%2F%2Flainagency.com%2Fabout&dt=About%20LAIN%20%7C%20Design%20%26%20Technology%20Studio&en=scroll&ep.anonymize_ip=true&epn.percent_scrolled=90&_et=1020&tfd=41604",
+    "status": 204,
+    "type": "fetch",
+    "ctype": "text/plain"
+   }
+  ]
+ },
+ "works": {
+  "responses": [
+   {
+    "url": "https://lainagency.com/works",
+    "status": 200,
+    "type": "document",
+    "ctype": "text/html"
+   },
+   {
+    "url": "https://lainagency.com/js/lain.min.js?v=a5225ede",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-3EFTXLPV.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-BWX6KZU4.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-HRCNZTVW.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-V7EJ3KAA.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-VA2I5VL6.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-WFEGR7U4.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/fonts/Aspekta-350.woff2",
+    "status": 200,
+    "type": "font",
+    "ctype": "font/woff2"
+   },
+   {
+    "url": "https://lainagency.com/fonts/Aspekta-500.woff2",
+    "status": 200,
+    "type": "font",
+    "ctype": "font/woff2"
+   },
+   {
+    "url": "https://lainagency.com/images/lain-logo.svg",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/svg+xml"
+   },
+   {
+    "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript;charset=UTF-8"
+   },
+   {
+    "url": "https://lainagency.com/images/ph-08-strip.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/fonts/Aspekta-400.woff2",
+    "status": 200,
+    "type": "font",
+    "ctype": "font/woff2"
+   },
+   {
+    "url": "https://lainagency.com/fonts/geist-mono-or3nQ6H-1_WfwkMZI_qYFrcdmg.woff2",
+    "status": 200,
+    "type": "font",
+    "ctype": "font/woff2"
+   },
+   {
+    "url": "https://lainagency.com/images/works/verden-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/works/arcmail-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/works/rus-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/cdn-cgi/trace",
+    "status": 200,
+    "type": "fetch",
+    "ctype": "text/plain"
+   },
+   {
+    "url": "https://lainagency.com/cdn-cgi/rum?",
+    "status": 204,
+    "type": "xhr",
+    "ctype": "text/plain"
+   },
+   {
+    "url": "https://lainagency.com/images/works/james-holt-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/works/monolith-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://www.googletagmanager.com/gtag/js?id=G-QKVGV9LD2Z",
+    "status": 200,
+    "type": "script",
+    "ctype": "application/javascript; charset=UTF-8"
+   },
+   {
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-QKVGV9LD2Z&gtm=45je6c91v9266345596za200zd9266345596xf1&_p=1797045921151&gcs=G100&gcd=13q3q3q3q5l1&npa=1&dma_cps=-&dma=0&cid=1909044300.1797045925&frm=0&ngs=1&pscdl=denied&rcb=11&sr=1440x900&uaa=x86&uab=64&uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938466~115938468~120213116~120385423~124706729~124706737&dt=Selected%20Works%20%7C%20LAIN%20Website%2C%20Branding%20%26%20App%20Design&dl=https%3A%2F%2Flainagency.com%2Fworks&dp=%2Fworks&sid=1797045924&sct=1&seg=0&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.anonymize_ip=true&tfd=4625",
+    "status": 204,
+    "type": "fetch",
+    "ctype": "text/plain"
+   },
+   {
+    "url": "https://lainagency.com/images/works/montreval-v2-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/works/urbanova-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/works/kiosk-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/works/auralee-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/works/aurel-vance-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/media/kiosk-home-m.mp4",
+    "status": 200,
+    "type": "media",
+    "ctype": "video/mp4"
+   },
+   {
+    "url": "https://lainagency.com/images/works/stonehaven-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/works/creagen-hayes-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/works/lima-ai-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/media/27776031_Ordin-m.mp4",
+    "status": 200,
+    "type": "media",
+    "ctype": "video/mp4"
+   },
+   {
+    "url": "https://lainagency.com/images/works/weyve-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/works/ordin-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/works/floware-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/works/outverge-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/works/lago-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/works/aerium-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/works/axiss-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/media/27691125_LAGO-m.mp4",
+    "status": 200,
+    "type": "media",
+    "ctype": "video/mp4"
+   },
+   {
+    "url": "https://lainagency.com/images/works/mavelle-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/works/fleetly-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/works/omni-agent-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/works/elios-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/media/mavelle-slide-01.mp4",
+    "status": 200,
+    "type": "media",
+    "ctype": "video/mp4"
+   },
+   {
+    "url": "https://lainagency.com/images/works/loire-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/works/nexwell-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/works/gravixpoint-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/works/seon-clinic-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/media/27602125_Elios-m.mp4",
+    "status": 200,
+    "type": "media",
+    "ctype": "video/mp4"
+   },
+   {
+    "url": "https://lainagency.com/images/works/syntra-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/works/morgana-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/works/ovia-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/media/ovia-home-m.mp4",
+    "status": 200,
+    "type": "media",
+    "ctype": "video/mp4"
+   },
+   {
+    "url": "https://lainagency.com/media/lain-logo-m.glb",
+    "status": 200,
+    "type": "fetch",
+    "ctype": "model/gltf-binary"
+   },
+   {
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-QKVGV9LD2Z&gtm=45je6c91v9266345596za200zd9266345596xf1&_p=1797045921151&gcs=G100&gcd=13q3q3q3q5l1&npa=1&dma_cps=-&dma=0&cid=1909044300.1797045925&frm=0&ngs=1&pscdl=denied&rcb=11&sr=1440x900&uaa=x86&uab=64&uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&tag_exp=115616986~115938466~115938468~120213116~120385423~124706729~124706737&sid=1797045924&sct=1&seg=0&dl=https%3A%2F%2Flainagency.com%2Fworks&dt=Selected%20Works%20%7C%20LAIN%20Website%2C%20Branding%20%26%20App%20Design&_s=2&tfd=12697",
+    "status": 204,
+    "type": "fetch",
+    "ctype": "text/plain"
+   },
+   {
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-QKVGV9LD2Z&gtm=45je6c91v9266345596za200zd9266345596xf1&_p=1797045921151&gcs=G100&gcd=13q3q3q3q5l1&npa=1&dma_cps=-&dma=0&_eu=AEA&ae=a&cid=1909044300.1797045925&frm=0&ngs=1&pscdl=denied&rcb=11&sr=1440x900&uaa=x86&uab=64&uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=3&tag_exp=115616986~115938466~115938468~120213116~120385423~124706729~124706737&sid=1797045924&sct=1&seg=0&dl=https%3A%2F%2Flainagency.com%2Fworks&dt=Selected%20Works%20%7C%20LAIN%20Website%2C%20Branding%20%26%20App%20Design&en=scroll&ep.anonymize_ip=true&epn.percent_scrolled=90&_et=875&tfd=17697",
+    "status": 204,
+    "type": "fetch",
+    "ctype": "text/plain"
+   }
+  ]
+ },
+ "lab": {
+  "responses": [
+   {
+    "url": "https://lainagency.com/lab",
+    "status": 200,
+    "type": "document",
+    "ctype": "text/html"
+   },
+   {
+    "url": "https://lainagency.com/js/lain.min.js?v=a5225ede",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-3EFTXLPV.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-BWX6KZU4.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-HRCNZTVW.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-V7EJ3KAA.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-VA2I5VL6.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-WFEGR7U4.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/fonts/Aspekta-350.woff2",
+    "status": 200,
+    "type": "font",
+    "ctype": "font/woff2"
+   },
+   {
+    "url": "https://lainagency.com/fonts/Aspekta-500.woff2",
+    "status": 200,
+    "type": "font",
+    "ctype": "font/woff2"
+   },
+   {
+    "url": "https://lainagency.com/images/lain-logo.svg",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/svg+xml"
+   },
+   {
+    "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript;charset=UTF-8"
+   },
+   {
+    "url": "https://lainagency.com/cdn-cgi/trace",
+    "status": 200,
+    "type": "fetch",
+    "ctype": "text/plain"
+   },
+   {
+    "url": "https://lainagency.com/css/stories.css?v=5dcaaa6d",
+    "status": 200,
+    "type": "stylesheet",
+    "ctype": "text/css"
+   },
+   {
+    "url": "https://lainagency.com/images/ph-08-strip.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/fonts/Aspekta-400.woff2",
+    "status": 200,
+    "type": "font",
+    "ctype": "font/woff2"
+   },
+   {
+    "url": "https://lainagency.com/fonts/geist-mono-or3nQ6H-1_WfwkMZI_qYFrcdmg.woff2",
+    "status": 200,
+    "type": "font",
+    "ctype": "font/woff2"
+   },
+   {
+    "url": "https://lainagency.com/cdn-cgi/rum?",
+    "status": 204,
+    "type": "xhr",
+    "ctype": "text/plain"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/campaign-YHR4CZEZ.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-FU3EVXFF.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval/cap.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval/bag.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval/walk.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/clubs/5i.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/clubs/dr.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval/glove.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval/balls.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/clubs/sw.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/clubs/pw.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/clubs/pt.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/clubs/8i.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/fonts/PinyonScript.woff2",
+    "status": 200,
+    "type": "font",
+    "ctype": "font/woff2"
+   },
+   {
+    "url": "https://lainagency.com/fonts/Archivo-wide.woff2",
+    "status": 200,
+    "type": "font",
+    "ctype": "font/woff2"
+   },
+   {
+    "url": "https://www.googletagmanager.com/gtag/js?id=G-QKVGV9LD2Z",
+    "status": 200,
+    "type": "script",
+    "ctype": "application/javascript; charset=UTF-8"
+   },
+   {
+    "url": "https://connect.facebook.net/en_US/fbevents.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "application/x-javascript; charset=utf-8"
+   },
+   {
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-QKVGV9LD2Z&gtm=45je6c91v9266345596za200zd9266345596xf1&_p=1797045938191&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&_eu=AAAAAAQ&cid=1830235850.1797045687&frm=0&ngs=1&pscdl=noapi&rcb=8&sr=1440x900&uaa=x86&uab=64&uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115938466~115938468~119404697~120213116~120385422~124706729~124706737~124896446&dt=Lab%20%7C%20LAIN%2C%20How%20a%20Brand%20and%20Website%20Get%20Built&dl=https%3A%2F%2Flainagency.com%2Flab&dp=%2Flab&sid=1797045687&sct=1&seg=1&en=page_view&_ee=1&ep.anonymize_ip=true&_et=1&tfd=27272",
+    "status": 204,
+    "type": "fetch",
+    "ctype": "text/plain"
+   },
+   {
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-QKVGV9LD2Z&gtm=45je6c91v9266345596za200zd9266345596xf1&_p=1797045938191&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&_eu=AAAAAAQ&cid=1830235850.1797045687&frm=0&ngs=1&pscdl=noapi&rcb=8&sr=1440x900&uaa=x86&uab=64&uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=2&tag_exp=115938466~115938468~119404697~120213116~120385422~124706729~124706737~124896446&sid=1797045687&sct=1&seg=1&dl=https%3A%2F%2Flainagency.com%2Flab&dt=Lab%20%7C%20LAIN%2C%20How%20a%20Brand%20and%20Website%20Get%20Built&en=scroll&_ee=1&ep.anonymize_ip=true&epn.percent_scrolled=25&_et=78795&tfd=108110",
+    "status": 204,
+    "type": "fetch",
+    "ctype": "text/plain"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/ref-swing2.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/mv-links.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/ref-irons.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/mv-mist.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/ref-golfer.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/mv-green.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/ref-course.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/mv-walk.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/ref-swing.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/ref-aerial.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/ref-cup.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/ref-links.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/ref-club.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/mv-swing.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/brand-02.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/brand-09.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/brand-thumb2.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/brand-01.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/brand-03.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/brand-05.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/brand-07.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/brand-06.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/brand-thumb1.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/brand-04.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/mock-01.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/mock-06.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/mock-05.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/mock-thumb.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/social-08.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/brand-10.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/brand-08.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/deck-03.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/deck-05.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/deck-02.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/mock-04.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/deck-08.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/social-thumb.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/deck-07.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/social-09.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/mock-07.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/social-img.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/deck-06.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/deck-01.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/deck-04.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/mock-02.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/hero-nav.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/home-5.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/home-2.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/home-6.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/hero-title.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/hero-photo.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/cc-clubhouse.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/home-7.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/home-3.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/home-4.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/cc-morning.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/partnership-6.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/membership-4.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/partnership-1.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/partnership-4.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/membership-6.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/membership-2.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/about-6.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/about-1.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/membership-3.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/about-4.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/membership-1.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/about-7.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/membership-7.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/about-5.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/partnership-2.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/partnership-7.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/partnership-8.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/partnership-5.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/partnership-3.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/about-3.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/membership-5.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/montreval-case/about-2.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-QKVGV9LD2Z&gtm=45je6c91v9266345596za200zd9266345596xf1&_p=1797045938191&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&_eu=AAAAAAQ&cid=1830235850.1797045687&frm=0&ngs=1&pscdl=noapi&rcb=8&sr=1440x900&uaa=x86&uab=64&uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&tag_exp=115938466~115938468~119404697~120213116~120385422~124706729~124706737~124896446&sid=1797045687&sct=1&seg=1&dl=https%3A%2F%2Flainagency.com%2Flab&dt=Lab%20%7C%20LAIN%2C%20How%20a%20Brand%20and%20Website%20Get%20Built&_s=3&tfd=151055",
+    "status": 204,
+    "type": "fetch",
+    "ctype": "text/plain"
+   },
+   {
+    "url": "https://lainagency.com/images/27766428_CH-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27288946_JH-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27213762_Floware-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27412132_Rus-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27668514_Morgana-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27691125_LAGO-still-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27610251_MAVELLE-still-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27569879_UN-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27251599_Arcmail-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27326430_Yukiyo-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27355122_Verden-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27131323_VC-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27488949_GP-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27776031_Ordin-still-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/27514720_Monolith-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/media/27776031_Ordin.mp4",
+    "status": 206,
+    "type": "media",
+    "ctype": "video/mp4"
+   },
+   {
+    "url": "https://lainagency.com/images/27602125_Elios-still-p-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/media/27691125_LAGO.mp4",
+    "status": 200,
+    "type": "media",
+    "ctype": "video/mp4"
+   },
+   {
+    "url": "https://lainagency.com/media/27610251_MAVELLE.mp4",
+    "status": 206,
+    "type": "media",
+    "ctype": "video/mp4"
+   },
+   {
+    "url": "https://lainagency.com/media/27602125_Elios.mp4",
+    "status": 206,
+    "type": "media",
+    "ctype": "video/mp4"
+   },
+   {
+    "url": "https://lainagency.com/media/lain-logo-m.glb",
+    "status": 200,
+    "type": "fetch",
+    "ctype": "model/gltf-binary"
+   },
+   {
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-QKVGV9LD2Z&gtm=45je6c91v9266345596za200zd9266345596xf1&_p=1797045938191&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&cid=1830235850.1797045687&frm=0&ngs=1&pscdl=noapi&rcb=8&sr=1440x900&uaa=x86&uab=64&uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=4&tag_exp=115938466~115938468~119404697~120213116~120385422~124706729~124706737~124896446&sid=1797045687&sct=1&seg=1&dl=https%3A%2F%2Flainagency.com%2Flab&dt=Lab%20%7C%20LAIN%2C%20How%20a%20Brand%20and%20Website%20Get%20Built&en=scroll&ep.anonymize_ip=true&epn.percent_scrolled=90&_et=3333&tfd=159729",
+    "status": 204,
+    "type": "fetch",
+    "ctype": "text/plain"
+   },
+   {
+    "url": "https://lainagency.com/media/27776031_Ordin.mp4",
+    "status": 206,
+    "type": "media",
+    "ctype": "video/mp4"
+   }
+  ]
+ },
+ "resources": {
+  "responses": [
+   {
+    "url": "https://lainagency.com/resources",
+    "status": 200,
+    "type": "document",
+    "ctype": "text/html"
+   },
+   {
+    "url": "https://lainagency.com/js/lain.min.js?v=a5225ede",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-3EFTXLPV.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-BWX6KZU4.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-HRCNZTVW.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-V7EJ3KAA.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-VA2I5VL6.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-WFEGR7U4.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/fonts/Aspekta-350.woff2",
+    "status": 200,
+    "type": "font",
+    "ctype": "font/woff2"
+   },
+   {
+    "url": "https://lainagency.com/fonts/Aspekta-500.woff2",
+    "status": 200,
+    "type": "font",
+    "ctype": "font/woff2"
+   },
+   {
+    "url": "https://lainagency.com/images/lain-logo.svg",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/svg+xml"
+   },
+   {
+    "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript;charset=UTF-8"
+   },
+   {
+    "url": "https://lainagency.com/images/ph-08-strip.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/fonts/Aspekta-400.woff2",
+    "status": 200,
+    "type": "font",
+    "ctype": "font/woff2"
+   },
+   {
+    "url": "https://lainagency.com/fonts/geist-mono-or3nQ6H-1_WfwkMZI_qYFrcdmg.woff2",
+    "status": 200,
+    "type": "font",
+    "ctype": "font/woff2"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/ai-search-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/accessibility-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/business-card-design-guide-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/cdn-cgi/trace",
+    "status": 200,
+    "type": "fetch",
+    "ctype": "text/plain"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/instagram-content-pillars-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/webflow-wp-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/poster-design-principles-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/pitch-deck-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/ecommerce-product-page-design-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/app-design-handoff-to-developers-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/design-system-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/company-profile-design-guide-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/cdn-cgi/rum?",
+    "status": 204,
+    "type": "xhr",
+    "ctype": "text/plain"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/brand-moodboard-guide-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/carousel-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/instagram-reels-covers-templates-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/website-navigation-design-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/infographic-design-guide-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/ig-profile-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/rgb-vs-cmyk-color-guide-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/website-copywriting-guide-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/brand-strategy-for-small-business-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/print-brochure-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/brand-audit-checklist-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/dashboard-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/social-media-brand-style-guide-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/onboarding-ux-design-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/logo-file-formats-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/brand-voice-and-tone-guide-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/typography-hierarchy-in-graphic-design-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/social-templates-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/website-timeline-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/website-forms-that-convert-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/core-web-vitals-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/website-sitemap-planning-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/website-maintenance-checklist-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/how-to-choose-a-brand-name-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/packaging-design-guide-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/identity-vs-logo-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/mobile-app-navigation-patterns-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/social-media-content-calendar-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/rebrand-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/brand-guidelines-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/ui-vs-ux-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/homepage-design-best-practices-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/linkedin-company-page-design-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/redirect-map-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/logo-design-process-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/mobile-app-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/landing-page-design-best-practices-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/brand-colours-fonts-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://www.googletagmanager.com/gtag/js?id=G-QKVGV9LD2Z",
+    "status": 200,
+    "type": "script",
+    "ctype": "application/javascript; charset=UTF-8"
+   },
+   {
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-QKVGV9LD2Z&gtm=45je6c91v9266345596za200zd9266345596xf1&_p=1797046139513&gcs=G100&gcd=13q3q3q3q5l1&npa=1&dma_cps=-&dma=0&cid=463812005.1797046145&frm=0&ngs=1&pscdl=denied&rcb=11&sr=1440x900&uaa=x86&uab=64&uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=1&tag_exp=115616986~115938465~115938468~120213116~120385422~124706729~124706737&dt=Resources%20%7C%20Website%2C%20Branding%20%26%20App%20Design%20Guides%20by%20LAIN&dl=https%3A%2F%2Flainagency.com%2Fresources&dp=%2Fresources&sid=1797046145&sct=1&seg=0&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&ep.anonymize_ip=true&tfd=7131",
+    "status": 204,
+    "type": "fetch",
+    "ctype": "text/plain"
+   },
+   {
+    "url": "https://lainagency.com/images/blog-art/ux-research-for-startups-hero-800.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/media/lain-logo-m.glb",
+    "status": 200,
+    "type": "fetch",
+    "ctype": "model/gltf-binary"
+   },
+   {
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-QKVGV9LD2Z&gtm=45je6c91v9266345596za200zd9266345596xf1&_p=1797046139513&gcs=G100&gcd=13q3q3q3q5l1&npa=1&dma_cps=-&dma=0&cid=463812005.1797046145&frm=0&ngs=1&pscdl=denied&rcb=11&sr=1440x900&uaa=x86&uab=64&uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&tag_exp=115616986~115938465~115938468~120213116~120385422~124706729~124706737&sid=1797046145&sct=1&seg=0&dl=https%3A%2F%2Flainagency.com%2Fresources&dt=Resources%20%7C%20Website%2C%20Branding%20%26%20App%20Design%20Guides%20by%20LAIN&_s=2&tfd=8573",
+    "status": 204,
+    "type": "fetch",
+    "ctype": "text/plain"
+   }
+  ]
+ },
+ "contact": {
+  "responses": [
+   {
+    "url": "https://lainagency.com/contact",
+    "status": 200,
+    "type": "document",
+    "ctype": "text/html"
+   },
+   {
+    "url": "https://lainagency.com/js/lain.min.js?v=a5225ede",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-3EFTXLPV.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-BWX6KZU4.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-HRCNZTVW.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-V7EJ3KAA.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-VA2I5VL6.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-WFEGR7U4.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/fonts/Aspekta-350.woff2",
+    "status": 200,
+    "type": "font",
+    "ctype": "font/woff2"
+   },
+   {
+    "url": "https://lainagency.com/fonts/Aspekta-500.woff2",
+    "status": 200,
+    "type": "font",
+    "ctype": "font/woff2"
+   },
+   {
+    "url": "https://lainagency.com/images/lain-logo.svg",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/svg+xml"
+   },
+   {
+    "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript;charset=UTF-8"
+   },
+   {
+    "url": "https://lainagency.com/images/ph-08-strip.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/fonts/Aspekta-400.woff2",
+    "status": 200,
+    "type": "font",
+    "ctype": "font/woff2"
+   },
+   {
+    "url": "https://lainagency.com/fonts/geist-mono-or3nQ6H-1_WfwkMZI_qYFrcdmg.woff2",
+    "status": 200,
+    "type": "font",
+    "ctype": "font/woff2"
+   },
+   {
+    "url": "https://lainagency.com/cdn-cgi/trace",
+    "status": 200,
+    "type": "fetch",
+    "ctype": "text/plain"
+   },
+   {
+    "url": "https://lainagency.com/cdn-cgi/rum?",
+    "status": 204,
+    "type": "xhr",
+    "ctype": "text/plain"
+   },
+   {
+    "url": "https://lainagency.com/images/social-pinterest-p-500.jpg",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/jpeg"
+   },
+   {
+    "url": "https://lainagency.com/images/social-linkedin-p-500.jpg",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/jpeg"
+   },
+   {
+    "url": "https://lainagency.com/images/social-behance-p-500.jpg",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/jpeg"
+   },
+   {
+    "url": "https://lainagency.com/images/social-dribbble-p-500.jpg",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/jpeg"
+   },
+   {
+    "url": "https://lainagency.com/images/social-whatsapp-p-500.jpg",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/jpeg"
+   },
+   {
+    "url": "https://lainagency.com/images/social-instagram-p-500.jpg",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/jpeg"
+   },
+   {
+    "url": "https://lainagency.com/images/social-calendly-p-500.jpg",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/jpeg"
+   },
+   {
+    "url": "https://www.googletagmanager.com/gtag/js?id=G-QKVGV9LD2Z",
+    "status": 200,
+    "type": "script",
+    "ctype": "application/javascript; charset=UTF-8"
+   },
+   {
+    "url": "https://connect.facebook.net/en_US/fbevents.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "application/x-javascript; charset=utf-8"
+   },
+   {
+    "url": "https://lainagency.com/media/lain-logo-m.glb",
+    "status": 200,
+    "type": "fetch",
+    "ctype": "model/gltf-binary"
+   },
+   {
+    "url": "https://lainagency.com/media/lain-reel-720.mp4",
+    "status": 200,
+    "type": "media",
+    "ctype": "video/mp4"
+   },
+   {
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-QKVGV9LD2Z&gtm=45je6c91v9266345596za200zd9266345596xf1&_p=1797046150296&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&_eu=AAAAAAQ&cid=1830235850.1797045687&frm=0&ngs=1&pscdl=noapi&rcb=19&sr=1440x900&uaa=x86&uab=64&uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&tag_exp=115938466~115938469~120213116~120385423~124706729~124706737&dt=Contact%20LAIN%20%7C%20Start%20a%20Website%2C%20Branding%20or%20App%20Project&dl=https%3A%2F%2Flainagency.com%2Fcontact&sid=1797045687&sct=1&seg=1&_s=1&tfd=7299",
+    "status": 204,
+    "type": "fetch",
+    "ctype": "text/plain"
+   }
+  ]
+ },
+ "faq": {
+  "responses": [
+   {
+    "url": "https://lainagency.com/faq",
+    "status": 200,
+    "type": "document",
+    "ctype": "text/html"
+   },
+   {
+    "url": "https://lainagency.com/js/lain.min.js?v=a5225ede",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-3EFTXLPV.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-BWX6KZU4.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-HRCNZTVW.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-V7EJ3KAA.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-VA2I5VL6.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-WFEGR7U4.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/fonts/Aspekta-350.woff2",
+    "status": 200,
+    "type": "font",
+    "ctype": "font/woff2"
+   },
+   {
+    "url": "https://lainagency.com/fonts/Aspekta-500.woff2",
+    "status": 200,
+    "type": "font",
+    "ctype": "font/woff2"
+   },
+   {
+    "url": "https://lainagency.com/images/lain-logo.svg",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/svg+xml"
+   },
+   {
+    "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript;charset=UTF-8"
+   },
+   {
+    "url": "https://lainagency.com/images/ph-08-strip.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/fonts/Aspekta-400.woff2",
+    "status": 200,
+    "type": "font",
+    "ctype": "font/woff2"
+   },
+   {
+    "url": "https://lainagency.com/fonts/geist-mono-or3nQ6H-1_WfwkMZI_qYFrcdmg.woff2",
+    "status": 200,
+    "type": "font",
+    "ctype": "font/woff2"
+   },
+   {
+    "url": "https://lainagency.com/cdn-cgi/trace",
+    "status": 200,
+    "type": "fetch",
+    "ctype": "text/plain"
+   },
+   {
+    "url": "https://lainagency.com/cdn-cgi/rum?",
+    "status": 204,
+    "type": "xhr",
+    "ctype": "text/plain"
+   },
+   {
+    "url": "https://www.googletagmanager.com/gtag/js?id=G-QKVGV9LD2Z",
+    "status": 200,
+    "type": "script",
+    "ctype": "application/javascript; charset=UTF-8"
+   },
+   {
+    "url": "https://connect.facebook.net/en_US/fbevents.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "application/x-javascript; charset=utf-8"
+   },
+   {
+    "url": "https://lainagency.com/media/lain-logo-m.glb",
+    "status": 200,
+    "type": "fetch",
+    "ctype": "model/gltf-binary"
+   },
+   {
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-QKVGV9LD2Z&gtm=45je6c91v9266345596za200zd9266345596xf1&_p=1797046161998&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&_eu=AAAAAAQ&cid=1830235850.1797045687&frm=0&ngs=1&pscdl=noapi&rcb=7&sr=1440x900&uaa=x86&uab=64&uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&tag_exp=115938466~115938468~120213116~120385423~124706729~124706737~124896445&dt=FAQ%20%7C%20LAIN%2C%20Questions%20About%20Our%20Services%20and%20Process&dl=https%3A%2F%2Flainagency.com%2Ffaq&sid=1797045687&sct=1&seg=1&_s=1&tfd=6690",
+    "status": 204,
+    "type": "fetch",
+    "ctype": "text/plain"
+   }
+  ]
+ },
+ "privacy-policy": {
+  "responses": [
+   {
+    "url": "https://lainagency.com/privacy-policy",
+    "status": 200,
+    "type": "document",
+    "ctype": "text/html"
+   },
+   {
+    "url": "https://lainagency.com/js/lain.min.js?v=a5225ede",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-3EFTXLPV.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-BWX6KZU4.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-HRCNZTVW.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-V7EJ3KAA.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-VA2I5VL6.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/js/chunks/chunk-WFEGR7U4.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript"
+   },
+   {
+    "url": "https://lainagency.com/fonts/Aspekta-350.woff2",
+    "status": 200,
+    "type": "font",
+    "ctype": "font/woff2"
+   },
+   {
+    "url": "https://lainagency.com/fonts/Aspekta-500.woff2",
+    "status": 200,
+    "type": "font",
+    "ctype": "font/woff2"
+   },
+   {
+    "url": "https://lainagency.com/images/lain-logo.svg",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/svg+xml"
+   },
+   {
+    "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+    "status": 200,
+    "type": "script",
+    "ctype": "text/javascript;charset=UTF-8"
+   },
+   {
+    "url": "https://lainagency.com/images/ph-08-strip.webp",
+    "status": 200,
+    "type": "image",
+    "ctype": "image/webp"
+   },
+   {
+    "url": "https://lainagency.com/fonts/Aspekta-400.woff2",
+    "status": 200,
+    "type": "font",
+    "ctype": "font/woff2"
+   },
+   {
+    "url": "https://lainagency.com/fonts/geist-mono-or3nQ6H-1_WfwkMZI_qYFrcdmg.woff2",
+    "status": 200,
+    "type": "font",
+    "ctype": "font/woff2"
+   },
+   {
+    "url": "https://lainagency.com/cdn-cgi/trace",
+    "status": 200,
+    "type": "fetch",
+    "ctype": "text/plain"
+   },
+   {
+    "url": "https://lainagency.com/cdn-cgi/rum?",
+    "status": 204,
+    "type": "xhr",
+    "ctype": "text/plain"
+   },
+   {
+    "url": "https://www.googletagmanager.com/gtag/js?id=G-QKVGV9LD2Z",
+    "status": 200,
+    "type": "script",
+    "ctype": "application/javascript; charset=UTF-8"
+   },
+   {
+    "url": "https://connect.facebook.net/en_US/fbevents.js",
+    "status": 200,
+    "type": "script",
+    "ctype": "application/x-javascript; charset=utf-8"
+   },
+   {
+    "url": "https://lainagency.com/media/lain-logo-m.glb",
+    "status": 200,
+    "type": "fetch",
+    "ctype": "model/gltf-binary"
+   },
+   {
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-QKVGV9LD2Z&gtm=45je6c91v9266345596za200zd9266345596xf1&_p=1797046172619&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&_eu=AAAAAAQ&cid=1830235850.1797045687&frm=0&ngs=1&pscdl=noapi&rcb=7&sr=1440x900&uaa=x86&uab=64&uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&tag_exp=115938466~115938469~120213116~120385423~124706729~124706737&dt=Privacy%20%26%20Cookie%20Policy%20%7C%20LAIN&dl=https%3A%2F%2Flainagency.com%2Fprivacy-policy&sid=1797045687&sct=1&seg=1&_s=1&tfd=6735",
+    "status": 204,
+    "type": "fetch",
+    "ctype": "text/plain"
+   },
+   {
+    "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-QKVGV9LD2Z&gtm=45je6c91v9266345596za200zd9266345596xf1&_p=1797046172619&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&_eu=AEAAAAQ&ae=a&cid=1830235850.1797045687&frm=0&ngs=1&pscdl=noapi&rcb=7&sr=1440x900&uaa=x86&uab=64&uafvl=Chromium%3B160.0.8195.19%7CHeadlessChrome%3B160.0.8195.19%7CNot)A%253BBrand%3B99.0.0.0&uam=&uamb=0&uap=macOS&uapv=10_15_7&uaw=0&ul=en-us&_s=2&tag_exp=115938466~115938469~120213116~120385423~124706729~124706737&sid=1797045687&sct=1&seg=1&dl=https%3A%2F%2Flainagency.com%2Fprivacy-policy&dt=Privacy%20%26%20Cookie%20Policy%20%7C%20LAIN&en=scroll&ep.anonymize_ip=true&epn.percent_scrolled=90&_et=556&tfd=11736",
+    "status": 204,
+    "type": "fetch",
+    "ctype": "text/plain"
+   }
+  ]
+ }
+}

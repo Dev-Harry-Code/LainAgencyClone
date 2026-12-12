@@ -1,0 +1,2599 @@
+[
+ {
+  "url": "https://lainagency.com/js/chunks/chunk-BWX6KZU4.js",
+  "local": "assets/js/chunks/chunk-BWX6KZU4.js",
+  "size": 84066,
+  "type": "text/javascript",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/js/chunks/chunk-3EFTXLPV.js",
+  "local": "assets/js/chunks/chunk-3EFTXLPV.js",
+  "size": 212045,
+  "type": "text/javascript",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/js/chunks/chunk-VA2I5VL6.js",
+  "local": "assets/js/chunks/chunk-VA2I5VL6.js",
+  "size": 3278,
+  "type": "text/javascript",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/js/chunks/chunk-WFEGR7U4.js",
+  "local": "assets/js/chunks/chunk-WFEGR7U4.js",
+  "size": 11483,
+  "type": "text/javascript",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/fonts/Aspekta-350.woff2",
+  "local": "assets/fonts/Aspekta-350.woff2",
+  "size": 20388,
+  "type": "font/woff2",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/fonts/Aspekta-500.woff2",
+  "local": "assets/fonts/Aspekta-500.woff2",
+  "size": 20380,
+  "type": "font/woff2",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/lain-logo.svg",
+  "local": "assets/images/lain-logo.svg",
+  "size": 1819,
+  "type": "image/svg+xml",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/js/chunks/chunk-V7EJ3KAA.js",
+  "local": "assets/js/chunks/chunk-V7EJ3KAA.js",
+  "size": 766202,
+  "type": "text/javascript",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/fonts/Aspekta-400.woff2",
+  "local": "assets/fonts/Aspekta-400.woff2",
+  "size": 20008,
+  "type": "font/woff2",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/js/lain.min.js?v=a5225ede",
+  "local": "assets/js/lain.min__v_a5225ede.js",
+  "size": 128783,
+  "type": "text/javascript",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/fonts/geist-mono-or3nQ6H-1_WfwkMZI_qYFrcdmg.woff2",
+  "local": "assets/fonts/geist-mono-or3nQ6H-1_WfwkMZI_qYFrcdmg.woff2",
+  "size": 23128,
+  "type": "font/woff2",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/js/chunks/chunk-HRCNZTVW.js",
+  "local": "assets/js/chunks/chunk-HRCNZTVW.js",
+  "size": 10770,
+  "type": "text/javascript",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/dribbble-select.webp",
+  "local": "assets/images/dribbble-select.webp",
+  "size": 5632,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/25866499_Cowboy-p-800.webp",
+  "local": "assets/images/25866499_Cowboy-p-800.webp",
+  "size": 29118,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/24653921_Besnard-p-800.webp",
+  "local": "assets/images/24653921_Besnard-p-800.webp",
+  "size": 36342,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/26806967_NIO-p-800.webp",
+  "local": "assets/images/26806967_NIO-p-800.webp",
+  "size": 37312,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27778157_Rattl-p-800.webp",
+  "local": "assets/images/27778157_Rattl-p-800.webp",
+  "size": 40566,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/26686838_Clario-p-800.webp",
+  "local": "assets/images/26686838_Clario-p-800.webp",
+  "size": 41970,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/25673178_Xpend-p-800.webp",
+  "local": "assets/images/25673178_Xpend-p-800.webp",
+  "size": 30058,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27643326_Lima-p-800.webp",
+  "local": "assets/images/27643326_Lima-p-800.webp",
+  "size": 31198,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/26669622_Ironclad-Titans-p-800.webp",
+  "local": "assets/images/26669622_Ironclad-Titans-p-800.webp",
+  "size": 50684,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/26361193_OUTVERGE-p-800.webp",
+  "local": "assets/images/26361193_OUTVERGE-p-800.webp",
+  "size": 44082,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27569879_UN-p-1080.webp",
+  "local": "assets/images/27569879_UN-p-1080.webp",
+  "size": 73338,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/26624315_Serenica-p-800.webp",
+  "local": "assets/images/26624315_Serenica-p-800.webp",
+  "size": 42294,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27589118_MS-p-800.webp",
+  "local": "assets/images/27589118_MS-p-800.webp",
+  "size": 16694,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/26614859_Airvo-p-800.webp",
+  "local": "assets/images/26614859_Airvo-p-800.webp",
+  "size": 45020,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27531286_SC-p-800.webp",
+  "local": "assets/images/27531286_SC-p-800.webp",
+  "size": 38522,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/26375242_Ghia-p-800.webp",
+  "local": "assets/images/26375242_Ghia-p-800.webp",
+  "size": 57574,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27119196_NH-p-800.webp",
+  "local": "assets/images/27119196_NH-p-800.webp",
+  "size": 32508,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27324500_Collison-p-800.webp",
+  "local": "assets/images/27324500_Collison-p-800.webp",
+  "size": 34124,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/26574194_08sircus-p-800.webp",
+  "local": "assets/images/26574194_08sircus-p-800.webp",
+  "size": 38172,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/25944903_bevone-p-800.webp",
+  "local": "assets/images/25944903_bevone-p-800.webp",
+  "size": 19324,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/works/arcmail-p-1080.webp",
+  "local": "assets/images/works/arcmail-p-1080.webp",
+  "size": 67060,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/26025972_Matsuda-p-800.webp",
+  "local": "assets/images/26025972_Matsuda-p-800.webp",
+  "size": 55504,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27708474_Morgana-p-800.webp",
+  "local": "assets/images/27708474_Morgana-p-800.webp",
+  "size": 46914,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/26080391_memobottle-p-800.webp",
+  "local": "assets/images/26080391_memobottle-p-800.webp",
+  "size": 37146,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/26427853_Omni-p-1080.webp",
+  "local": "assets/images/26427853_Omni-p-1080.webp",
+  "size": 29116,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27673404_Loire-p-800.webp",
+  "local": "assets/images/27673404_Loire-p-800.webp",
+  "size": 33942,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/26421725_NeuroNest-p-1080.webp",
+  "local": "assets/images/26421725_NeuroNest-p-1080.webp",
+  "size": 38152,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/24974265_DC-p-800.webp",
+  "local": "assets/images/24974265_DC-p-800.webp",
+  "size": 41824,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/25812496_HL-p-800.webp",
+  "local": "assets/images/25812496_HL-p-800.webp",
+  "size": 54224,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27702409_MODO-p-800.webp",
+  "local": "assets/images/27702409_MODO-p-800.webp",
+  "size": 27684,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27497856_Nexwell-p-800.webp",
+  "local": "assets/images/27497856_Nexwell-p-800.webp",
+  "size": 55902,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27462147_Syntra-p-800.webp",
+  "local": "assets/images/27462147_Syntra-p-800.webp",
+  "size": 18040,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/25690037_Archivr-p-1080.webp",
+  "local": "assets/images/25690037_Archivr-p-1080.webp",
+  "size": 56840,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/26115160_BlockBills-p-800.webp",
+  "local": "assets/images/26115160_BlockBills-p-800.webp",
+  "size": 43552,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/24217202_Jil-Sander-p-800.webp",
+  "local": "assets/images/24217202_Jil-Sander-p-800.webp",
+  "size": 44714,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27005176_Aerium-p-1080.webp",
+  "local": "assets/images/27005176_Aerium-p-1080.webp",
+  "size": 52224,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/24134849_Givenchy-p-800.webp",
+  "local": "assets/images/24134849_Givenchy-p-800.webp",
+  "size": 40260,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/26549146_Convo-p-800.webp",
+  "local": "assets/images/26549146_Convo-p-800.webp",
+  "size": 30054,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/26240656_Auralee-p-800.webp",
+  "local": "assets/images/26240656_Auralee-p-800.webp",
+  "size": 23032,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27216931_Vale-p-800.webp",
+  "local": "assets/images/27216931_Vale-p-800.webp",
+  "size": 58854,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/26197556_DI-p-800.webp",
+  "local": "assets/images/26197556_DI-p-800.webp",
+  "size": 37616,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/26236050_Auralee-p-800.webp",
+  "local": "assets/images/26236050_Auralee-p-800.webp",
+  "size": 47488,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/works/creagen-hayes-p-1080.webp",
+  "local": "assets/images/works/creagen-hayes-p-1080.webp",
+  "size": 101406,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/25570147_FH-p-800.webp",
+  "local": "assets/images/25570147_FH-p-800.webp",
+  "size": 26446,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27455678_Avenor-p-800.webp",
+  "local": "assets/images/27455678_Avenor-p-800.webp",
+  "size": 39370,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27162796_PMA-p-800.webp",
+  "local": "assets/images/27162796_PMA-p-800.webp",
+  "size": 27930,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/works/outverge-p-1080.webp",
+  "local": "assets/images/works/outverge-p-1080.webp",
+  "size": 86874,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/26692170_NeuroNest-p-800.webp",
+  "local": "assets/images/26692170_NeuroNest-p-800.webp",
+  "size": 27910,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27396405_Montreval-p-800.webp",
+  "local": "assets/images/27396405_Montreval-p-800.webp",
+  "size": 39280,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/25930290_Lapalma-p-800.webp",
+  "local": "assets/images/25930290_Lapalma-p-800.webp",
+  "size": 40618,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27478173_Syntra-p-800.webp",
+  "local": "assets/images/27478173_Syntra-p-800.webp",
+  "size": 26590,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27275535_Monolith-p-1080.webp",
+  "local": "assets/images/27275535_Monolith-p-1080.webp",
+  "size": 217408,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27017549_Aerium-p-800.webp",
+  "local": "assets/images/27017549_Aerium-p-800.webp",
+  "size": 34982,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27159288_PMA-p-800.webp",
+  "local": "assets/images/27159288_PMA-p-800.webp",
+  "size": 41344,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27058874_VC-p-800.webp",
+  "local": "assets/images/27058874_VC-p-800.webp",
+  "size": 46310,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/media/27782711_Verion.mp4",
+  "local": "assets/media/27782711_Verion.mp4",
+  "size": 661469,
+  "type": "video/mp4",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/media/27594360_Cira.mp4",
+  "local": "assets/media/27594360_Cira.mp4",
+  "size": 370593,
+  "type": "video/mp4",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/media/26288457_NeuroNest.mp4",
+  "local": "assets/media/26288457_NeuroNest.mp4",
+  "size": 873532,
+  "type": "video/mp4",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/media/lain-about.mp4",
+  "local": "assets/media/lain-about.mp4",
+  "size": 1651721,
+  "type": "video/mp4",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/media/27621487_NS.mp4",
+  "local": "assets/media/27621487_NS.mp4",
+  "size": 375547,
+  "type": "video/mp4",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/media/25639187_Archivr.mp4",
+  "local": "assets/media/25639187_Archivr.mp4",
+  "size": 3378828,
+  "type": "video/mp4",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/media/lain-reel.mp4",
+  "local": "assets/media/lain-reel.mp4",
+  "size": 12448085,
+  "type": "video/mp4",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/api/shot?src=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F49893600%2Ffile%2Fstill-77b65dceaccb3ba39dee45c3a9c9d7b0.png&w=160",
+  "local": "assets/api/shot__src_https_3A_2F_2Fcdn.dribbble.com_2Fuserupload_2F49893600_2Ffile_2Fstill-77b65d",
+  "size": 5410,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/api/shot?src=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F49892952%2Ffile%2Fstill-c2923e64b8f7fb19543b1dd6fcc1ba8d.png&w=160",
+  "local": "assets/api/shot__src_https_3A_2F_2Fcdn.dribbble.com_2Fuserupload_2F49892952_2Ffile_2Fstill-c2923e",
+  "size": 5024,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/api/shot?src=https%3A%2F%2Fcdn.dribbble.com%2Fuserupload%2F49904910%2Ffile%2Fstill-979da72c290d1573799350ed1eef81e9.png&w=160",
+  "local": "assets/api/shot__src_https_3A_2F_2Fcdn.dribbble.com_2Fuserupload_2F49904910_2Ffile_2Fstill-979da7",
+  "size": 3216,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/media/27610251_MAVELLE.mp4",
+  "local": "assets/media/27610251_MAVELLE.mp4",
+  "size": 3157319,
+  "type": "video/mp4",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27462147_Syntra-p-500.webp",
+  "local": "assets/images/27462147_Syntra-p-500.webp",
+  "size": 10738,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27017549_Aerium-p-500.webp",
+  "local": "assets/images/27017549_Aerium-p-500.webp",
+  "size": 17494,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27119196_NH-p-500.webp",
+  "local": "assets/images/27119196_NH-p-500.webp",
+  "size": 17948,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27412132_Rus-p-500.webp",
+  "local": "assets/images/27412132_Rus-p-500.webp",
+  "size": 16502,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/26806967_NIO-p-500.webp",
+  "local": "assets/images/26806967_NIO-p-500.webp",
+  "size": 19060,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/26624315_Serenica-p-500.webp",
+  "local": "assets/images/26624315_Serenica-p-500.webp",
+  "size": 20912,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/ph-08-strip.webp",
+  "local": "assets/images/ph-08-strip.webp",
+  "size": 41086,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27673404_Loire-p-500.webp",
+  "local": "assets/images/27673404_Loire-p-500.webp",
+  "size": 17166,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27213762_Floware-p-500.webp",
+  "local": "assets/images/27213762_Floware-p-500.webp",
+  "size": 17902,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27373288_Montreval-p-500.webp",
+  "local": "assets/images/27373288_Montreval-p-500.webp",
+  "size": 16124,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/26336713_OUTVERGE-p-500.webp",
+  "local": "assets/images/26336713_OUTVERGE-p-500.webp",
+  "size": 24888,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27288946_JH-p-500.webp",
+  "local": "assets/images/27288946_JH-p-500.webp",
+  "size": 18170,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/media/27602125_Elios.mp4",
+  "local": "assets/media/27602125_Elios.mp4",
+  "size": 2632781,
+  "type": "video/mp4",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/25384719_Ray-Ban.webp",
+  "local": "assets/images/25384719_Ray-Ban.webp",
+  "size": 47806,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/26588190_Zentra-p-1080.webp",
+  "local": "assets/images/26588190_Zentra-p-1080.webp",
+  "size": 42362,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27766428_CH-p-1080.webp",
+  "local": "assets/images/27766428_CH-p-1080.webp",
+  "size": 97794,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/25384719_Ray-Ban-p-1080.webp",
+  "local": "assets/images/25384719_Ray-Ban-p-1080.webp",
+  "size": 30062,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27213762_Floware-p-1080.webp",
+  "local": "assets/images/27213762_Floware-p-1080.webp",
+  "size": 64268,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27373288_Montreval-p-1080.webp",
+  "local": "assets/images/27373288_Montreval-p-1080.webp",
+  "size": 49286,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/media/27776031_Ordin.mp4",
+  "local": "assets/media/27776031_Ordin.mp4",
+  "size": 212204,
+  "type": "video/mp4",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27699525_Morgana-p-800.webp",
+  "local": "assets/images/27699525_Morgana-p-800.webp",
+  "size": 25202,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27766428_CH-p-800.webp",
+  "local": "assets/images/27766428_CH-p-800.webp",
+  "size": 62972,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/works/verden-p-800.webp",
+  "local": "assets/images/works/verden-p-800.webp",
+  "size": 45104,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/works/arcmail-p-800.webp",
+  "local": "assets/images/works/arcmail-p-800.webp",
+  "size": 37268,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/works/rus-p-800.webp",
+  "local": "assets/images/works/rus-p-800.webp",
+  "size": 30298,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/works/james-holt-p-800.webp",
+  "local": "assets/images/works/james-holt-p-800.webp",
+  "size": 33200,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/works/monolith-p-800.webp",
+  "local": "assets/images/works/monolith-p-800.webp",
+  "size": 96442,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/works/montreval-v2-p-800.webp",
+  "local": "assets/images/works/montreval-v2-p-800.webp",
+  "size": 23516,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/works/urbanova-p-800.webp",
+  "local": "assets/images/works/urbanova-p-800.webp",
+  "size": 46184,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/works/kiosk-p-800.webp",
+  "local": "assets/images/works/kiosk-p-800.webp",
+  "size": 57948,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/works/auralee-p-800.webp",
+  "local": "assets/images/works/auralee-p-800.webp",
+  "size": 48654,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/works/aurel-vance-p-800.webp",
+  "local": "assets/images/works/aurel-vance-p-800.webp",
+  "size": 36102,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/media/kiosk-home-m.mp4",
+  "local": "assets/media/kiosk-home-m.mp4",
+  "size": 2313948,
+  "type": "video/mp4",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/works/stonehaven-p-800.webp",
+  "local": "assets/images/works/stonehaven-p-800.webp",
+  "size": 37326,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/works/creagen-hayes-p-800.webp",
+  "local": "assets/images/works/creagen-hayes-p-800.webp",
+  "size": 60882,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/works/lima-ai-p-800.webp",
+  "local": "assets/images/works/lima-ai-p-800.webp",
+  "size": 29754,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/media/27776031_Ordin-m.mp4",
+  "local": "assets/media/27776031_Ordin-m.mp4",
+  "size": 37515,
+  "type": "video/mp4",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/works/weyve-p-800.webp",
+  "local": "assets/images/works/weyve-p-800.webp",
+  "size": 42118,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/works/ordin-p-800.webp",
+  "local": "assets/images/works/ordin-p-800.webp",
+  "size": 16106,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/works/floware-p-800.webp",
+  "local": "assets/images/works/floware-p-800.webp",
+  "size": 36558,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/works/outverge-p-800.webp",
+  "local": "assets/images/works/outverge-p-800.webp",
+  "size": 50940,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/works/lago-p-800.webp",
+  "local": "assets/images/works/lago-p-800.webp",
+  "size": 37842,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/works/aerium-p-800.webp",
+  "local": "assets/images/works/aerium-p-800.webp",
+  "size": 32364,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/works/axiss-p-800.webp",
+  "local": "assets/images/works/axiss-p-800.webp",
+  "size": 49548,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/media/27691125_LAGO-m.mp4",
+  "local": "assets/media/27691125_LAGO-m.mp4",
+  "size": 90150,
+  "type": "video/mp4",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/works/mavelle-p-800.webp",
+  "local": "assets/images/works/mavelle-p-800.webp",
+  "size": 44386,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/works/fleetly-p-800.webp",
+  "local": "assets/images/works/fleetly-p-800.webp",
+  "size": 27366,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/works/omni-agent-p-800.webp",
+  "local": "assets/images/works/omni-agent-p-800.webp",
+  "size": 18112,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/works/elios-p-800.webp",
+  "local": "assets/images/works/elios-p-800.webp",
+  "size": 34080,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/media/mavelle-slide-01.mp4",
+  "local": "assets/media/mavelle-slide-01.mp4",
+  "size": 784667,
+  "type": "video/mp4",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/works/loire-p-800.webp",
+  "local": "assets/images/works/loire-p-800.webp",
+  "size": 36966,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/works/nexwell-p-800.webp",
+  "local": "assets/images/works/nexwell-p-800.webp",
+  "size": 57228,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/works/gravixpoint-p-800.webp",
+  "local": "assets/images/works/gravixpoint-p-800.webp",
+  "size": 37660,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/works/seon-clinic-p-800.webp",
+  "local": "assets/images/works/seon-clinic-p-800.webp",
+  "size": 36152,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/media/27602125_Elios-m.mp4",
+  "local": "assets/media/27602125_Elios-m.mp4",
+  "size": 423739,
+  "type": "video/mp4",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/works/syntra-p-800.webp",
+  "local": "assets/images/works/syntra-p-800.webp",
+  "size": 26154,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/works/morgana-p-800.webp",
+  "local": "assets/images/works/morgana-p-800.webp",
+  "size": 38938,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/works/ovia-p-800.webp",
+  "local": "assets/images/works/ovia-p-800.webp",
+  "size": 45454,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/media/ovia-home-m.mp4",
+  "local": "assets/media/ovia-home-m.mp4",
+  "size": 349905,
+  "type": "video/mp4",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/css/stories.css?v=5dcaaa6d",
+  "local": "assets/css/stories__v_5dcaaa6d.css",
+  "size": 93037,
+  "type": "text/css",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/js/chunks/campaign-YHR4CZEZ.js",
+  "local": "assets/js/chunks/campaign-YHR4CZEZ.js",
+  "size": 385628,
+  "type": "text/javascript",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/js/chunks/chunk-FU3EVXFF.js",
+  "local": "assets/js/chunks/chunk-FU3EVXFF.js",
+  "size": 913,
+  "type": "text/javascript",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval/cap.webp",
+  "local": "assets/images/montreval/cap.webp",
+  "size": 16086,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval/bag.webp",
+  "local": "assets/images/montreval/bag.webp",
+  "size": 17360,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval/walk.webp",
+  "local": "assets/images/montreval/walk.webp",
+  "size": 8764,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/clubs/5i.webp",
+  "local": "assets/images/clubs/5i.webp",
+  "size": 4356,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/clubs/dr.webp",
+  "local": "assets/images/clubs/dr.webp",
+  "size": 3176,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval/glove.webp",
+  "local": "assets/images/montreval/glove.webp",
+  "size": 59078,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval/balls.webp",
+  "local": "assets/images/montreval/balls.webp",
+  "size": 25456,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/clubs/sw.webp",
+  "local": "assets/images/clubs/sw.webp",
+  "size": 3742,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/clubs/pw.webp",
+  "local": "assets/images/clubs/pw.webp",
+  "size": 4870,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/clubs/pt.webp",
+  "local": "assets/images/clubs/pt.webp",
+  "size": 3406,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/clubs/8i.webp",
+  "local": "assets/images/clubs/8i.webp",
+  "size": 4824,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/fonts/PinyonScript.woff2",
+  "local": "assets/fonts/PinyonScript.woff2",
+  "size": 39044,
+  "type": "font/woff2",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/fonts/Archivo-wide.woff2",
+  "local": "assets/fonts/Archivo-wide.woff2",
+  "size": 34708,
+  "type": "font/woff2",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/ref-swing2.webp",
+  "local": "assets/images/montreval-case/ref-swing2.webp",
+  "size": 25246,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/mv-links.webp",
+  "local": "assets/images/montreval-case/mv-links.webp",
+  "size": 14328,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/ref-irons.webp",
+  "local": "assets/images/montreval-case/ref-irons.webp",
+  "size": 26564,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/mv-mist.webp",
+  "local": "assets/images/montreval-case/mv-mist.webp",
+  "size": 28988,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/ref-golfer.webp",
+  "local": "assets/images/montreval-case/ref-golfer.webp",
+  "size": 36828,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/mv-green.webp",
+  "local": "assets/images/montreval-case/mv-green.webp",
+  "size": 14568,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/ref-course.webp",
+  "local": "assets/images/montreval-case/ref-course.webp",
+  "size": 35708,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/mv-walk.webp",
+  "local": "assets/images/montreval-case/mv-walk.webp",
+  "size": 9164,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/ref-swing.webp",
+  "local": "assets/images/montreval-case/ref-swing.webp",
+  "size": 34708,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/ref-aerial.webp",
+  "local": "assets/images/montreval-case/ref-aerial.webp",
+  "size": 31980,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/ref-cup.webp",
+  "local": "assets/images/montreval-case/ref-cup.webp",
+  "size": 41278,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/ref-links.webp",
+  "local": "assets/images/montreval-case/ref-links.webp",
+  "size": 98902,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/ref-club.webp",
+  "local": "assets/images/montreval-case/ref-club.webp",
+  "size": 99092,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/mv-swing.webp",
+  "local": "assets/images/montreval-case/mv-swing.webp",
+  "size": 8254,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/brand-02.webp",
+  "local": "assets/images/montreval-case/brand-02.webp",
+  "size": 4834,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/brand-09.webp",
+  "local": "assets/images/montreval-case/brand-09.webp",
+  "size": 24238,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/brand-thumb2.webp",
+  "local": "assets/images/montreval-case/brand-thumb2.webp",
+  "size": 25354,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/brand-01.webp",
+  "local": "assets/images/montreval-case/brand-01.webp",
+  "size": 38984,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/brand-03.webp",
+  "local": "assets/images/montreval-case/brand-03.webp",
+  "size": 24614,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/brand-05.webp",
+  "local": "assets/images/montreval-case/brand-05.webp",
+  "size": 4492,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/brand-07.webp",
+  "local": "assets/images/montreval-case/brand-07.webp",
+  "size": 15354,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/brand-06.webp",
+  "local": "assets/images/montreval-case/brand-06.webp",
+  "size": 28992,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/brand-thumb1.webp",
+  "local": "assets/images/montreval-case/brand-thumb1.webp",
+  "size": 25556,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/brand-04.webp",
+  "local": "assets/images/montreval-case/brand-04.webp",
+  "size": 12264,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/mock-01.webp",
+  "local": "assets/images/montreval-case/mock-01.webp",
+  "size": 33740,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/mock-06.webp",
+  "local": "assets/images/montreval-case/mock-06.webp",
+  "size": 4032,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/mock-05.webp",
+  "local": "assets/images/montreval-case/mock-05.webp",
+  "size": 2578,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/mock-thumb.webp",
+  "local": "assets/images/montreval-case/mock-thumb.webp",
+  "size": 39886,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/social-08.webp",
+  "local": "assets/images/montreval-case/social-08.webp",
+  "size": 23090,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/brand-10.webp",
+  "local": "assets/images/montreval-case/brand-10.webp",
+  "size": 31752,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/brand-08.webp",
+  "local": "assets/images/montreval-case/brand-08.webp",
+  "size": 72074,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/deck-03.webp",
+  "local": "assets/images/montreval-case/deck-03.webp",
+  "size": 60584,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/deck-05.webp",
+  "local": "assets/images/montreval-case/deck-05.webp",
+  "size": 58310,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/deck-02.webp",
+  "local": "assets/images/montreval-case/deck-02.webp",
+  "size": 54824,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/mock-04.webp",
+  "local": "assets/images/montreval-case/mock-04.webp",
+  "size": 51004,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/deck-08.webp",
+  "local": "assets/images/montreval-case/deck-08.webp",
+  "size": 48862,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/social-thumb.webp",
+  "local": "assets/images/montreval-case/social-thumb.webp",
+  "size": 17586,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/deck-07.webp",
+  "local": "assets/images/montreval-case/deck-07.webp",
+  "size": 49678,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/social-09.webp",
+  "local": "assets/images/montreval-case/social-09.webp",
+  "size": 39734,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/mock-07.webp",
+  "local": "assets/images/montreval-case/mock-07.webp",
+  "size": 25780,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/social-img.webp",
+  "local": "assets/images/montreval-case/social-img.webp",
+  "size": 36134,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/deck-06.webp",
+  "local": "assets/images/montreval-case/deck-06.webp",
+  "size": 30658,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/deck-01.webp",
+  "local": "assets/images/montreval-case/deck-01.webp",
+  "size": 31716,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/deck-04.webp",
+  "local": "assets/images/montreval-case/deck-04.webp",
+  "size": 42308,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/mock-02.webp",
+  "local": "assets/images/montreval-case/mock-02.webp",
+  "size": 24814,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/hero-nav.webp",
+  "local": "assets/images/montreval-case/hero-nav.webp",
+  "size": 9778,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/home-5.webp",
+  "local": "assets/images/montreval-case/home-5.webp",
+  "size": 60500,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/home-2.webp",
+  "local": "assets/images/montreval-case/home-2.webp",
+  "size": 40942,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/home-6.webp",
+  "local": "assets/images/montreval-case/home-6.webp",
+  "size": 68292,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/hero-title.webp",
+  "local": "assets/images/montreval-case/hero-title.webp",
+  "size": 10358,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/hero-photo.webp",
+  "local": "assets/images/montreval-case/hero-photo.webp",
+  "size": 66454,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/cc-clubhouse.webp",
+  "local": "assets/images/montreval-case/cc-clubhouse.webp",
+  "size": 94740,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/home-7.webp",
+  "local": "assets/images/montreval-case/home-7.webp",
+  "size": 67288,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/home-3.webp",
+  "local": "assets/images/montreval-case/home-3.webp",
+  "size": 90200,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/home-4.webp",
+  "local": "assets/images/montreval-case/home-4.webp",
+  "size": 156930,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/cc-morning.webp",
+  "local": "assets/images/montreval-case/cc-morning.webp",
+  "size": 149916,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/partnership-6.webp",
+  "local": "assets/images/montreval-case/partnership-6.webp",
+  "size": 31658,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/membership-4.webp",
+  "local": "assets/images/montreval-case/membership-4.webp",
+  "size": 47278,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/partnership-1.webp",
+  "local": "assets/images/montreval-case/partnership-1.webp",
+  "size": 59130,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/partnership-4.webp",
+  "local": "assets/images/montreval-case/partnership-4.webp",
+  "size": 39944,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/membership-6.webp",
+  "local": "assets/images/montreval-case/membership-6.webp",
+  "size": 31178,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/membership-2.webp",
+  "local": "assets/images/montreval-case/membership-2.webp",
+  "size": 29290,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/about-6.webp",
+  "local": "assets/images/montreval-case/about-6.webp",
+  "size": 31148,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/about-1.webp",
+  "local": "assets/images/montreval-case/about-1.webp",
+  "size": 72402,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/membership-3.webp",
+  "local": "assets/images/montreval-case/membership-3.webp",
+  "size": 33342,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/about-4.webp",
+  "local": "assets/images/montreval-case/about-4.webp",
+  "size": 30424,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/membership-1.webp",
+  "local": "assets/images/montreval-case/membership-1.webp",
+  "size": 65960,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/about-7.webp",
+  "local": "assets/images/montreval-case/about-7.webp",
+  "size": 27438,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/membership-7.webp",
+  "local": "assets/images/montreval-case/membership-7.webp",
+  "size": 28846,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/about-5.webp",
+  "local": "assets/images/montreval-case/about-5.webp",
+  "size": 21580,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/partnership-2.webp",
+  "local": "assets/images/montreval-case/partnership-2.webp",
+  "size": 68050,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/partnership-7.webp",
+  "local": "assets/images/montreval-case/partnership-7.webp",
+  "size": 45010,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/partnership-8.webp",
+  "local": "assets/images/montreval-case/partnership-8.webp",
+  "size": 28108,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/partnership-5.webp",
+  "local": "assets/images/montreval-case/partnership-5.webp",
+  "size": 64192,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/partnership-3.webp",
+  "local": "assets/images/montreval-case/partnership-3.webp",
+  "size": 61586,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/about-3.webp",
+  "local": "assets/images/montreval-case/about-3.webp",
+  "size": 38630,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/membership-5.webp",
+  "local": "assets/images/montreval-case/membership-5.webp",
+  "size": 31802,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/montreval-case/about-2.webp",
+  "local": "assets/images/montreval-case/about-2.webp",
+  "size": 41406,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27288946_JH-p-800.webp",
+  "local": "assets/images/27288946_JH-p-800.webp",
+  "size": 34936,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27213762_Floware-p-800.webp",
+  "local": "assets/images/27213762_Floware-p-800.webp",
+  "size": 37388,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27412132_Rus-p-800.webp",
+  "local": "assets/images/27412132_Rus-p-800.webp",
+  "size": 30764,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27668514_Morgana-p-800.webp",
+  "local": "assets/images/27668514_Morgana-p-800.webp",
+  "size": 26798,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27691125_LAGO-still-p-800.webp",
+  "local": "assets/images/27691125_LAGO-still-p-800.webp",
+  "size": 34886,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27610251_MAVELLE-still-p-800.webp",
+  "local": "assets/images/27610251_MAVELLE-still-p-800.webp",
+  "size": 40214,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27569879_UN-p-800.webp",
+  "local": "assets/images/27569879_UN-p-800.webp",
+  "size": 45944,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27251599_Arcmail-p-800.webp",
+  "local": "assets/images/27251599_Arcmail-p-800.webp",
+  "size": 38986,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27326430_Yukiyo-p-800.webp",
+  "local": "assets/images/27326430_Yukiyo-p-800.webp",
+  "size": 22578,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27355122_Verden-p-800.webp",
+  "local": "assets/images/27355122_Verden-p-800.webp",
+  "size": 45860,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27131323_VC-p-800.webp",
+  "local": "assets/images/27131323_VC-p-800.webp",
+  "size": 31318,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27488949_GP-p-800.webp",
+  "local": "assets/images/27488949_GP-p-800.webp",
+  "size": 39156,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27776031_Ordin-still-p-800.webp",
+  "local": "assets/images/27776031_Ordin-still-p-800.webp",
+  "size": 23080,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27514720_Monolith-p-800.webp",
+  "local": "assets/images/27514720_Monolith-p-800.webp",
+  "size": 45550,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27602125_Elios-still-p-800.webp",
+  "local": "assets/images/27602125_Elios-still-p-800.webp",
+  "size": 15248,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/media/27691125_LAGO.mp4",
+  "local": "assets/media/27691125_LAGO.mp4",
+  "size": 653684,
+  "type": "video/mp4",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/ai-search-hero-800.webp",
+  "local": "assets/images/blog-art/ai-search-hero-800.webp",
+  "size": 24824,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/accessibility-hero-800.webp",
+  "local": "assets/images/blog-art/accessibility-hero-800.webp",
+  "size": 9020,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/business-card-design-guide-hero-800.webp",
+  "local": "assets/images/blog-art/business-card-design-guide-hero-800.webp",
+  "size": 9474,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/instagram-content-pillars-hero-800.webp",
+  "local": "assets/images/blog-art/instagram-content-pillars-hero-800.webp",
+  "size": 23914,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/webflow-wp-hero-800.webp",
+  "local": "assets/images/blog-art/webflow-wp-hero-800.webp",
+  "size": 14724,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/poster-design-principles-hero-800.webp",
+  "local": "assets/images/blog-art/poster-design-principles-hero-800.webp",
+  "size": 11394,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/pitch-deck-hero-800.webp",
+  "local": "assets/images/blog-art/pitch-deck-hero-800.webp",
+  "size": 11654,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/ecommerce-product-page-design-hero-800.webp",
+  "local": "assets/images/blog-art/ecommerce-product-page-design-hero-800.webp",
+  "size": 5606,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/app-design-handoff-to-developers-hero-800.webp",
+  "local": "assets/images/blog-art/app-design-handoff-to-developers-hero-800.webp",
+  "size": 10776,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/design-system-hero-800.webp",
+  "local": "assets/images/blog-art/design-system-hero-800.webp",
+  "size": 10402,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/company-profile-design-guide-hero-800.webp",
+  "local": "assets/images/blog-art/company-profile-design-guide-hero-800.webp",
+  "size": 18898,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/brand-moodboard-guide-hero-800.webp",
+  "local": "assets/images/blog-art/brand-moodboard-guide-hero-800.webp",
+  "size": 14780,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/carousel-hero-800.webp",
+  "local": "assets/images/blog-art/carousel-hero-800.webp",
+  "size": 12638,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/instagram-reels-covers-templates-hero-800.webp",
+  "local": "assets/images/blog-art/instagram-reels-covers-templates-hero-800.webp",
+  "size": 21502,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/website-navigation-design-hero-800.webp",
+  "local": "assets/images/blog-art/website-navigation-design-hero-800.webp",
+  "size": 9026,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/infographic-design-guide-hero-800.webp",
+  "local": "assets/images/blog-art/infographic-design-guide-hero-800.webp",
+  "size": 9568,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/ig-profile-hero-800.webp",
+  "local": "assets/images/blog-art/ig-profile-hero-800.webp",
+  "size": 14370,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/rgb-vs-cmyk-color-guide-hero-800.webp",
+  "local": "assets/images/blog-art/rgb-vs-cmyk-color-guide-hero-800.webp",
+  "size": 5140,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/website-copywriting-guide-hero-800.webp",
+  "local": "assets/images/blog-art/website-copywriting-guide-hero-800.webp",
+  "size": 22370,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/brand-strategy-for-small-business-hero-800.webp",
+  "local": "assets/images/blog-art/brand-strategy-for-small-business-hero-800.webp",
+  "size": 27476,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/print-brochure-hero-800.webp",
+  "local": "assets/images/blog-art/print-brochure-hero-800.webp",
+  "size": 8958,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/brand-audit-checklist-hero-800.webp",
+  "local": "assets/images/blog-art/brand-audit-checklist-hero-800.webp",
+  "size": 10626,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/dashboard-hero-800.webp",
+  "local": "assets/images/blog-art/dashboard-hero-800.webp",
+  "size": 9534,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/social-media-brand-style-guide-hero-800.webp",
+  "local": "assets/images/blog-art/social-media-brand-style-guide-hero-800.webp",
+  "size": 22276,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/onboarding-ux-design-hero-800.webp",
+  "local": "assets/images/blog-art/onboarding-ux-design-hero-800.webp",
+  "size": 12206,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/logo-file-formats-hero-800.webp",
+  "local": "assets/images/blog-art/logo-file-formats-hero-800.webp",
+  "size": 10250,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/brand-voice-and-tone-guide-hero-800.webp",
+  "local": "assets/images/blog-art/brand-voice-and-tone-guide-hero-800.webp",
+  "size": 11868,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/typography-hierarchy-in-graphic-design-hero-800.webp",
+  "local": "assets/images/blog-art/typography-hierarchy-in-graphic-design-hero-800.webp",
+  "size": 7348,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/social-templates-hero-800.webp",
+  "local": "assets/images/blog-art/social-templates-hero-800.webp",
+  "size": 13406,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/website-timeline-hero-800.webp",
+  "local": "assets/images/blog-art/website-timeline-hero-800.webp",
+  "size": 13616,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/website-forms-that-convert-hero-800.webp",
+  "local": "assets/images/blog-art/website-forms-that-convert-hero-800.webp",
+  "size": 15838,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/core-web-vitals-hero-800.webp",
+  "local": "assets/images/blog-art/core-web-vitals-hero-800.webp",
+  "size": 14720,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/website-sitemap-planning-hero-800.webp",
+  "local": "assets/images/blog-art/website-sitemap-planning-hero-800.webp",
+  "size": 12716,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/website-maintenance-checklist-hero-800.webp",
+  "local": "assets/images/blog-art/website-maintenance-checklist-hero-800.webp",
+  "size": 8694,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/how-to-choose-a-brand-name-hero-800.webp",
+  "local": "assets/images/blog-art/how-to-choose-a-brand-name-hero-800.webp",
+  "size": 9600,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/packaging-design-guide-hero-800.webp",
+  "local": "assets/images/blog-art/packaging-design-guide-hero-800.webp",
+  "size": 21094,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/identity-vs-logo-hero-800.webp",
+  "local": "assets/images/blog-art/identity-vs-logo-hero-800.webp",
+  "size": 8610,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/mobile-app-navigation-patterns-hero-800.webp",
+  "local": "assets/images/blog-art/mobile-app-navigation-patterns-hero-800.webp",
+  "size": 17708,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/social-media-content-calendar-hero-800.webp",
+  "local": "assets/images/blog-art/social-media-content-calendar-hero-800.webp",
+  "size": 14654,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/rebrand-hero-800.webp",
+  "local": "assets/images/blog-art/rebrand-hero-800.webp",
+  "size": 16918,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/brand-guidelines-hero-800.webp",
+  "local": "assets/images/blog-art/brand-guidelines-hero-800.webp",
+  "size": 16950,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/ui-vs-ux-hero-800.webp",
+  "local": "assets/images/blog-art/ui-vs-ux-hero-800.webp",
+  "size": 5320,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/homepage-design-best-practices-hero-800.webp",
+  "local": "assets/images/blog-art/homepage-design-best-practices-hero-800.webp",
+  "size": 18740,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/linkedin-company-page-design-hero-800.webp",
+  "local": "assets/images/blog-art/linkedin-company-page-design-hero-800.webp",
+  "size": 23036,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/redirect-map-hero-800.webp",
+  "local": "assets/images/blog-art/redirect-map-hero-800.webp",
+  "size": 13394,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/logo-design-process-hero-800.webp",
+  "local": "assets/images/blog-art/logo-design-process-hero-800.webp",
+  "size": 17362,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/mobile-app-hero-800.webp",
+  "local": "assets/images/blog-art/mobile-app-hero-800.webp",
+  "size": 16238,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/landing-page-design-best-practices-hero-800.webp",
+  "local": "assets/images/blog-art/landing-page-design-best-practices-hero-800.webp",
+  "size": 12860,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/brand-colours-fonts-hero-800.webp",
+  "local": "assets/images/blog-art/brand-colours-fonts-hero-800.webp",
+  "size": 9290,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/ux-research-for-startups-hero-800.webp",
+  "local": "assets/images/blog-art/ux-research-for-startups-hero-800.webp",
+  "size": 17982,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/social-pinterest-p-500.jpg",
+  "local": "assets/images/social-pinterest-p-500.jpg",
+  "size": 32405,
+  "type": "image/jpeg",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/social-linkedin-p-500.jpg",
+  "local": "assets/images/social-linkedin-p-500.jpg",
+  "size": 16639,
+  "type": "image/jpeg",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/social-behance-p-500.jpg",
+  "local": "assets/images/social-behance-p-500.jpg",
+  "size": 30309,
+  "type": "image/jpeg",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/social-dribbble-p-500.jpg",
+  "local": "assets/images/social-dribbble-p-500.jpg",
+  "size": 31456,
+  "type": "image/jpeg",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/social-whatsapp-p-500.jpg",
+  "local": "assets/images/social-whatsapp-p-500.jpg",
+  "size": 8245,
+  "type": "image/jpeg",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/social-instagram-p-500.jpg",
+  "local": "assets/images/social-instagram-p-500.jpg",
+  "size": 24346,
+  "type": "image/jpeg",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/social-calendly-p-500.jpg",
+  "local": "assets/images/social-calendly-p-500.jpg",
+  "size": 15023,
+  "type": "image/jpeg",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/media/lain-reel-720.mp4",
+  "local": "assets/media/lain-reel-720.mp4",
+  "size": 5774163,
+  "type": "video/mp4",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/26624315_Serenica.webp",
+  "local": "assets/images/26624315_Serenica.webp",
+  "size": 202682,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27462147_Syntra.webp",
+  "local": "assets/images/27462147_Syntra.webp",
+  "size": 65268,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27119196_NH.webp",
+  "local": "assets/images/27119196_NH.webp",
+  "size": 240312,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27017549_Aerium.webp",
+  "local": "assets/images/27017549_Aerium.webp",
+  "size": 150480,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/26806967_NIO.webp",
+  "local": "assets/images/26806967_NIO.webp",
+  "size": 160598,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27673404_Loire.webp",
+  "local": "assets/images/27673404_Loire.webp",
+  "size": 167276,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27373288_Montreval.webp",
+  "local": "assets/images/27373288_Montreval.webp",
+  "size": 76560,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27412132_Rus.webp",
+  "local": "assets/images/27412132_Rus.webp",
+  "size": 149986,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/26336713_OUTVERGE.webp",
+  "local": "assets/images/26336713_OUTVERGE.webp",
+  "size": 345020,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27213762_Floware.webp",
+  "local": "assets/images/27213762_Floware.webp",
+  "size": 257480,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27288946_JH.webp",
+  "local": "assets/images/27288946_JH.webp",
+  "size": 181264,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27766428_CH.webp",
+  "local": "assets/images/27766428_CH.webp",
+  "size": 284712,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/26588190_Zentra.webp",
+  "local": "assets/images/26588190_Zentra.webp",
+  "size": 112414,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/27569879_UN.webp",
+  "local": "assets/images/27569879_UN.webp",
+  "size": 186158,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/media/ovia-home.mp4",
+  "local": "assets/media/ovia-home.mp4",
+  "size": 2323393,
+  "type": "video/mp4",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/media/kiosk-home.mp4",
+  "local": "assets/media/kiosk-home.mp4",
+  "size": 6637365,
+  "type": "video/mp4",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/ai-search-hero.webp",
+  "local": "assets/images/blog-art/ai-search-hero.webp",
+  "size": 57718,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/business-card-design-guide-hero.webp",
+  "local": "assets/images/blog-art/business-card-design-guide-hero.webp",
+  "size": 21992,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/accessibility-hero.webp",
+  "local": "assets/images/blog-art/accessibility-hero.webp",
+  "size": 21160,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/company-profile-design-guide-hero.webp",
+  "local": "assets/images/blog-art/company-profile-design-guide-hero.webp",
+  "size": 42860,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/instagram-content-pillars-hero.webp",
+  "local": "assets/images/blog-art/instagram-content-pillars-hero.webp",
+  "size": 54696,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/webflow-wp-hero.webp",
+  "local": "assets/images/blog-art/webflow-wp-hero.webp",
+  "size": 35152,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/brand-moodboard-guide-hero.webp",
+  "local": "assets/images/blog-art/brand-moodboard-guide-hero.webp",
+  "size": 29392,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/app-design-handoff-to-developers-hero.webp",
+  "local": "assets/images/blog-art/app-design-handoff-to-developers-hero.webp",
+  "size": 21954,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/design-system-hero.webp",
+  "local": "assets/images/blog-art/design-system-hero.webp",
+  "size": 23004,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/ecommerce-product-page-design-hero.webp",
+  "local": "assets/images/blog-art/ecommerce-product-page-design-hero.webp",
+  "size": 12562,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/poster-design-principles-hero.webp",
+  "local": "assets/images/blog-art/poster-design-principles-hero.webp",
+  "size": 23684,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/pitch-deck-hero.webp",
+  "local": "assets/images/blog-art/pitch-deck-hero.webp",
+  "size": 24896,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/instagram-reels-covers-templates-hero.webp",
+  "local": "assets/images/blog-art/instagram-reels-covers-templates-hero.webp",
+  "size": 47648,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/ux-research-for-startups-hero.webp",
+  "local": "assets/images/blog-art/ux-research-for-startups-hero.webp",
+  "size": 34690,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/mobile-app-hero.webp",
+  "local": "assets/images/blog-art/mobile-app-hero.webp",
+  "size": 37702,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/rebrand-hero.webp",
+  "local": "assets/images/blog-art/rebrand-hero.webp",
+  "size": 42016,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/logo-design-process-hero.webp",
+  "local": "assets/images/blog-art/logo-design-process-hero.webp",
+  "size": 37420,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/onboarding-ux-design-hero.webp",
+  "local": "assets/images/blog-art/onboarding-ux-design-hero.webp",
+  "size": 28448,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/carousel-hero.webp",
+  "local": "assets/images/blog-art/carousel-hero.webp",
+  "size": 27990,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/website-navigation-design-hero.webp",
+  "local": "assets/images/blog-art/website-navigation-design-hero.webp",
+  "size": 21134,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/rgb-vs-cmyk-color-guide-hero.webp",
+  "local": "assets/images/blog-art/rgb-vs-cmyk-color-guide-hero.webp",
+  "size": 12138,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/dashboard-hero.webp",
+  "local": "assets/images/blog-art/dashboard-hero.webp",
+  "size": 23754,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/social-media-content-calendar-hero.webp",
+  "local": "assets/images/blog-art/social-media-content-calendar-hero.webp",
+  "size": 32284,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/mobile-app-navigation-patterns-hero.webp",
+  "local": "assets/images/blog-art/mobile-app-navigation-patterns-hero.webp",
+  "size": 41998,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/ig-profile-hero.webp",
+  "local": "assets/images/blog-art/ig-profile-hero.webp",
+  "size": 35128,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/logo-file-formats-hero.webp",
+  "local": "assets/images/blog-art/logo-file-formats-hero.webp",
+  "size": 23922,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/how-to-choose-a-brand-name-hero.webp",
+  "local": "assets/images/blog-art/how-to-choose-a-brand-name-hero.webp",
+  "size": 21668,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/website-forms-that-convert-hero.webp",
+  "local": "assets/images/blog-art/website-forms-that-convert-hero.webp",
+  "size": 33964,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/core-web-vitals-hero.webp",
+  "local": "assets/images/blog-art/core-web-vitals-hero.webp",
+  "size": 32672,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/homepage-design-best-practices-hero.webp",
+  "local": "assets/images/blog-art/homepage-design-best-practices-hero.webp",
+  "size": 40986,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/social-templates-hero.webp",
+  "local": "assets/images/blog-art/social-templates-hero.webp",
+  "size": 28446,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/typography-hierarchy-in-graphic-design-hero.webp",
+  "local": "assets/images/blog-art/typography-hierarchy-in-graphic-design-hero.webp",
+  "size": 15426,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/brand-guidelines-hero.webp",
+  "local": "assets/images/blog-art/brand-guidelines-hero.webp",
+  "size": 39694,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/linkedin-company-page-design-hero.webp",
+  "local": "assets/images/blog-art/linkedin-company-page-design-hero.webp",
+  "size": 55552,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/packaging-design-guide-hero.webp",
+  "local": "assets/images/blog-art/packaging-design-guide-hero.webp",
+  "size": 48214,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/brand-voice-and-tone-guide-hero.webp",
+  "local": "assets/images/blog-art/brand-voice-and-tone-guide-hero.webp",
+  "size": 26712,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/redirect-map-hero.webp",
+  "local": "assets/images/blog-art/redirect-map-hero.webp",
+  "size": 31304,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/landing-page-design-best-practices-hero.webp",
+  "local": "assets/images/blog-art/landing-page-design-best-practices-hero.webp",
+  "size": 26278,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/website-sitemap-planning-hero.webp",
+  "local": "assets/images/blog-art/website-sitemap-planning-hero.webp",
+  "size": 27056,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/brand-colours-fonts-hero.webp",
+  "local": "assets/images/blog-art/brand-colours-fonts-hero.webp",
+  "size": 21306,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/ui-vs-ux-hero.webp",
+  "local": "assets/images/blog-art/ui-vs-ux-hero.webp",
+  "size": 12182,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/infographic-design-guide-hero.webp",
+  "local": "assets/images/blog-art/infographic-design-guide-hero.webp",
+  "size": 18480,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/website-timeline-hero.webp",
+  "local": "assets/images/blog-art/website-timeline-hero.webp",
+  "size": 31706,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/social-media-brand-style-guide-hero.webp",
+  "local": "assets/images/blog-art/social-media-brand-style-guide-hero.webp",
+  "size": 49748,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/brand-audit-checklist-hero.webp",
+  "local": "assets/images/blog-art/brand-audit-checklist-hero.webp",
+  "size": 23696,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/brand-strategy-for-small-business-hero.webp",
+  "local": "assets/images/blog-art/brand-strategy-for-small-business-hero.webp",
+  "size": 58622,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/identity-vs-logo-hero.webp",
+  "local": "assets/images/blog-art/identity-vs-logo-hero.webp",
+  "size": 17154,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/website-maintenance-checklist-hero.webp",
+  "local": "assets/images/blog-art/website-maintenance-checklist-hero.webp",
+  "size": 15580,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/print-brochure-hero.webp",
+  "local": "assets/images/blog-art/print-brochure-hero.webp",
+  "size": 22458,
+  "type": "image/webp",
+  "ok": true
+ },
+ {
+  "url": "https://lainagency.com/images/blog-art/website-copywriting-guide-hero.webp",
+  "local": "assets/images/blog-art/website-copywriting-guide-hero.webp",
+  "size": 47990,
+  "type": "image/webp",
+  "ok": true
+ }
+]

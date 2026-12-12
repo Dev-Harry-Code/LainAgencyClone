@@ -1,0 +1,4 @@
+html:not(.is-ready) main[data-barba="container"] { opacity: 0; animation: 0s ease 6s 1 normal forwards running lain-boot; }
+@keyframes lain-boot { 
+  100% { opacity: 1; }
+}

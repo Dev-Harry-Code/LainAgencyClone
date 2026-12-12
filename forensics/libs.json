@@ -1,0 +1,98 @@
+{
+ "home": {
+  "gsap": false,
+  "scrollTrigger": false,
+  "lenis": true,
+  "framer": false,
+  "three": false,
+  "locomotive": false,
+  "jquery": false,
+  "next": false,
+  "webflow": false,
+  "jqueryLike": false
+ },
+ "about": {
+  "gsap": false,
+  "scrollTrigger": false,
+  "lenis": true,
+  "framer": false,
+  "three": false,
+  "locomotive": false,
+  "jquery": false,
+  "next": false,
+  "webflow": false,
+  "jqueryLike": false
+ },
+ "works": {
+  "gsap": false,
+  "scrollTrigger": false,
+  "lenis": true,
+  "framer": false,
+  "three": false,
+  "locomotive": false,
+  "jquery": false,
+  "next": false,
+  "webflow": false,
+  "jqueryLike": false
+ },
+ "lab": {
+  "gsap": false,
+  "scrollTrigger": false,
+  "lenis": true,
+  "framer": false,
+  "three": false,
+  "locomotive": false,
+  "jquery": false,
+  "next": false,
+  "webflow": false,
+  "jqueryLike": false
+ },
+ "resources": {
+  "gsap": false,
+  "scrollTrigger": false,
+  "lenis": true,
+  "framer": false,
+  "three": false,
+  "locomotive": false,
+  "jquery": false,
+  "next": false,
+  "webflow": false,
+  "jqueryLike": false
+ },
+ "contact": {
+  "gsap": false,
+  "scrollTrigger": false,
+  "lenis": true,
+  "framer": false,
+  "three": false,
+  "locomotive": false,
+  "jquery": false,
+  "next": false,
+  "webflow": false,
+  "jqueryLike": false
+ },
+ "faq": {
+  "gsap": false,
+  "scrollTrigger": false,
+  "lenis": true,
+  "framer": false,
+  "three": false,
+  "locomotive": false,
+  "jquery": false,
+  "next": false,
+  "webflow": false,
+  "jqueryLike": false
+ },
+ "privacy-policy": {
+  "gsap": false,
+  "scrollTrigger": false,
+  "lenis": true,
+  "framer": false,
+  "three": false,
+  "locomotive": false,
+  "jquery": false,
+  "next": false,
+  "webflow": false,
+  "jqueryLike": false
+ }
+}

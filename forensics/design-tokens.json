@@ -1,0 +1,562 @@
+{
+ "home": {
+  "title": "LAIN | Website, UI/UX & Branding Agency",
+  "lang": "en",
+  "vars": {},
+  "body": {
+   "bg": "rgb(18, 18, 18)",
+   "color": "rgb(255, 255, 255)",
+   "font": "Aspekta, Arial, sans-serif"
+  },
+  "samples": {
+   "h1": {
+    "font": "Aspekta, Arial, sans-serif",
+    "size": "66.24px",
+    "weight": "350",
+    "lh": "66.24px",
+    "ls": "-1.9872px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none"
+   },
+   "h2": {
+    "font": "Aspekta, Arial, sans-serif",
+    "size": "32px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none"
+   },
+   "h3": {
+    "font": "Aspekta, Arial, sans-serif",
+    "size": "158.4px",
+    "weight": "400",
+    "lh": "142.56px",
+    "ls": "-8.712px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none"
+   },
+   "p": {
+    "font": "Aspekta, Arial, sans-serif",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none"
+   },
+   "a": {
+    "font": "Aspekta, Arial, sans-serif",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "color": "rgb(0, 0, 238)",
+    "transform": "none"
+   },
+   "button": {
+    "font": "Aspekta, Arial, sans-serif",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none"
+   },
+   "small": {
+    "font": "\"Geist Mono\"",
+    "size": "10.5px",
+    "weight": "400",
+    "lh": "16.8px",
+    "ls": "0.21px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "uppercase"
+   }
+  },
+  "height": 32553
+ },
+ "about": {
+  "title": "About LAIN | Design & Technology Studio",
+  "lang": "en",
+  "vars": {},
+  "body": {
+   "bg": "rgb(18, 18, 18)",
+   "color": "rgb(255, 255, 255)",
+   "font": "Aspekta, Arial, sans-serif"
+  },
+  "samples": {
+   "h1": {
+    "font": "Aspekta, Arial, sans-serif",
+    "size": "100.8px",
+    "weight": "400",
+    "lh": "94.752px",
+    "ls": "-6.048px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none"
+   },
+   "h2": {
+    "font": "Aspekta, Arial, sans-serif",
+    "size": "32px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none"
+   },
+   "h3": {
+    "font": "Aspekta, Arial, sans-serif",
+    "size": "30.24px",
+    "weight": "400",
+    "lh": "32.6592px",
+    "ls": "-0.9072px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none"
+   },
+   "p": {
+    "font": "Aspekta, Arial, sans-serif",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none"
+   },
+   "a": {
+    "font": "Aspekta, Arial, sans-serif",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "color": "rgb(0, 0, 238)",
+    "transform": "none"
+   },
+   "button": {
+    "font": "Aspekta, Arial, sans-serif",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none"
+   },
+   "small": {
+    "font": "\"Geist Mono\"",
+    "size": "10.5px",
+    "weight": "400",
+    "lh": "16.8px",
+    "ls": "0.21px",
+    "color": "rgb(138, 138, 142)",
+    "transform": "uppercase"
+   }
+  },
+  "height": 17758
+ },
+ "works": {
+  "title": "Selected Works | LAIN Website, Branding & App Design",
+  "lang": "en",
+  "vars": {},
+  "body": {
+   "bg": "rgb(18, 18, 18)",
+   "color": "rgb(255, 255, 255)",
+   "font": "Aspekta, Arial, sans-serif"
+  },
+  "samples": {
+   "h1": {
+    "font": "Aspekta, Arial, sans-serif",
+    "size": "149.76px",
+    "weight": "400",
+    "lh": "134.784px",
+    "ls": "-9.7344px",
+    "color": "rgb(17, 17, 17)",
+    "transform": "none"
+   },
+   "h2": {
+    "font": "Aspekta, Arial, sans-serif",
+    "size": "32px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none"
+   },
+   "h3": null,
+   "p": {
+    "font": "Aspekta, Arial, sans-serif",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none"
+   },
+   "a": {
+    "font": "Aspekta, Arial, sans-serif",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "color": "rgb(0, 0, 238)",
+    "transform": "none"
+   },
+   "button": {
+    "font": "Aspekta, Arial, sans-serif",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none"
+   },
+   "small": {
+    "font": "\"Geist Mono\"",
+    "size": "12px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "color": "rgb(154, 154, 158)",
+    "transform": "uppercase"
+   }
+  },
+  "height": 14920
+ },
+ "lab": {
+  "title": "Lab | LAIN, How a Brand and Website Get Built",
+  "lang": "en",
+  "vars": {},
+  "body": {
+   "bg": "rgb(18, 18, 18)",
+   "color": "rgb(255, 255, 255)",
+   "font": "Aspekta, Arial, sans-serif"
+  },
+  "samples": {
+   "h1": {
+    "font": "\"Archivo Expanded\", \"Helvetica Neue\", Arial, sans-serif",
+    "size": "72px",
+    "weight": "250",
+    "lh": "80px",
+    "ls": "-1.44px",
+    "color": "rgb(241, 234, 218)",
+    "transform": "none"
+   },
+   "h2": {
+    "font": "Aspekta, Arial, sans-serif",
+    "size": "32px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none"
+   },
+   "h3": null,
+   "p": {
+    "font": "Aspekta, Arial, sans-serif",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none"
+   },
+   "a": {
+    "font": "Aspekta, Arial, sans-serif",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "color": "rgb(0, 0, 238)",
+    "transform": "none"
+   },
+   "button": {
+    "font": "Aspekta, Arial, sans-serif",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none"
+   },
+   "small": {
+    "font": "\"SF Pro Display\", -apple-system, BlinkMacSystemFont, Aspekta, \"Helvetica Neue\", Arial, sans-serif",
+    "size": "12px",
+    "weight": "400",
+    "lh": "16.8px",
+    "ls": "normal",
+    "color": "rgb(138, 138, 134)",
+    "transform": "none"
+   }
+  },
+  "height": 29078
+ },
+ "resources": {
+  "title": "Resources | Website, Branding & App Design Guides by LAIN",
+  "lang": "en",
+  "vars": {},
+  "body": {
+   "bg": "rgb(18, 18, 18)",
+   "color": "rgb(255, 255, 255)",
+   "font": "Aspekta, Arial, sans-serif"
+  },
+  "samples": {
+   "h1": {
+    "font": "Aspekta, Arial, sans-serif",
+    "size": "138.24px",
+    "weight": "400",
+    "lh": "127.181px",
+    "ls": "-8.9856px",
+    "color": "rgb(17, 17, 17)",
+    "transform": "none"
+   },
+   "h2": {
+    "font": "Aspekta, Arial, sans-serif",
+    "size": "30.24px",
+    "weight": "400",
+    "lh": "33.264px",
+    "ls": "-1.0584px",
+    "color": "rgb(17, 17, 17)",
+    "transform": "none"
+   },
+   "h3": null,
+   "p": {
+    "font": "\"Geist Mono\"",
+    "size": "12px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "color": "rgb(154, 154, 158)",
+    "transform": "uppercase"
+   },
+   "a": {
+    "font": "Aspekta, Arial, sans-serif",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "color": "rgb(0, 0, 238)",
+    "transform": "none"
+   },
+   "button": {
+    "font": "Aspekta, Arial, sans-serif",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none"
+   },
+   "small": {
+    "font": "\"Geist Mono\"",
+    "size": "12px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "color": "rgb(154, 154, 158)",
+    "transform": "uppercase"
+   }
+  },
+  "height": 5896
+ },
+ "contact": {
+  "title": "Contact LAIN | Start a Website, Branding or App Project",
+  "lang": "en",
+  "vars": {},
+  "body": {
+   "bg": "rgb(18, 18, 18)",
+   "color": "rgb(255, 255, 255)",
+   "font": "Aspekta, Arial, sans-serif"
+  },
+  "samples": {
+   "h1": {
+    "font": "Aspekta, Arial, sans-serif",
+    "size": "106.56px",
+    "weight": "400",
+    "lh": "98.0352px",
+    "ls": "-6.3936px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none"
+   },
+   "h2": {
+    "font": "Aspekta, Arial, sans-serif",
+    "size": "32px",
+    "weight": "700",
+    "lh": "36px",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none"
+   },
+   "h3": null,
+   "p": {
+    "font": "Aspekta, Arial, sans-serif",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none"
+   },
+   "a": {
+    "font": "Aspekta, Arial, sans-serif",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "color": "rgb(0, 0, 238)",
+    "transform": "none"
+   },
+   "button": {
+    "font": "Aspekta, Arial, sans-serif",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none"
+   },
+   "small": {
+    "font": "\"Geist Mono\"",
+    "size": "12px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "color": "rgb(154, 154, 158)",
+    "transform": "uppercase"
+   }
+  },
+  "height": 6021
+ },
+ "faq": {
+  "title": "FAQ | LAIN, Questions About Our Services and Process",
+  "lang": "en",
+  "vars": {},
+  "body": {
+   "bg": "rgb(18, 18, 18)",
+   "color": "rgb(255, 255, 255)",
+   "font": "Aspekta, Arial, sans-serif"
+  },
+  "samples": {
+   "h1": {
+    "font": "Aspekta, Arial, sans-serif",
+    "size": "89.28px",
+    "weight": "400",
+    "lh": "84.816px",
+    "ls": "-4.464px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none"
+   },
+   "h2": {
+    "font": "Aspekta, Arial, sans-serif",
+    "size": "27.36px",
+    "weight": "400",
+    "lh": "30.096px",
+    "ls": "-0.8208px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none"
+   },
+   "h3": null,
+   "p": {
+    "font": "\"Geist Mono\"",
+    "size": "12px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "color": "rgb(154, 154, 158)",
+    "transform": "uppercase"
+   },
+   "a": {
+    "font": "Aspekta, Arial, sans-serif",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "color": "rgb(0, 0, 238)",
+    "transform": "none"
+   },
+   "button": {
+    "font": "Aspekta, Arial, sans-serif",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none"
+   },
+   "small": {
+    "font": "\"Geist Mono\"",
+    "size": "12px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "color": "rgb(154, 154, 158)",
+    "transform": "uppercase"
+   }
+  },
+  "height": 4969
+ },
+ "privacy-policy": {
+  "title": "Privacy & Cookie Policy | LAIN",
+  "lang": "en",
+  "vars": {},
+  "body": {
+   "bg": "rgb(18, 18, 18)",
+   "color": "rgb(255, 255, 255)",
+   "font": "Aspekta, Arial, sans-serif"
+  },
+  "samples": {
+   "h1": {
+    "font": "Aspekta, Arial, sans-serif",
+    "size": "89.28px",
+    "weight": "400",
+    "lh": "84.816px",
+    "ls": "-4.464px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none"
+   },
+   "h2": {
+    "font": "Aspekta, Arial, sans-serif",
+    "size": "27.36px",
+    "weight": "400",
+    "lh": "30.096px",
+    "ls": "-0.8208px",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none"
+   },
+   "h3": null,
+   "p": {
+    "font": "\"Geist Mono\"",
+    "size": "12px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "color": "rgb(154, 154, 158)",
+    "transform": "uppercase"
+   },
+   "a": {
+    "font": "Aspekta, Arial, sans-serif",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "color": "rgb(0, 0, 238)",
+    "transform": "none"
+   },
+   "button": {
+    "font": "Aspekta, Arial, sans-serif",
+    "size": "14px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "color": "rgb(255, 255, 255)",
+    "transform": "none"
+   },
+   "small": {
+    "font": "\"Geist Mono\"",
+    "size": "12px",
+    "weight": "400",
+    "lh": "20px",
+    "ls": "normal",
+    "color": "rgb(154, 154, 158)",
+    "transform": "uppercase"
+   }
+  },
+  "height": 5034
+ }
+}
