@@ -2,3 +2,6 @@ fetched/
 image-search/
 capture.tgz
 out/
+
+# deps
+node_modules/
