@@ -1,0 +1,1966 @@
+{
+ "reference_site": "https://lainagency.com/",
+ "captured_at_utc": "2026-12-12T02:08Z",
+ "capture_method": "GitHub Actions (Playwright chromium) -> capture-data branch",
+ "counts": {
+  "total_files": 390,
+  "assets": 139,
+  "screenshots": 48,
+  "dom_html": 8,
+  "stylesheets": 41,
+  "static_crawl_files": 154,
+  "total_bytes": 72001726
+ },
+ "files": [
+  {
+   "local": "fetched/forensics/assets/api/shot__src_https_3A_2F_2Fcdn.dribbble.com_2Fuserupload_2F49892952_2Ffile_2Fstill-c2923e",
+   "type": "asset",
+   "bytes": 5024
+  },
+  {
+   "local": "fetched/forensics/assets/api/shot__src_https_3A_2F_2Fcdn.dribbble.com_2Fuserupload_2F49893600_2Ffile_2Fstill-77b65d",
+   "type": "asset",
+   "bytes": 5410
+  },
+  {
+   "local": "fetched/forensics/assets/api/shot__src_https_3A_2F_2Fcdn.dribbble.com_2Fuserupload_2F49904910_2Ffile_2Fstill-979da7",
+   "type": "asset",
+   "bytes": 3216
+  },
+  {
+   "local": "fetched/forensics/assets/css/stories__v_5dcaaa6d.css",
+   "type": "asset",
+   "bytes": 93037
+  },
+  {
+   "local": "fetched/forensics/assets/fonts/Archivo-wide.woff2",
+   "type": "asset",
+   "bytes": 34708
+  },
+  {
+   "local": "fetched/forensics/assets/fonts/Aspekta-350.woff2",
+   "type": "asset",
+   "bytes": 20388
+  },
+  {
+   "local": "fetched/forensics/assets/fonts/Aspekta-400.woff2",
+   "type": "asset",
+   "bytes": 20008
+  },
+  {
+   "local": "fetched/forensics/assets/fonts/Aspekta-500.woff2",
+   "type": "asset",
+   "bytes": 20380
+  },
+  {
+   "local": "fetched/forensics/assets/fonts/PinyonScript.woff2",
+   "type": "asset",
+   "bytes": 39044
+  },
+  {
+   "local": "fetched/forensics/assets/fonts/geist-mono-or3nQ6H-1_WfwkMZI_qYFrcdmg.woff2",
+   "type": "asset",
+   "bytes": 23128
+  },
+  {
+   "local": "fetched/forensics/assets/images/24134849_Givenchy-p-800.webp",
+   "type": "asset",
+   "bytes": 40260
+  },
+  {
+   "local": "fetched/forensics/assets/images/24217202_Jil-Sander-p-800.webp",
+   "type": "asset",
+   "bytes": 44714
+  },
+  {
+   "local": "fetched/forensics/assets/images/24653921_Besnard-p-800.webp",
+   "type": "asset",
+   "bytes": 36342
+  },
+  {
+   "local": "fetched/forensics/assets/images/24974265_DC-p-800.webp",
+   "type": "asset",
+   "bytes": 41824
+  },
+  {
+   "local": "fetched/forensics/assets/images/25384719_Ray-Ban-p-1080.webp",
+   "type": "asset",
+   "bytes": 30062
+  },
+  {
+   "local": "fetched/forensics/assets/images/25384719_Ray-Ban.webp",
+   "type": "asset",
+   "bytes": 47806
+  },
+  {
+   "local": "fetched/forensics/assets/images/25570147_FH-p-800.webp",
+   "type": "asset",
+   "bytes": 26446
+  },
+  {
+   "local": "fetched/forensics/assets/images/25673178_Xpend-p-800.webp",
+   "type": "asset",
+   "bytes": 30058
+  },
+  {
+   "local": "fetched/forensics/assets/images/25690037_Archivr-p-1080.webp",
+   "type": "asset",
+   "bytes": 56840
+  },
+  {
+   "local": "fetched/forensics/assets/images/25812496_HL-p-800.webp",
+   "type": "asset",
+   "bytes": 54224
+  },
+  {
+   "local": "fetched/forensics/assets/images/25866499_Cowboy-p-800.webp",
+   "type": "asset",
+   "bytes": 29118
+  },
+  {
+   "local": "fetched/forensics/assets/images/25930290_Lapalma-p-800.webp",
+   "type": "asset",
+   "bytes": 40618
+  },
+  {
+   "local": "fetched/forensics/assets/images/25944903_bevone-p-800.webp",
+   "type": "asset",
+   "bytes": 19324
+  },
+  {
+   "local": "fetched/forensics/assets/images/26025972_Matsuda-p-800.webp",
+   "type": "asset",
+   "bytes": 55504
+  },
+  {
+   "local": "fetched/forensics/assets/images/26080391_memobottle-p-800.webp",
+   "type": "asset",
+   "bytes": 37146
+  },
+  {
+   "local": "fetched/forensics/assets/images/26115160_BlockBills-p-800.webp",
+   "type": "asset",
+   "bytes": 43552
+  },
+  {
+   "local": "fetched/forensics/assets/images/26197556_DI-p-800.webp",
+   "type": "asset",
+   "bytes": 37616
+  },
+  {
+   "local": "fetched/forensics/assets/images/26236050_Auralee-p-800.webp",
+   "type": "asset",
+   "bytes": 47488
+  },
+  {
+   "local": "fetched/forensics/assets/images/26240656_Auralee-p-800.webp",
+   "type": "asset",
+   "bytes": 23032
+  },
+  {
+   "local": "fetched/forensics/assets/images/26336713_OUTVERGE-p-500.webp",
+   "type": "asset",
+   "bytes": 24888
+  },
+  {
+   "local": "fetched/forensics/assets/images/26361193_OUTVERGE-p-800.webp",
+   "type": "asset",
+   "bytes": 44082
+  },
+  {
+   "local": "fetched/forensics/assets/images/26375242_Ghia-p-800.webp",
+   "type": "asset",
+   "bytes": 57574
+  },
+  {
+   "local": "fetched/forensics/assets/images/26421725_NeuroNest-p-1080.webp",
+   "type": "asset",
+   "bytes": 38152
+  },
+  {
+   "local": "fetched/forensics/assets/images/26427853_Omni-p-1080.webp",
+   "type": "asset",
+   "bytes": 29116
+  },
+  {
+   "local": "fetched/forensics/assets/images/26549146_Convo-p-800.webp",
+   "type": "asset",
+   "bytes": 30054
+  },
+  {
+   "local": "fetched/forensics/assets/images/26574194_08sircus-p-800.webp",
+   "type": "asset",
+   "bytes": 38172
+  },
+  {
+   "local": "fetched/forensics/assets/images/26588190_Zentra-p-1080.webp",
+   "type": "asset",
+   "bytes": 42362
+  },
+  {
+   "local": "fetched/forensics/assets/images/26614859_Airvo-p-800.webp",
+   "type": "asset",
+   "bytes": 45020
+  },
+  {
+   "local": "fetched/forensics/assets/images/26624315_Serenica-p-500.webp",
+   "type": "asset",
+   "bytes": 20912
+  },
+  {
+   "local": "fetched/forensics/assets/images/26624315_Serenica-p-800.webp",
+   "type": "asset",
+   "bytes": 42294
+  },
+  {
+   "local": "fetched/forensics/assets/images/26669622_Ironclad-Titans-p-800.webp",
+   "type": "asset",
+   "bytes": 50684
+  },
+  {
+   "local": "fetched/forensics/assets/images/26686838_Clario-p-800.webp",
+   "type": "asset",
+   "bytes": 41970
+  },
+  {
+   "local": "fetched/forensics/assets/images/26692170_NeuroNest-p-800.webp",
+   "type": "asset",
+   "bytes": 27910
+  },
+  {
+   "local": "fetched/forensics/assets/images/26806967_NIO-p-500.webp",
+   "type": "asset",
+   "bytes": 19060
+  },
+  {
+   "local": "fetched/forensics/assets/images/26806967_NIO-p-800.webp",
+   "type": "asset",
+   "bytes": 37312
+  },
+  {
+   "local": "fetched/forensics/assets/images/27005176_Aerium-p-1080.webp",
+   "type": "asset",
+   "bytes": 52224
+  },
+  {
+   "local": "fetched/forensics/assets/images/27017549_Aerium-p-500.webp",
+   "type": "asset",
+   "bytes": 17494
+  },
+  {
+   "local": "fetched/forensics/assets/images/27017549_Aerium-p-800.webp",
+   "type": "asset",
+   "bytes": 34982
+  },
+  {
+   "local": "fetched/forensics/assets/images/27058874_VC-p-800.webp",
+   "type": "asset",
+   "bytes": 46310
+  },
+  {
+   "local": "fetched/forensics/assets/images/27119196_NH-p-500.webp",
+   "type": "asset",
+   "bytes": 17948
+  },
+  {
+   "local": "fetched/forensics/assets/images/27119196_NH-p-800.webp",
+   "type": "asset",
+   "bytes": 32508
+  },
+  {
+   "local": "fetched/forensics/assets/images/27159288_PMA-p-800.webp",
+   "type": "asset",
+   "bytes": 41344
+  },
+  {
+   "local": "fetched/forensics/assets/images/27162796_PMA-p-800.webp",
+   "type": "asset",
+   "bytes": 27930
+  },
+  {
+   "local": "fetched/forensics/assets/images/27213762_Floware-p-1080.webp",
+   "type": "asset",
+   "bytes": 64268
+  },
+  {
+   "local": "fetched/forensics/assets/images/27213762_Floware-p-500.webp",
+   "type": "asset",
+   "bytes": 17902
+  },
+  {
+   "local": "fetched/forensics/assets/images/27216931_Vale-p-800.webp",
+   "type": "asset",
+   "bytes": 58854
+  },
+  {
+   "local": "fetched/forensics/assets/images/27275535_Monolith-p-1080.webp",
+   "type": "asset",
+   "bytes": 217408
+  },
+  {
+   "local": "fetched/forensics/assets/images/27288946_JH-p-500.webp",
+   "type": "asset",
+   "bytes": 18170
+  },
+  {
+   "local": "fetched/forensics/assets/images/27324500_Collison-p-800.webp",
+   "type": "asset",
+   "bytes": 34124
+  },
+  {
+   "local": "fetched/forensics/assets/images/27373288_Montreval-p-1080.webp",
+   "type": "asset",
+   "bytes": 49286
+  },
+  {
+   "local": "fetched/forensics/assets/images/27373288_Montreval-p-500.webp",
+   "type": "asset",
+   "bytes": 16124
+  },
+  {
+   "local": "fetched/forensics/assets/images/27396405_Montreval-p-800.webp",
+   "type": "asset",
+   "bytes": 39280
+  },
+  {
+   "local": "fetched/forensics/assets/images/27412132_Rus-p-500.webp",
+   "type": "asset",
+   "bytes": 16502
+  },
+  {
+   "local": "fetched/forensics/assets/images/27455678_Avenor-p-800.webp",
+   "type": "asset",
+   "bytes": 39370
+  },
+  {
+   "local": "fetched/forensics/assets/images/27462147_Syntra-p-500.webp",
+   "type": "asset",
+   "bytes": 10738
+  },
+  {
+   "local": "fetched/forensics/assets/images/27462147_Syntra-p-800.webp",
+   "type": "asset",
+   "bytes": 18040
+  },
+  {
+   "local": "fetched/forensics/assets/images/27478173_Syntra-p-800.webp",
+   "type": "asset",
+   "bytes": 26590
+  },
+  {
+   "local": "fetched/forensics/assets/images/27497856_Nexwell-p-800.webp",
+   "type": "asset",
+   "bytes": 55902
+  },
+  {
+   "local": "fetched/forensics/assets/images/27531286_SC-p-800.webp",
+   "type": "asset",
+   "bytes": 38522
+  },
+  {
+   "local": "fetched/forensics/assets/images/27569879_UN-p-1080.webp",
+   "type": "asset",
+   "bytes": 73338
+  },
+  {
+   "local": "fetched/forensics/assets/images/27589118_MS-p-800.webp",
+   "type": "asset",
+   "bytes": 16694
+  },
+  {
+   "local": "fetched/forensics/assets/images/27643326_Lima-p-800.webp",
+   "type": "asset",
+   "bytes": 31198
+  },
+  {
+   "local": "fetched/forensics/assets/images/27673404_Loire-p-500.webp",
+   "type": "asset",
+   "bytes": 17166
+  },
+  {
+   "local": "fetched/forensics/assets/images/27673404_Loire-p-800.webp",
+   "type": "asset",
+   "bytes": 33942
+  },
+  {
+   "local": "fetched/forensics/assets/images/27702409_MODO-p-800.webp",
+   "type": "asset",
+   "bytes": 27684
+  },
+  {
+   "local": "fetched/forensics/assets/images/27708474_Morgana-p-800.webp",
+   "type": "asset",
+   "bytes": 46914
+  },
+  {
+   "local": "fetched/forensics/assets/images/27766428_CH-p-1080.webp",
+   "type": "asset",
+   "bytes": 97794
+  },
+  {
+   "local": "fetched/forensics/assets/images/27766428_CH-p-800.webp",
+   "type": "asset",
+   "bytes": 62972
+  },
+  {
+   "local": "fetched/forensics/assets/images/27778157_Rattl-p-800.webp",
+   "type": "asset",
+   "bytes": 40566
+  },
+  {
+   "local": "fetched/forensics/assets/images/blog-art/accessibility-hero-800.webp",
+   "type": "asset",
+   "bytes": 9020
+  },
+  {
+   "local": "fetched/forensics/assets/images/blog-art/ai-search-hero-800.webp",
+   "type": "asset",
+   "bytes": 24824
+  },
+  {
+   "local": "fetched/forensics/assets/images/blog-art/app-design-handoff-to-developers-hero-800.webp",
+   "type": "asset",
+   "bytes": 10776
+  },
+  {
+   "local": "fetched/forensics/assets/images/blog-art/brand-moodboard-guide-hero-800.webp",
+   "type": "asset",
+   "bytes": 14780
+  },
+  {
+   "local": "fetched/forensics/assets/images/blog-art/business-card-design-guide-hero-800.webp",
+   "type": "asset",
+   "bytes": 9474
+  },
+  {
+   "local": "fetched/forensics/assets/images/blog-art/company-profile-design-guide-hero-800.webp",
+   "type": "asset",
+   "bytes": 18898
+  },
+  {
+   "local": "fetched/forensics/assets/images/blog-art/design-system-hero-800.webp",
+   "type": "asset",
+   "bytes": 10402
+  },
+  {
+   "local": "fetched/forensics/assets/images/blog-art/ecommerce-product-page-design-hero-800.webp",
+   "type": "asset",
+   "bytes": 5606
+  },
+  {
+   "local": "fetched/forensics/assets/images/blog-art/instagram-content-pillars-hero-800.webp",
+   "type": "asset",
+   "bytes": 23914
+  },
+  {
+   "local": "fetched/forensics/assets/images/blog-art/pitch-deck-hero-800.webp",
+   "type": "asset",
+   "bytes": 11654
+  },
+  {
+   "local": "fetched/forensics/assets/images/blog-art/poster-design-principles-hero-800.webp",
+   "type": "asset",
+   "bytes": 11394
+  },
+  {
+   "local": "fetched/forensics/assets/images/blog-art/webflow-wp-hero-800.webp",
+   "type": "asset",
+   "bytes": 14724
+  },
+  {
+   "local": "fetched/forensics/assets/images/clubs/5i.webp",
+   "type": "asset",
+   "bytes": 4356
+  },
+  {
+   "local": "fetched/forensics/assets/images/clubs/8i.webp",
+   "type": "asset",
+   "bytes": 4824
+  },
+  {
+   "local": "fetched/forensics/assets/images/clubs/dr.webp",
+   "type": "asset",
+   "bytes": 3176
+  },
+  {
+   "local": "fetched/forensics/assets/images/clubs/pt.webp",
+   "type": "asset",
+   "bytes": 3406
+  },
+  {
+   "local": "fetched/forensics/assets/images/clubs/pw.webp",
+   "type": "asset",
+   "bytes": 4870
+  },
+  {
+   "local": "fetched/forensics/assets/images/clubs/sw.webp",
+   "type": "asset",
+   "bytes": 3742
+  },
+  {
+   "local": "fetched/forensics/assets/images/dribbble-select.webp",
+   "type": "asset",
+   "bytes": 5632
+  },
+  {
+   "local": "fetched/forensics/assets/images/lain-logo.svg",
+   "type": "asset",
+   "bytes": 1819
+  },
+  {
+   "local": "fetched/forensics/assets/images/montreval/bag.webp",
+   "type": "asset",
+   "bytes": 17360
+  },
+  {
+   "local": "fetched/forensics/assets/images/montreval/balls.webp",
+   "type": "asset",
+   "bytes": 25456
+  },
+  {
+   "local": "fetched/forensics/assets/images/montreval/cap.webp",
+   "type": "asset",
+   "bytes": 16086
+  },
+  {
+   "local": "fetched/forensics/assets/images/montreval/glove.webp",
+   "type": "asset",
+   "bytes": 59078
+  },
+  {
+   "local": "fetched/forensics/assets/images/montreval/walk.webp",
+   "type": "asset",
+   "bytes": 8764
+  },
+  {
+   "local": "fetched/forensics/assets/images/ph-08-strip.webp",
+   "type": "asset",
+   "bytes": 41086
+  },
+  {
+   "local": "fetched/forensics/assets/images/social-behance-p-500.jpg",
+   "type": "asset",
+   "bytes": 30309
+  },
+  {
+   "local": "fetched/forensics/assets/images/social-calendly-p-500.jpg",
+   "type": "asset",
+   "bytes": 15023
+  },
+  {
+   "local": "fetched/forensics/assets/images/social-dribbble-p-500.jpg",
+   "type": "asset",
+   "bytes": 31456
+  },
+  {
+   "local": "fetched/forensics/assets/images/social-instagram-p-500.jpg",
+   "type": "asset",
+   "bytes": 24346
+  },
+  {
+   "local": "fetched/forensics/assets/images/social-linkedin-p-500.jpg",
+   "type": "asset",
+   "bytes": 16639
+  },
+  {
+   "local": "fetched/forensics/assets/images/social-pinterest-p-500.jpg",
+   "type": "asset",
+   "bytes": 32405
+  },
+  {
+   "local": "fetched/forensics/assets/images/social-whatsapp-p-500.jpg",
+   "type": "asset",
+   "bytes": 8245
+  },
+  {
+   "local": "fetched/forensics/assets/images/works/arcmail-p-1080.webp",
+   "type": "asset",
+   "bytes": 67060
+  },
+  {
+   "local": "fetched/forensics/assets/images/works/arcmail-p-800.webp",
+   "type": "asset",
+   "bytes": 37268
+  },
+  {
+   "local": "fetched/forensics/assets/images/works/creagen-hayes-p-1080.webp",
+   "type": "asset",
+   "bytes": 101406
+  },
+  {
+   "local": "fetched/forensics/assets/images/works/james-holt-p-800.webp",
+   "type": "asset",
+   "bytes": 33200
+  },
+  {
+   "local": "fetched/forensics/assets/images/works/monolith-p-800.webp",
+   "type": "asset",
+   "bytes": 96442
+  },
+  {
+   "local": "fetched/forensics/assets/images/works/outverge-p-1080.webp",
+   "type": "asset",
+   "bytes": 86874
+  },
+  {
+   "local": "fetched/forensics/assets/images/works/rus-p-800.webp",
+   "type": "asset",
+   "bytes": 30298
+  },
+  {
+   "local": "fetched/forensics/assets/images/works/verden-p-800.webp",
+   "type": "asset",
+   "bytes": 45104
+  },
+  {
+   "local": "fetched/forensics/assets/js/chunks/campaign-YHR4CZEZ.js",
+   "type": "asset",
+   "bytes": 385628
+  },
+  {
+   "local": "fetched/forensics/assets/js/chunks/chunk-3EFTXLPV.js",
+   "type": "asset",
+   "bytes": 212045
+  },
+  {
+   "local": "fetched/forensics/assets/js/chunks/chunk-BWX6KZU4.js",
+   "type": "asset",
+   "bytes": 84066
+  },
+  {
+   "local": "fetched/forensics/assets/js/chunks/chunk-FU3EVXFF.js",
+   "type": "asset",
+   "bytes": 913
+  },
+  {
+   "local": "fetched/forensics/assets/js/chunks/chunk-HRCNZTVW.js",
+   "type": "asset",
+   "bytes": 10770
+  },
+  {
+   "local": "fetched/forensics/assets/js/chunks/chunk-V7EJ3KAA.js",
+   "type": "asset",
+   "bytes": 766202
+  },
+  {
+   "local": "fetched/forensics/assets/js/chunks/chunk-VA2I5VL6.js",
+   "type": "asset",
+   "bytes": 3278
+  },
+  {
+   "local": "fetched/forensics/assets/js/chunks/chunk-WFEGR7U4.js",
+   "type": "asset",
+   "bytes": 11483
+  },
+  {
+   "local": "fetched/forensics/assets/js/lain.min__v_a5225ede.js",
+   "type": "asset",
+   "bytes": 128783
+  },
+  {
+   "local": "fetched/forensics/assets/media/25639187_Archivr.mp4",
+   "type": "asset",
+   "bytes": 3378828
+  },
+  {
+   "local": "fetched/forensics/assets/media/26288457_NeuroNest.mp4",
+   "type": "asset",
+   "bytes": 873532
+  },
+  {
+   "local": "fetched/forensics/assets/media/27594360_Cira.mp4",
+   "type": "asset",
+   "bytes": 370593
+  },
+  {
+   "local": "fetched/forensics/assets/media/27602125_Elios.mp4",
+   "type": "asset",
+   "bytes": 2632781
+  },
+  {
+   "local": "fetched/forensics/assets/media/27610251_MAVELLE.mp4",
+   "type": "asset",
+   "bytes": 3157319
+  },
+  {
+   "local": "fetched/forensics/assets/media/27621487_NS.mp4",
+   "type": "asset",
+   "bytes": 375547
+  },
+  {
+   "local": "fetched/forensics/assets/media/27776031_Ordin.mp4",
+   "type": "asset",
+   "bytes": 212204
+  },
+  {
+   "local": "fetched/forensics/assets/media/27782711_Verion.mp4",
+   "type": "asset",
+   "bytes": 661469
+  },
+  {
+   "local": "fetched/forensics/assets/media/lain-about.mp4",
+   "type": "asset",
+   "bytes": 1651721
+  },
+  {
+   "local": "fetched/forensics/assets/media/lain-reel.mp4",
+   "type": "asset",
+   "bytes": 12448085
+  },
+  {
+   "local": "fetched/forensics/css/about__00__inline.css",
+   "type": "stylesheet",
+   "bytes": 65631
+  },
+  {
+   "local": "fetched/forensics/css/about__01__inline.css",
+   "type": "stylesheet",
+   "bytes": 1507
+  },
+  {
+   "local": "fetched/forensics/css/about__02__inline.css",
+   "type": "stylesheet",
+   "bytes": 193
+  },
+  {
+   "local": "fetched/forensics/css/about__03__inline.css",
+   "type": "stylesheet",
+   "bytes": 172
+  },
+  {
+   "local": "fetched/forensics/css/about__04__inline.css",
+   "type": "stylesheet",
+   "bytes": 133958
+  },
+  {
+   "local": "fetched/forensics/css/contact__00__inline.css",
+   "type": "stylesheet",
+   "bytes": 65631
+  },
+  {
+   "local": "fetched/forensics/css/contact__01__inline.css",
+   "type": "stylesheet",
+   "bytes": 1507
+  },
+  {
+   "local": "fetched/forensics/css/contact__02__inline.css",
+   "type": "stylesheet",
+   "bytes": 193
+  },
+  {
+   "local": "fetched/forensics/css/contact__03__inline.css",
+   "type": "stylesheet",
+   "bytes": 172
+  },
+  {
+   "local": "fetched/forensics/css/contact__04__inline.css",
+   "type": "stylesheet",
+   "bytes": 133958
+  },
+  {
+   "local": "fetched/forensics/css/faq__00__inline.css",
+   "type": "stylesheet",
+   "bytes": 65631
+  },
+  {
+   "local": "fetched/forensics/css/faq__01__inline.css",
+   "type": "stylesheet",
+   "bytes": 1507
+  },
+  {
+   "local": "fetched/forensics/css/faq__02__inline.css",
+   "type": "stylesheet",
+   "bytes": 193
+  },
+  {
+   "local": "fetched/forensics/css/faq__03__inline.css",
+   "type": "stylesheet",
+   "bytes": 172
+  },
+  {
+   "local": "fetched/forensics/css/faq__04__inline.css",
+   "type": "stylesheet",
+   "bytes": 133958
+  },
+  {
+   "local": "fetched/forensics/css/home__00__inline.css",
+   "type": "stylesheet",
+   "bytes": 65631
+  },
+  {
+   "local": "fetched/forensics/css/home__01__inline.css",
+   "type": "stylesheet",
+   "bytes": 1750
+  },
+  {
+   "local": "fetched/forensics/css/home__02__inline.css",
+   "type": "stylesheet",
+   "bytes": 193
+  },
+  {
+   "local": "fetched/forensics/css/home__03__inline.css",
+   "type": "stylesheet",
+   "bytes": 172
+  },
+  {
+   "local": "fetched/forensics/css/home__04__inline.css",
+   "type": "stylesheet",
+   "bytes": 133958
+  },
+  {
+   "local": "fetched/forensics/css/lab__00__inline.css",
+   "type": "stylesheet",
+   "bytes": 65631
+  },
+  {
+   "local": "fetched/forensics/css/lab__01__inline.css",
+   "type": "stylesheet",
+   "bytes": 1507
+  },
+  {
+   "local": "fetched/forensics/css/lab__02__inline.css",
+   "type": "stylesheet",
+   "bytes": 193
+  },
+  {
+   "local": "fetched/forensics/css/lab__03__inline.css",
+   "type": "stylesheet",
+   "bytes": 133958
+  },
+  {
+   "local": "fetched/forensics/css/lab__04__https___lainagency.com_css_stories.css_v_5dcaaa6d.css",
+   "type": "stylesheet",
+   "bytes": 98224
+  },
+  {
+   "local": "fetched/forensics/css/lab__05__inline.css",
+   "type": "stylesheet",
+   "bytes": 172
+  },
+  {
+   "local": "fetched/forensics/css/privacy-policy__00__inline.css",
+   "type": "stylesheet",
+   "bytes": 65631
+  },
+  {
+   "local": "fetched/forensics/css/privacy-policy__01__inline.css",
+   "type": "stylesheet",
+   "bytes": 1507
+  },
+  {
+   "local": "fetched/forensics/css/privacy-policy__02__inline.css",
+   "type": "stylesheet",
+   "bytes": 193
+  },
+  {
+   "local": "fetched/forensics/css/privacy-policy__03__inline.css",
+   "type": "stylesheet",
+   "bytes": 172
+  },
+  {
+   "local": "fetched/forensics/css/privacy-policy__04__inline.css",
+   "type": "stylesheet",
+   "bytes": 133958
+  },
+  {
+   "local": "fetched/forensics/css/resources__00__inline.css",
+   "type": "stylesheet",
+   "bytes": 65631
+  },
+  {
+   "local": "fetched/forensics/css/resources__01__inline.css",
+   "type": "stylesheet",
+   "bytes": 1507
+  },
+  {
+   "local": "fetched/forensics/css/resources__02__inline.css",
+   "type": "stylesheet",
+   "bytes": 193
+  },
+  {
+   "local": "fetched/forensics/css/resources__03__inline.css",
+   "type": "stylesheet",
+   "bytes": 172
+  },
+  {
+   "local": "fetched/forensics/css/resources__04__inline.css",
+   "type": "stylesheet",
+   "bytes": 133958
+  },
+  {
+   "local": "fetched/forensics/css/works__00__inline.css",
+   "type": "stylesheet",
+   "bytes": 65631
+  },
+  {
+   "local": "fetched/forensics/css/works__01__inline.css",
+   "type": "stylesheet",
+   "bytes": 1507
+  },
+  {
+   "local": "fetched/forensics/css/works__02__inline.css",
+   "type": "stylesheet",
+   "bytes": 193
+  },
+  {
+   "local": "fetched/forensics/css/works__03__inline.css",
+   "type": "stylesheet",
+   "bytes": 172
+  },
+  {
+   "local": "fetched/forensics/css/works__04__inline.css",
+   "type": "stylesheet",
+   "bytes": 133958
+  },
+  {
+   "local": "fetched/forensics/html/about.html",
+   "type": "dom-html",
+   "bytes": 320624
+  },
+  {
+   "local": "fetched/forensics/html/contact.html",
+   "type": "dom-html",
+   "bytes": 271418
+  },
+  {
+   "local": "fetched/forensics/html/faq.html",
+   "type": "dom-html",
+   "bytes": 249835
+  },
+  {
+   "local": "fetched/forensics/html/home.html",
+   "type": "dom-html",
+   "bytes": 364331
+  },
+  {
+   "local": "fetched/forensics/html/lab.html",
+   "type": "dom-html",
+   "bytes": 602848
+  },
+  {
+   "local": "fetched/forensics/html/privacy-policy.html",
+   "type": "dom-html",
+   "bytes": 247738
+  },
+  {
+   "local": "fetched/forensics/html/resources.html",
+   "type": "dom-html",
+   "bytes": 363039
+  },
+  {
+   "local": "fetched/forensics/html/works.html",
+   "type": "dom-html",
+   "bytes": 304957
+  },
+  {
+   "local": "fetched/forensics/shots/about-full-1440.jpg",
+   "type": "screenshot",
+   "bytes": 420746
+  },
+  {
+   "local": "fetched/forensics/shots/about-full-390.jpg",
+   "type": "screenshot",
+   "bytes": 156695
+  },
+  {
+   "local": "fetched/forensics/shots/contact-full-1440.jpg",
+   "type": "screenshot",
+   "bytes": 214740
+  },
+  {
+   "local": "fetched/forensics/shots/contact-full-390.jpg",
+   "type": "screenshot",
+   "bytes": 113865
+  },
+  {
+   "local": "fetched/forensics/shots/faq-full-1440.jpg",
+   "type": "screenshot",
+   "bytes": 100934
+  },
+  {
+   "local": "fetched/forensics/shots/faq-full-390.jpg",
+   "type": "screenshot",
+   "bytes": 88206
+  },
+  {
+   "local": "fetched/forensics/shots/home-full-1440.jpg",
+   "type": "screenshot",
+   "bytes": 452567
+  },
+  {
+   "local": "fetched/forensics/shots/home-full-390.jpg",
+   "type": "screenshot",
+   "bytes": 233989
+  },
+  {
+   "local": "fetched/forensics/shots/home-hover-card.jpg",
+   "type": "screenshot",
+   "bytes": 202301
+  },
+  {
+   "local": "fetched/forensics/shots/home-hover-navlink.jpg",
+   "type": "screenshot",
+   "bytes": 89549
+  },
+  {
+   "local": "fetched/forensics/shots/home-scroll-00.jpg",
+   "type": "screenshot",
+   "bytes": 82230
+  },
+  {
+   "local": "fetched/forensics/shots/home-scroll-01.jpg",
+   "type": "screenshot",
+   "bytes": 96418
+  },
+  {
+   "local": "fetched/forensics/shots/home-scroll-02.jpg",
+   "type": "screenshot",
+   "bytes": 91779
+  },
+  {
+   "local": "fetched/forensics/shots/home-scroll-03.jpg",
+   "type": "screenshot",
+   "bytes": 89747
+  },
+  {
+   "local": "fetched/forensics/shots/home-scroll-04.jpg",
+   "type": "screenshot",
+   "bytes": 88740
+  },
+  {
+   "local": "fetched/forensics/shots/home-scroll-05.jpg",
+   "type": "screenshot",
+   "bytes": 95604
+  },
+  {
+   "local": "fetched/forensics/shots/home-scroll-06.jpg",
+   "type": "screenshot",
+   "bytes": 91086
+  },
+  {
+   "local": "fetched/forensics/shots/home-scroll-07.jpg",
+   "type": "screenshot",
+   "bytes": 93194
+  },
+  {
+   "local": "fetched/forensics/shots/home-scroll-08.jpg",
+   "type": "screenshot",
+   "bytes": 102969
+  },
+  {
+   "local": "fetched/forensics/shots/home-scroll-09.jpg",
+   "type": "screenshot",
+   "bytes": 64023
+  },
+  {
+   "local": "fetched/forensics/shots/home-scroll-10.jpg",
+   "type": "screenshot",
+   "bytes": 45437
+  },
+  {
+   "local": "fetched/forensics/shots/home-scroll-11.jpg",
+   "type": "screenshot",
+   "bytes": 123513
+  },
+  {
+   "local": "fetched/forensics/shots/home-scroll-12.jpg",
+   "type": "screenshot",
+   "bytes": 121361
+  },
+  {
+   "local": "fetched/forensics/shots/home-scroll-13.jpg",
+   "type": "screenshot",
+   "bytes": 100888
+  },
+  {
+   "local": "fetched/forensics/shots/home-scroll-14.jpg",
+   "type": "screenshot",
+   "bytes": 145026
+  },
+  {
+   "local": "fetched/forensics/shots/home-scroll-15.jpg",
+   "type": "screenshot",
+   "bytes": 94176
+  },
+  {
+   "local": "fetched/forensics/shots/home-scroll-16.jpg",
+   "type": "screenshot",
+   "bytes": 37765
+  },
+  {
+   "local": "fetched/forensics/shots/home-scroll-17.jpg",
+   "type": "screenshot",
+   "bytes": 49588
+  },
+  {
+   "local": "fetched/forensics/shots/home-scroll-18.jpg",
+   "type": "screenshot",
+   "bytes": 54196
+  },
+  {
+   "local": "fetched/forensics/shots/home-scroll-19.jpg",
+   "type": "screenshot",
+   "bytes": 60009
+  },
+  {
+   "local": "fetched/forensics/shots/home-scroll-20.jpg",
+   "type": "screenshot",
+   "bytes": 55795
+  },
+  {
+   "local": "fetched/forensics/shots/home-scroll-21.jpg",
+   "type": "screenshot",
+   "bytes": 60467
+  },
+  {
+   "local": "fetched/forensics/shots/home-scroll-22.jpg",
+   "type": "screenshot",
+   "bytes": 47804
+  },
+  {
+   "local": "fetched/forensics/shots/home-scroll-23.jpg",
+   "type": "screenshot",
+   "bytes": 53668
+  },
+  {
+   "local": "fetched/forensics/shots/home-scroll-24.jpg",
+   "type": "screenshot",
+   "bytes": 59948
+  },
+  {
+   "local": "fetched/forensics/shots/home-scroll-25.jpg",
+   "type": "screenshot",
+   "bytes": 58765
+  },
+  {
+   "local": "fetched/forensics/shots/home-scroll-26.jpg",
+   "type": "screenshot",
+   "bytes": 98758
+  },
+  {
+   "local": "fetched/forensics/shots/home-scroll-27.jpg",
+   "type": "screenshot",
+   "bytes": 115237
+  },
+  {
+   "local": "fetched/forensics/shots/home-scroll-28.jpg",
+   "type": "screenshot",
+   "bytes": 127169
+  },
+  {
+   "local": "fetched/forensics/shots/home-scroll-29.jpg",
+   "type": "screenshot",
+   "bytes": 87649
+  },
+  {
+   "local": "fetched/forensics/shots/lab-full-1440.jpg",
+   "type": "screenshot",
+   "bytes": 292117
+  },
+  {
+   "local": "fetched/forensics/shots/lab-full-390.jpg",
+   "type": "screenshot",
+   "bytes": 59309
+  },
+  {
+   "local": "fetched/forensics/shots/privacy-policy-full-1440.jpg",
+   "type": "screenshot",
+   "bytes": 99459
+  },
+  {
+   "local": "fetched/forensics/shots/privacy-policy-full-390.jpg",
+   "type": "screenshot",
+   "bytes": 91438
+  },
+  {
+   "local": "fetched/forensics/shots/resources-full-1440.jpg",
+   "type": "screenshot",
+   "bytes": 413072
+  },
+  {
+   "local": "fetched/forensics/shots/resources-full-390.jpg",
+   "type": "screenshot",
+   "bytes": 372083
+  },
+  {
+   "local": "fetched/forensics/shots/works-full-1440.jpg",
+   "type": "screenshot",
+   "bytes": 275314
+  },
+  {
+   "local": "fetched/forensics/shots/works-full-390.jpg",
+   "type": "screenshot",
+   "bytes": 159996
+  },
+  {
+   "local": "fetched/site/about.html",
+   "type": "static-crawl",
+   "bytes": 94254
+  },
+  {
+   "local": "fetched/site/apple-touch-icon.png",
+   "type": "static-crawl",
+   "bytes": 3633
+  },
+  {
+   "local": "fetched/site/book.html",
+   "type": "static-crawl",
+   "bytes": 2523
+  },
+  {
+   "local": "fetched/site/contact.html",
+   "type": "static-crawl",
+   "bytes": 75050
+  },
+  {
+   "local": "fetched/site/faq.html",
+   "type": "static-crawl",
+   "bytes": 81397
+  },
+  {
+   "local": "fetched/site/favicon-32.png",
+   "type": "static-crawl",
+   "bytes": 908
+  },
+  {
+   "local": "fetched/site/favicon.ico",
+   "type": "static-crawl",
+   "bytes": 2816
+  },
+  {
+   "local": "fetched/site/fonts/AEItalic-400.woff2",
+   "type": "static-crawl",
+   "bytes": 20900
+  },
+  {
+   "local": "fetched/site/fonts/Aspekta-350.woff2",
+   "type": "static-crawl",
+   "bytes": 20388
+  },
+  {
+   "local": "fetched/site/fonts/Aspekta-400.woff2",
+   "type": "static-crawl",
+   "bytes": 20008
+  },
+  {
+   "local": "fetched/site/fonts/Aspekta-500.woff2",
+   "type": "static-crawl",
+   "bytes": 20380
+  },
+  {
+   "local": "fetched/site/fonts/FLSans-400.woff2",
+   "type": "static-crawl",
+   "bytes": 11816
+  },
+  {
+   "local": "fetched/site/fonts/FLSans-500.woff2",
+   "type": "static-crawl",
+   "bytes": 12312
+  },
+  {
+   "local": "fetched/site/fonts/FLSans-700.woff2",
+   "type": "static-crawl",
+   "bytes": 12244
+  },
+  {
+   "local": "fetched/site/fonts/InstrumentSerif-400-italic.woff2",
+   "type": "static-crawl",
+   "bytes": 22128
+  },
+  {
+   "local": "fetched/site/fonts/InstrumentSerif-400.woff2",
+   "type": "static-crawl",
+   "bytes": 21032
+  },
+  {
+   "local": "fetched/site/fonts/Inter-400.woff2",
+   "type": "static-crawl",
+   "bytes": 18288
+  },
+  {
+   "local": "fetched/site/fonts/Inter-500.woff2",
+   "type": "static-crawl",
+   "bytes": 18812
+  },
+  {
+   "local": "fetched/site/fonts/Inter-600.woff2",
+   "type": "static-crawl",
+   "bytes": 18828
+  },
+  {
+   "local": "fetched/site/fonts/OASans-var.woff2",
+   "type": "static-crawl",
+   "bytes": 27348
+  },
+  {
+   "local": "fetched/site/fonts/OASerif-400i.woff2",
+   "type": "static-crawl",
+   "bytes": 24340
+  },
+  {
+   "local": "fetched/site/fonts/OVDisplay-300.woff2",
+   "type": "static-crawl",
+   "bytes": 12552
+  },
+  {
+   "local": "fetched/site/fonts/OVDisplay-400.woff2",
+   "type": "static-crawl",
+   "bytes": 12248
+  },
+  {
+   "local": "fetched/site/fonts/OVDisplay-600.woff2",
+   "type": "static-crawl",
+   "bytes": 12740
+  },
+  {
+   "local": "fetched/site/fonts/RUSMark.woff2",
+   "type": "static-crawl",
+   "bytes": 824
+  },
+  {
+   "local": "fetched/site/fonts/UNSerif-400.woff2",
+   "type": "static-crawl",
+   "bytes": 21032
+  },
+  {
+   "local": "fetched/site/fonts/UNSerif-400i.woff2",
+   "type": "static-crawl",
+   "bytes": 22128
+  },
+  {
+   "local": "fetched/site/fonts/geist-mono-or3nQ6H-1_WfwkMZI_qYFg08vz7ehw.woff2",
+   "type": "static-crawl",
+   "bytes": 5812
+  },
+  {
+   "local": "fetched/site/fonts/geist-mono-or3nQ6H-1_WfwkMZI_qYFrMdmgPn.woff2",
+   "type": "static-crawl",
+   "bytes": 12940
+  },
+  {
+   "local": "fetched/site/fonts/geist-mono-or3nQ6H-1_WfwkMZI_qYFrcdmg.woff2",
+   "type": "static-crawl",
+   "bytes": 23128
+  },
+  {
+   "local": "fetched/site/fonts/geist-mono-or3nQ6H-1_WfwkMZI_qYFrgdmgPn.woff2",
+   "type": "static-crawl",
+   "bytes": 7696
+  },
+  {
+   "local": "fetched/site/fonts/geist-mono-or3nQ6H-1_WfwkMZI_qYFrkdmgPn.woff2",
+   "type": "static-crawl",
+   "bytes": 14696
+  },
+  {
+   "local": "fetched/site/fonts/geist-mono-or3nQ6H-1_WfwkMZI_qYFrodmgPn.woff2",
+   "type": "static-crawl",
+   "bytes": 6176
+  },
+  {
+   "local": "fetched/site/icon-192.png",
+   "type": "static-crawl",
+   "bytes": 3841
+  },
+  {
+   "local": "fetched/site/icon-512.png",
+   "type": "static-crawl",
+   "bytes": 11275
+  },
+  {
+   "local": "fetched/site/images/26288457_NeuroNest-still-p-1080.webp",
+   "type": "static-crawl",
+   "bytes": 39214
+  },
+  {
+   "local": "fetched/site/images/26288457_NeuroNest-still-p-500.webp",
+   "type": "static-crawl",
+   "bytes": 13006
+  },
+  {
+   "local": "fetched/site/images/26288457_NeuroNest-still-p-800.webp",
+   "type": "static-crawl",
+   "bytes": 26230
+  },
+  {
+   "local": "fetched/site/images/26288457_NeuroNest-still.webp",
+   "type": "static-crawl",
+   "bytes": 58726
+  },
+  {
+   "local": "fetched/site/images/26336713_OUTVERGE-p-1080.webp",
+   "type": "static-crawl",
+   "bytes": 86352
+  },
+  {
+   "local": "fetched/site/images/26336713_OUTVERGE-p-1600.webp",
+   "type": "static-crawl",
+   "bytes": 162744
+  },
+  {
+   "local": "fetched/site/images/26336713_OUTVERGE-p-2000.webp",
+   "type": "static-crawl",
+   "bytes": 227404
+  },
+  {
+   "local": "fetched/site/images/26336713_OUTVERGE-p-2600.webp",
+   "type": "static-crawl",
+   "bytes": 338832
+  },
+  {
+   "local": "fetched/site/images/26336713_OUTVERGE-p-500.webp",
+   "type": "static-crawl",
+   "bytes": 24888
+  },
+  {
+   "local": "fetched/site/images/26336713_OUTVERGE-p-800.webp",
+   "type": "static-crawl",
+   "bytes": 53326
+  },
+  {
+   "local": "fetched/site/images/26336713_OUTVERGE.webp",
+   "type": "static-crawl",
+   "bytes": 345020
+  },
+  {
+   "local": "fetched/site/images/26624315_Serenica-p-1080.webp",
+   "type": "static-crawl",
+   "bytes": 69596
+  },
+  {
+   "local": "fetched/site/images/26624315_Serenica-p-1600.webp",
+   "type": "static-crawl",
+   "bytes": 122858
+  },
+  {
+   "local": "fetched/site/images/26624315_Serenica-p-2000.webp",
+   "type": "static-crawl",
+   "bytes": 166438
+  },
+  {
+   "local": "fetched/site/images/26624315_Serenica-p-500.webp",
+   "type": "static-crawl",
+   "bytes": 20912
+  },
+  {
+   "local": "fetched/site/images/26624315_Serenica-p-800.webp",
+   "type": "static-crawl",
+   "bytes": 42294
+  },
+  {
+   "local": "fetched/site/images/26624315_Serenica.webp",
+   "type": "static-crawl",
+   "bytes": 202682
+  },
+  {
+   "local": "fetched/site/images/26806967_NIO-p-1080.webp",
+   "type": "static-crawl",
+   "bytes": 58334
+  },
+  {
+   "local": "fetched/site/images/26806967_NIO-p-1600.webp",
+   "type": "static-crawl",
+   "bytes": 102528
+  },
+  {
+   "local": "fetched/site/images/26806967_NIO-p-2000.webp",
+   "type": "static-crawl",
+   "bytes": 136420
+  },
+  {
+   "local": "fetched/site/images/26806967_NIO-p-500.webp",
+   "type": "static-crawl",
+   "bytes": 19060
+  },
+  {
+   "local": "fetched/site/images/26806967_NIO-p-800.webp",
+   "type": "static-crawl",
+   "bytes": 37312
+  },
+  {
+   "local": "fetched/site/images/26806967_NIO.webp",
+   "type": "static-crawl",
+   "bytes": 160598
+  },
+  {
+   "local": "fetched/site/images/27017549_Aerium-p-1080.webp",
+   "type": "static-crawl",
+   "bytes": 56130
+  },
+  {
+   "local": "fetched/site/images/27017549_Aerium-p-1600.webp",
+   "type": "static-crawl",
+   "bytes": 94784
+  },
+  {
+   "local": "fetched/site/images/27017549_Aerium-p-2000.webp",
+   "type": "static-crawl",
+   "bytes": 126358
+  },
+  {
+   "local": "fetched/site/images/27017549_Aerium-p-500.webp",
+   "type": "static-crawl",
+   "bytes": 17494
+  },
+  {
+   "local": "fetched/site/images/27017549_Aerium-p-800.webp",
+   "type": "static-crawl",
+   "bytes": 34982
+  },
+  {
+   "local": "fetched/site/images/27017549_Aerium.webp",
+   "type": "static-crawl",
+   "bytes": 150480
+  },
+  {
+   "local": "fetched/site/images/27119196_NH-p-1080.webp",
+   "type": "static-crawl",
+   "bytes": 50578
+  },
+  {
+   "local": "fetched/site/images/27119196_NH-p-1600.webp",
+   "type": "static-crawl",
+   "bytes": 98264
+  },
+  {
+   "local": "fetched/site/images/27119196_NH-p-2000.webp",
+   "type": "static-crawl",
+   "bytes": 150570
+  },
+  {
+   "local": "fetched/site/images/27119196_NH-p-500.webp",
+   "type": "static-crawl",
+   "bytes": 17948
+  },
+  {
+   "local": "fetched/site/images/27119196_NH-p-800.webp",
+   "type": "static-crawl",
+   "bytes": 32508
+  },
+  {
+   "local": "fetched/site/images/27119196_NH.webp",
+   "type": "static-crawl",
+   "bytes": 240312
+  },
+  {
+   "local": "fetched/site/images/27213762_Floware-p-1080.webp",
+   "type": "static-crawl",
+   "bytes": 64268
+  },
+  {
+   "local": "fetched/site/images/27213762_Floware-p-1600.webp",
+   "type": "static-crawl",
+   "bytes": 126468
+  },
+  {
+   "local": "fetched/site/images/27213762_Floware-p-2000.webp",
+   "type": "static-crawl",
+   "bytes": 185234
+  },
+  {
+   "local": "fetched/site/images/27213762_Floware-p-500.webp",
+   "type": "static-crawl",
+   "bytes": 17902
+  },
+  {
+   "local": "fetched/site/images/27213762_Floware-p-800.webp",
+   "type": "static-crawl",
+   "bytes": 37388
+  },
+  {
+   "local": "fetched/site/images/27213762_Floware.webp",
+   "type": "static-crawl",
+   "bytes": 257480
+  },
+  {
+   "local": "fetched/site/images/27288946_JH-p-1080.webp",
+   "type": "static-crawl",
+   "bytes": 55738
+  },
+  {
+   "local": "fetched/site/images/27288946_JH-p-1600.webp",
+   "type": "static-crawl",
+   "bytes": 100916
+  },
+  {
+   "local": "fetched/site/images/27288946_JH-p-2000.webp",
+   "type": "static-crawl",
+   "bytes": 142914
+  },
+  {
+   "local": "fetched/site/images/27288946_JH-p-500.webp",
+   "type": "static-crawl",
+   "bytes": 18170
+  },
+  {
+   "local": "fetched/site/images/27288946_JH-p-800.webp",
+   "type": "static-crawl",
+   "bytes": 34936
+  },
+  {
+   "local": "fetched/site/images/27288946_JH.webp",
+   "type": "static-crawl",
+   "bytes": 181264
+  },
+  {
+   "local": "fetched/site/images/27373288_Montreval-p-1080.webp",
+   "type": "static-crawl",
+   "bytes": 49286
+  },
+  {
+   "local": "fetched/site/images/27373288_Montreval-p-500.webp",
+   "type": "static-crawl",
+   "bytes": 16124
+  },
+  {
+   "local": "fetched/site/images/27373288_Montreval-p-800.webp",
+   "type": "static-crawl",
+   "bytes": 32400
+  },
+  {
+   "local": "fetched/site/images/27373288_Montreval.webp",
+   "type": "static-crawl",
+   "bytes": 76560
+  },
+  {
+   "local": "fetched/site/images/27412132_Rus-p-1080.webp",
+   "type": "static-crawl",
+   "bytes": 49686
+  },
+  {
+   "local": "fetched/site/images/27412132_Rus-p-1600.webp",
+   "type": "static-crawl",
+   "bytes": 87882
+  },
+  {
+   "local": "fetched/site/images/27412132_Rus-p-2000.webp",
+   "type": "static-crawl",
+   "bytes": 120650
+  },
+  {
+   "local": "fetched/site/images/27412132_Rus-p-500.webp",
+   "type": "static-crawl",
+   "bytes": 16502
+  },
+  {
+   "local": "fetched/site/images/27412132_Rus-p-800.webp",
+   "type": "static-crawl",
+   "bytes": 30764
+  },
+  {
+   "local": "fetched/site/images/27412132_Rus.webp",
+   "type": "static-crawl",
+   "bytes": 149986
+  },
+  {
+   "local": "fetched/site/images/27462147_Syntra-p-1080.webp",
+   "type": "static-crawl",
+   "bytes": 27224
+  },
+  {
+   "local": "fetched/site/images/27462147_Syntra-p-1600.webp",
+   "type": "static-crawl",
+   "bytes": 41948
+  },
+  {
+   "local": "fetched/site/images/27462147_Syntra-p-2000.webp",
+   "type": "static-crawl",
+   "bytes": 56402
+  },
+  {
+   "local": "fetched/site/images/27462147_Syntra-p-500.webp",
+   "type": "static-crawl",
+   "bytes": 10738
+  },
+  {
+   "local": "fetched/site/images/27462147_Syntra-p-800.webp",
+   "type": "static-crawl",
+   "bytes": 18040
+  },
+  {
+   "local": "fetched/site/images/27462147_Syntra.webp",
+   "type": "static-crawl",
+   "bytes": 65268
+  },
+  {
+   "local": "fetched/site/images/27594360_Cira-still-p-1080.webp",
+   "type": "static-crawl",
+   "bytes": 60904
+  },
+  {
+   "local": "fetched/site/images/27594360_Cira-still-p-500.webp",
+   "type": "static-crawl",
+   "bytes": 22092
+  },
+  {
+   "local": "fetched/site/images/27594360_Cira-still-p-800.webp",
+   "type": "static-crawl",
+   "bytes": 40620
+  },
+  {
+   "local": "fetched/site/images/27594360_Cira-still.webp",
+   "type": "static-crawl",
+   "bytes": 97064
+  },
+  {
+   "local": "fetched/site/images/27621487_NS-still-p-1080.webp",
+   "type": "static-crawl",
+   "bytes": 59904
+  },
+  {
+   "local": "fetched/site/images/27621487_NS-still-p-500.webp",
+   "type": "static-crawl",
+   "bytes": 19878
+  },
+  {
+   "local": "fetched/site/images/27621487_NS-still-p-800.webp",
+   "type": "static-crawl",
+   "bytes": 39278
+  },
+  {
+   "local": "fetched/site/images/27621487_NS-still.webp",
+   "type": "static-crawl",
+   "bytes": 102582
+  },
+  {
+   "local": "fetched/site/images/27673404_Loire-p-1080.webp",
+   "type": "static-crawl",
+   "bytes": 56060
+  },
+  {
+   "local": "fetched/site/images/27673404_Loire-p-1600.webp",
+   "type": "static-crawl",
+   "bytes": 100726
+  },
+  {
+   "local": "fetched/site/images/27673404_Loire-p-2000.webp",
+   "type": "static-crawl",
+   "bytes": 137176
+  },
+  {
+   "local": "fetched/site/images/27673404_Loire-p-500.webp",
+   "type": "static-crawl",
+   "bytes": 17166
+  },
+  {
+   "local": "fetched/site/images/27673404_Loire-p-800.webp",
+   "type": "static-crawl",
+   "bytes": 33942
+  },
+  {
+   "local": "fetched/site/images/27673404_Loire.webp",
+   "type": "static-crawl",
+   "bytes": 167276
+  },
+  {
+   "local": "fetched/site/images/27782711_Verion-still-p-500.webp",
+   "type": "static-crawl",
+   "bytes": 13102
+  },
+  {
+   "local": "fetched/site/images/27782711_Verion-still-p-800.webp",
+   "type": "static-crawl",
+   "bytes": 24340
+  },
+  {
+   "local": "fetched/site/images/27782711_Verion-still.webp",
+   "type": "static-crawl",
+   "bytes": 35268
+  },
+  {
+   "local": "fetched/site/images/dribbble-select.webp",
+   "type": "static-crawl",
+   "bytes": 5632
+  },
+  {
+   "local": "fetched/site/images/lain-logo.svg",
+   "type": "static-crawl",
+   "bytes": 1819
+  },
+  {
+   "local": "fetched/site/images/lain-og-image.png",
+   "type": "static-crawl",
+   "bytes": 16063
+  },
+  {
+   "local": "fetched/site/images/ph-01-p-500.jpg",
+   "type": "static-crawl",
+   "bytes": 23301
+  },
+  {
+   "local": "fetched/site/images/ph-01.jpg",
+   "type": "static-crawl",
+   "bytes": 29169
+  },
+  {
+   "local": "fetched/site/images/ph-08-strip.webp",
+   "type": "static-crawl",
+   "bytes": 41086
+  },
+  {
+   "local": "fetched/site/index.html",
+   "type": "static-crawl",
+   "bytes": 110058
+  },
+  {
+   "local": "fetched/site/js/chunks/chunk-3EFTXLPV.js",
+   "type": "static-crawl",
+   "bytes": 212045
+  },
+  {
+   "local": "fetched/site/js/chunks/chunk-BWX6KZU4.js",
+   "type": "static-crawl",
+   "bytes": 84066
+  },
+  {
+   "local": "fetched/site/js/chunks/chunk-HRCNZTVW.js",
+   "type": "static-crawl",
+   "bytes": 10770
+  },
+  {
+   "local": "fetched/site/js/chunks/chunk-V7EJ3KAA.js",
+   "type": "static-crawl",
+   "bytes": 766202
+  },
+  {
+   "local": "fetched/site/js/chunks/chunk-VA2I5VL6.js",
+   "type": "static-crawl",
+   "bytes": 3278
+  },
+  {
+   "local": "fetched/site/js/chunks/chunk-WFEGR7U4.js",
+   "type": "static-crawl",
+   "bytes": 11483
+  },
+  {
+   "local": "fetched/site/js/lain.min.js",
+   "type": "static-crawl",
+   "bytes": 128783
+  },
+  {
+   "local": "fetched/site/lab.html",
+   "type": "static-crawl",
+   "bytes": 82095
+  },
+  {
+   "local": "fetched/site/media/26288457_NeuroNest.mp4",
+   "type": "static-crawl",
+   "bytes": 873532
+  },
+  {
+   "local": "fetched/site/media/27594360_Cira.mp4",
+   "type": "static-crawl",
+   "bytes": 370593
+  },
+  {
+   "local": "fetched/site/media/27602125_Elios.mp4",
+   "type": "static-crawl",
+   "bytes": 2632781
+  },
+  {
+   "local": "fetched/site/media/27621487_NS.mp4",
+   "type": "static-crawl",
+   "bytes": 375547
+  },
+  {
+   "local": "fetched/site/media/27782711_Verion.mp4",
+   "type": "static-crawl",
+   "bytes": 661469
+  },
+  {
+   "local": "fetched/site/media/lain-about.mp4",
+   "type": "static-crawl",
+   "bytes": 1651721
+  },
+  {
+   "local": "fetched/site/media/lain-reel.mp4",
+   "type": "static-crawl",
+   "bytes": 12448085
+  },
+  {
+   "local": "fetched/site/og-image.png",
+   "type": "static-crawl",
+   "bytes": 16063
+  },
+  {
+   "local": "fetched/site/privacy-policy.html",
+   "type": "static-crawl",
+   "bytes": 79364
+  },
+  {
+   "local": "fetched/site/resources.html",
+   "type": "static-crawl",
+   "bytes": 187643
+  },
+  {
+   "local": "fetched/site/resources~1.html",
+   "type": "static-crawl",
+   "bytes": 187643
+  },
+  {
+   "local": "fetched/site/resources~2.html",
+   "type": "static-crawl",
+   "bytes": 187643
+  },
+  {
+   "local": "fetched/site/resources~3.html",
+   "type": "static-crawl",
+   "bytes": 187643
+  },
+  {
+   "local": "fetched/site/resources~4.html",
+   "type": "static-crawl",
+   "bytes": 187643
+  },
+  {
+   "local": "fetched/site/site.webmanifest",
+   "type": "static-crawl",
+   "bytes": 296
+  },
+  {
+   "local": "fetched/site/works/aerium.html",
+   "type": "static-crawl",
+   "bytes": 95825
+  },
+  {
+   "local": "fetched/site/works/creagen-hayes.html",
+   "type": "static-crawl",
+   "bytes": 88342
+  },
+  {
+   "local": "fetched/site/works/elios.html",
+   "type": "static-crawl",
+   "bytes": 87864
+  },
+  {
+   "local": "fetched/site/works/floware.html",
+   "type": "static-crawl",
+   "bytes": 88520
+  },
+  {
+   "local": "fetched/site/works/james-holt.html",
+   "type": "static-crawl",
+   "bytes": 89720
+  },
+  {
+   "local": "fetched/site/works/montreval.html",
+   "type": "static-crawl",
+   "bytes": 110514
+  },
+  {
+   "local": "fetched/site/works/outverge.html",
+   "type": "static-crawl",
+   "bytes": 100657
+  },
+  {
+   "local": "fetched/site/works/rus.html",
+   "type": "static-crawl",
+   "bytes": 94031
+  },
+  {
+   "local": "fetched/site/works.html",
+   "type": "static-crawl",
+   "bytes": 104802
+  }
+ ]
+}
