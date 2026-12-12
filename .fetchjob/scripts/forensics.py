@@ -61,6 +61,9 @@ def safe_path(url: str) -> Path:
 
 
 network_all = {}
+
+
+dom_urls = {}
 tokens_out = {}
 libs_out = {}
 fonts_out = {}
@@ -235,6 +238,41 @@ with sync_playwright() as p:
         except Exception as e:
             print(f"  sheets failed: {e}", flush=True)
 
+        # force lazy assets to load (every page) so the network log captures them
+        try:
+            page.evaluate("""() => {
+                document.querySelectorAll('img[loading="lazy"]').forEach(i => { i.loading = 'eager'; });
+                document.querySelectorAll('video[preload="none"]').forEach(v => { v.preload = 'auto'; try { v.load(); } catch (e) {} });
+                document.querySelectorAll('source[loading="lazy"]').forEach(s => { s.loading = 'eager'; });
+            }""")
+            lh = page.evaluate("Math.max(document.body.scrollHeight || 0, document.documentElement.scrollHeight || 0)")
+            ly = 0
+            while ly < lh and ly < 60000:
+                page.evaluate("y => window.scrollTo(0, y)", ly)
+                page.wait_for_timeout(200)
+                ly += 600
+            page.evaluate("window.scrollTo(0, 0)")
+            page.wait_for_timeout(2500)
+            print(f"  lazy scroll done h={lh}", flush=True)
+        except Exception as e:
+            print(f"  lazy scroll failed: {e}", flush=True)
+
+        # collect same-origin asset urls referenced in DOM (data-src/data-lazy/src)
+        try:
+            dom_urls[name] = page.evaluate("""() => {
+                const out = new Set();
+                document.querySelectorAll('img,video,source').forEach(el => {
+                    ['src','data-src','data-lazy','data-original','poster'].forEach(a => {
+                        const v = el.getAttribute(a);
+                        if (v && (v.startsWith('/') || v.startsWith(location.origin))) out.add(v);
+                    });
+                });
+                return Array.from(out);
+            }""")
+            print(f"  dom urls {len(dom_urls[name])}", flush=True)
+        except Exception as e:
+            print(f"  dom urls failed: {e}", flush=True)
+
         # screenshots
         try:
             page.screenshot(path=str(out / "shots" / f"{name}-full-1440.jpg"),
@@ -310,6 +348,13 @@ with sync_playwright() as p:
                               ".svg", ".png", ".jpg", ".jpeg", ".webp", ".gif", ".avif",
                               ".mp4", ".webm")) or "/api/shot" in u or "/images/" in u:
                 todo.append(u)
+
+    for name, urls in dom_urls.items():
+        for u in urls:
+            full = u if u.startswith("http") else BASE + u
+            if full.startswith(BASE) and full not in seen:
+                seen.add(full)
+                todo.append(full)
 
     print(f"downloading {len(todo)} same-origin assets", flush=True)
     # download from the homepage context (same origin)
